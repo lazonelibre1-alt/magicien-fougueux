@@ -1,0 +1,8 @@
+.env
+pylib/
+journaux/
+quiz_etat.json
+quiz_etat.tmp
+.maj_version
+*.maj-tmp
+__pycache__/

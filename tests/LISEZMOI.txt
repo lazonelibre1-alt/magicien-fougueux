@@ -1,0 +1,9 @@
+banc.py : banc d'essai du bot sur la vraie bibliothèque discord.py 2.6.4 (seule la couche HTTP est simulée).
+Lancement : python banc.py <dossier du bot>   (discord.py==2.6.4 installé). Doit finir par « RÉSULTAT : tout est conforme ».
+generer_quiz.py : régénère quiz.json (nécessite perso.py, la liste des anecdotes).
+generer_quiz_salons.py : ajoute à quiz.json les banques des salons thématiques (sciences, économie, société, arts) et régénère quiz-relecture.md.
+Lancement : python generer_quiz_salons.py <dossier du bot>   (les questions de #général sont conservées telles quelles).
+Banc v4.1 : 111 vérifications, dont 60 sur le quiz par salon (Python 3.11 et 3.13, discord.py 2.6.4, tzdata 2025.2).
+Banc v4.2 : 137 vérifications ; section 20 = définitions « mage <mot> », Wiktionnaire simulé par un vrai serveur web local (aiohttp).
+Essai réel contre le Wiktionnaire (à faire sur le PC ou le serveur, le cloud n'y a pas accès) : python bot.py --definir liberté
+Banc v4.3 : 182 vérifications ; section 21 = plafonds quotidiens (insultes 3/jour et 1/h par salon, souveraineté 1/jour), quiz mardi et vendredi, concours !classement (votants simulés, pagination) ; section 22 = reconstitution de quiz_etat.json absent (Python 3.11 et 3.13, discord.py 2.6.4).

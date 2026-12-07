@@ -1,0 +1,1016 @@
+{
+  "_aide": "Voir LISEZMOI.md, section 3. 'mots' : mots entiers, accents et majuscules ignorés ; un * final accepte toute terminaison. 'regex' : expressions régulières sur le texte sans accents ni majuscules. 'reactions' : émojis posés. 'reponses' : phrases dont une est tirée au hasard ; {auteur} = nom affiché du membre (sans notification), {salon} = nom du salon. 'probabilite' vaut pour les réactions, 'probabilite_reponse' pour les réponses. 'delai_salon_secondes' et 'delai_reponse_secondes' : délais par salon et par règle. Une seule réponse par message : la première règle admissible, dans l'ordre du fichier, l'emporte. Les règles « J'ai connu : … » indiquent leur source dans '_source', que le bot ignore. Délais et plafonds : 0 = aucune limite. 'pseudo' : nom affiché du bot sur le serveur. 'video' : vidéo MP4 du dossier du bot jointe à la réponse (10 Mo au plus). Options 'quiz' : salon, heure (heure de l'ordinateur), durée du sondage en heures ; questions dans quiz.json. 'reponses_max_par_jour' : réponses d'une règle par jour sur tout le serveur (0 = aucune limite) ; au-delà, seules les réactions sont posées. Quiz : 'jours' = jours de publication (par ex. [\"mardi\", \"vendredi\"] ; absent = chaque jour), réglable aussi par salon. Concours : '!classement' (modérateurs) affiche les bonnes réponses aux sondages du mage clos entre 'debut' et 'fin'.",
+  "options": {
+    "reactions_max_par_message": 3,
+    "reactions_max_par_minute": 0,
+    "delai_salon_secondes": 0,
+    "delai_auteur_secondes": 0,
+    "delai_reponse_secondes": 0,
+    "reponses_max_par_heure": 0,
+    "probabilite_reponse": 1,
+    "repondre_au_message": true,
+    "pause_avant_reponse_secondes": 2,
+    "salons_exclus": [
+      "771366603711053866",
+      "1065352474594115584",
+      "771360301815693355"
+    ],
+    "pseudo": "Mage fougueux",
+    "definition": {
+      "actif": true,
+      "max_sens": 3
+    },
+    "quiz": {
+      "actif": true,
+      "fuseau": "Europe/Paris",
+      "duree_heures": 46,
+      "commande": "!quiz",
+      "salons": [
+        {
+          "nom": "économie",
+          "salon_id": "861563896980307978",
+          "heure": "13:00",
+          "rubrique": "economie"
+        },
+        {
+          "nom": "général",
+          "salon_id": "771374881123467294",
+          "heure": "15:00",
+          "rubrique": "general"
+        },
+        {
+          "nom": "arts_culture_jeux",
+          "salon_id": "945667010791104562",
+          "heure": "16:30",
+          "rubrique": "arts"
+        },
+        {
+          "nom": "société_humanités_histoire",
+          "salon_id": "1434970155984883752",
+          "heure": "17:30",
+          "rubrique": "societe"
+        },
+        {
+          "nom": "santé-sciences",
+          "salon_id": "1467556046603157816",
+          "heure": "20:00",
+          "rubrique": "sciences"
+        }
+      ],
+      "jours": [
+        "mardi",
+        "vendredi"
+      ]
+    },
+    "concours": {
+      "actif": true,
+      "debut": "2026-12-08",
+      "fin": "2026-12-31",
+      "commande": "!classement",
+      "places": 10
+    }
+  },
+  "regles": [
+    {
+      "nom": "Magie noire : gros mots",
+      "mots": [
+        "connard*",
+        "connasse*",
+        "conasse*",
+        "salope",
+        "salopes",
+        "salopard*",
+        "salaud",
+        "salauds",
+        "salaude*",
+        "enfoire*",
+        "encul*",
+        "batard*",
+        "fils de pute",
+        "fdp",
+        "pute",
+        "putes",
+        "putasse*",
+        "pouffiasse*",
+        "poufiasse*",
+        "grognasse*",
+        "catin*",
+        "raclure*",
+        "sous-merde*",
+        "trou du cul",
+        "pd",
+        "pds",
+        "pede",
+        "pedes",
+        "pedale",
+        "pedales",
+        "tapette*",
+        "tarlouze*",
+        "tafiole*",
+        "fiotte*",
+        "gouine*",
+        "bougnoule*",
+        "bicot*",
+        "youpin*",
+        "negro",
+        "negros",
+        "chinetoque*",
+        "bamboula*",
+        "nique ta mere",
+        "nique ta race",
+        "ntm",
+        "ta gueule",
+        "ferme ta gueule",
+        "fermez vos gueules",
+        "ftg",
+        "tg",
+        "va te faire foutre",
+        "allez vous faire foutre",
+        "motherfucker*",
+        "bitch*",
+        "asshole*",
+        "cunt*",
+        "bastard*",
+        "dickhead*"
+      ],
+      "reactions": [
+        "🧙",
+        "🔥"
+      ],
+      "reponses": [
+        "Oh ! Vous utilisez la magie noire car vous ne savez pas argumenter. Vous êtes un servant de Belzébuth. Apprenez à argumenter et laissez tomber Belzébuth. Le mage de la Zone Libre a parlé.",
+        "Oh ! {auteur} use de la magie noire, faute de savoir argumenter. Serviteur de Belzébuth, reprenez-vous : apprenez à argumenter et laissez tomber Belzébuth. Le mage de la Zone Libre a parlé.",
+        "Magie noire ! Quand l'argument manque, Belzébuth souffle les jurons. {auteur}, apprenez à argumenter et rendez-lui sa langue fourchue. Le mage de la Zone Libre a parlé.",
+        "Je sens d'ici l'odeur du soufre. {auteur}, l'invective est le sortilège de ceux dont les arguments sont à court. Laissez tomber Belzébuth. Le mage de la Zone Libre a parlé.",
+        "Vade retro ! {auteur}, ce mot sort tout droit du grimoire de Belzébuth. Un argument, je vous prie, et non une incantation infernale. Le mage de la Zone Libre a parlé.",
+        "Magie noire détectée dans #{salon} ! Belzébuth applaudit, la dialectique pleure. Apprenez à argumenter, et l'on vous pardonnera. Le mage de la Zone Libre a parlé.",
+        "Encore un apprenti de Belzébuth ! {auteur}, le juron est la magie des faibles. Revenez à la magie blanche : une thèse, des preuves. Le mage de la Zone Libre a parlé.",
+        "{auteur}, l'insulte n'a jamais converti personne : ce n'est qu'un maléfice de bas étage. Abjurez Belzébuth et apprenez à argumenter. Le mage de la Zone Libre a parlé."
+      ],
+      "delai_reponse_secondes": 3600,
+      "regex": [
+        "\\bs+a+l+o+p+e+s*\\b",
+        "\\bc+o+n+n+a+r+d+s*\\b"
+      ],
+      "video": "videos/electrocution.mp4",
+      "reponses_max_par_jour": 3
+    },
+    {
+      "nom": "Magie ancestrale : souveraineté",
+      "mots": [
+        "souverain*",
+        "autodetermination",
+        "auto-determination"
+      ],
+      "reactions": [
+        "👑",
+        "✨"
+      ],
+      "reponses": [
+        "Oh ! Vous voulez la puissance qui les réunit tous, vous voulez l'autodétermination des peuples : vous touchez au noyau dur de la magie ancestrale. Le mage de la Zone Libre a parlé.",
+        "Oh ! {auteur} invoque la souveraineté, la puissance qui les réunit tous. Prenez garde : c'est le noyau dur de la magie ancestrale, l'autodétermination des peuples. Le mage de la Zone Libre a parlé.",
+        "Silence dans #{salon} ! {auteur} vient de prononcer le mot interdit des vieux grimoires. La souveraineté, c'est la magie ancestrale par excellence : le pouvoir d'un peuple de décider de lui-même. Le mage de la Zone Libre a parlé.",
+        "Je sens vibrer les pierres anciennes. {auteur}, en parlant de souveraineté, vous réveillez la plus vieille des magies : celle des peuples qui se gouvernent eux-mêmes. Le mage de la Zone Libre a parlé.",
+        "Ah, la souveraineté ! La puissance qui les réunit tous, convoitée depuis la nuit des temps. {auteur}, maniez ce sortilège avec sagesse : il fonde les nations comme il les défait. Le mage de la Zone Libre a parlé.",
+        "Vous touchez au cœur du grimoire, {auteur}. Autodétermination des peuples, souveraineté : voilà la magie ancestrale que ni Belzébuth ni les empires n'ont pu éteindre. Le mage de la Zone Libre a parlé."
+      ],
+      "video": "videos/sort_en_l_air.mp4",
+      "reponses_max_par_jour": 1
+    },
+    {
+      "nom": "Magie noire : sophismes",
+      "mots": [
+        "sophisme*",
+        "homme de paille",
+        "ad hominem",
+        "pente glissante",
+        "faux dilemme",
+        "argument d'autorite"
+      ],
+      "reactions": [
+        "🧐"
+      ],
+      "reponses": [
+        "Un sophisme ? Voilà un tour d'illusionniste, une magie noire déguisée en raisonnement. Démasquons-le : on réfute l'argument, non la personne. Le mage de la Zone Libre a parlé.",
+        "Prudence, ce sortilège est connu des grimoires : il donne l'apparence d'une preuve sans en avoir la substance. Le mage de la Zone Libre a parlé."
+      ],
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "Magie blanche : sources et rigueur",
+      "regex": [
+        "\\bsources?\\s*\\?",
+        "\\bvos sources\\b",
+        "\\bune source\\b"
+      ],
+      "mots": [
+        "etude scientifique",
+        "meta-analyse",
+        "peer review",
+        "revue par les pairs"
+      ],
+      "reactions": [
+        "✨",
+        "📚"
+      ],
+      "reponses": [
+        "Ah, la magie blanche des sources ! Les grimoires savants sont ouverts à tous : Google Scholar, HAL, Cairn, Persée, PubMed. Le mage de la Zone Libre a parlé.",
+        "Voilà qui est parlé en vrai mage : une affirmation ne vaut que ce que valent ses sources. Le mage de la Zone Libre a parlé."
+      ],
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "Magie blanche : courtoisie",
+      "mots": [
+        "tu as raison",
+        "vous avez raison",
+        "je reconnais",
+        "bon argument",
+        "bien vu",
+        "je me suis trompe",
+        "je retire"
+      ],
+      "reactions": [
+        "🤍"
+      ],
+      "reponses": [
+        "Magie blanche ! {auteur} concède un point : c'est le plus rare et le plus noble des sortilèges. Le mage de la Zone Libre a parlé.",
+        "Reconnaître l'argument d'autrui, voilà qui fait reculer Belzébuth de trois pas. Le mage de la Zone Libre a parlé."
+      ],
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "Magie verte : nature et écologie",
+      "mots": [
+        "ecolog*",
+        "climat*",
+        "biodiversite",
+        "nature",
+        "foret*",
+        "rechauffement climatique"
+      ],
+      "reactions": [
+        "🌿"
+      ],
+      "reponses": [
+        "Je perçois des effluves de magie verte. Les druides de la Zone Libre tendent l'oreille. Le mage de la Zone Libre a parlé."
+      ],
+      "probabilite": 1,
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "On interpelle le mage",
+      "mots": [
+        "magicien fougueux",
+        "le magicien",
+        "cher magicien",
+        "le mage",
+        "grand mage"
+      ],
+      "reactions": [
+        "🪄"
+      ],
+      "reponses": [
+        "On m'a mandé, {auteur} ? Le mage est tout ouïe, la baguette à la main.",
+        "Me voici. Quel sortilège dialectique faut-il conjurer ?",
+        "Le mage veille sur #{salon}. Que nul n'y invoque Belzébuth."
+      ],
+      "delai_salon_secondes": 0,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "Nouvel apprenti",
+      "mots": [
+        "je suis nouveau",
+        "je suis nouvelle",
+        "nouveau ici",
+        "nouvelle ici",
+        "premier message"
+      ],
+      "reactions": [
+        "👋"
+      ],
+      "reponses": [
+        "Bienvenue, jeune apprenti {auteur} ! Ici l'on pratique la magie blanche de l'argument ; la magie noire de l'insulte est proscrite. Les Amphithéâtres vous attendent. Le mage de la Zone Libre a parlé."
+      ],
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Socrate",
+      "mots": [
+        "socrate"
+      ],
+      "reponses": [
+        "J'ai très bien connu Socrate. Il marchait pieds nus, même l'hiver au siège de Potidée, quand les autres soldats s'emmitouflaient dans des peaux de mouton. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Platon, Le Banquet, 220a-b",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Platon",
+      "mots": [
+        "platon"
+      ],
+      "reponses": [
+        "J'ai très bien connu Platon. Platon n'était qu'un surnom, « le large », sans doute pour ses épaules de lutteur. Il s'appelait Aristoclès. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Diogène Laërce, Vies et doctrines des philosophes illustres, III, 4",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Aristote",
+      "mots": [
+        "aristote"
+      ],
+      "reponses": [
+        "J'ai très bien connu Aristote. Il zézayait, avait les jambes grêles et de petits yeux, et compensait par une mise très soignée : bagues aux doigts et cheveux courts. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Diogène Laërce, V, 2",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Pythagore",
+      "mots": [
+        "pythagore"
+      ],
+      "reponses": [
+        "J'ai très bien connu Pythagore. Il interdisait les fèves à ses disciples. On raconte même qu'il préféra se laisser rattraper par ses poursuivants plutôt que de traverser un champ de fèves (légende). Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Diogène Laërce, VIII, 19 et 39",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Diogène",
+      "mots": [
+        "diogene"
+      ],
+      "reponses": [
+        "J'ai très bien connu Diogène. Il vivait dans une jarre, et quand Alexandre lui proposa de lui accorder ce qu'il voudrait, il répondit : « Ôte-toi de mon soleil. » Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Diogène Laërce, VI, 23 et 38 ; Plutarque, Vie d'Alexandre, 14",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Euclide",
+      "mots": [
+        "euclide"
+      ],
+      "reponses": [
+        "J'ai très bien connu Euclide. Le roi Ptolémée lui demanda un raccourci pour apprendre la géométrie. Il lui répondit qu'il n'existe pas de voie royale vers la géométrie (anecdote rapportée sept siècles plus tard). Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Proclus, Commentaire sur le premier livre des Éléments d'Euclide",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Archimède",
+      "mots": [
+        "archimede"
+      ],
+      "reponses": [
+        "J'ai très bien connu Archimède. Ayant trouvé dans son bain comment vérifier l'or de la couronne du roi, il courut tout nu dans les rues de Syracuse en criant « Eurêka ! » (récit tardif). Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Vitruve, De l'architecture, IX, préface, 9-12",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Alexandre le Grand",
+      "mots": [
+        "alexandre le grand"
+      ],
+      "reponses": [
+        "J'ai très bien connu Alexandre le Grand. Enfant, il dompta le cheval Bucéphale, que personne ne pouvait monter, en remarquant simplement que la bête avait peur de son ombre. Il la tourna face au soleil. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Plutarque, Vie d'Alexandre, 6",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Jules César",
+      "mots": [
+        "jules cesar",
+        "caius julius caesar"
+      ],
+      "reponses": [
+        "J'ai très bien connu Jules César. Capturé par des pirates qui réclamaient vingt talents de rançon, il se vexa et exigea qu'on en demande cinquante. Libéré, il revint les crucifier, comme il le leur avait promis en riant. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Plutarque, Vie de César, 2",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Cléopâtre",
+      "mots": [
+        "cleopatre"
+      ],
+      "reponses": [
+        "J'ai très bien connu Cléopâtre. Pour gagner un pari contre Marc Antoine sur le banquet le plus coûteux, elle fit dissoudre une perle dans du vinaigre et la but (récit probablement embelli). Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Pline l'Ancien, Histoire naturelle, IX, 119-121",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Confucius",
+      "mots": [
+        "confucius"
+      ],
+      "reponses": [
+        "J'ai très bien connu Confucius. Il refusait de manger une viande mal découpée, ou servie sans la sauce qui lui convenait. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Entretiens de Confucius, X, 8",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Charlemagne",
+      "mots": [
+        "charlemagne"
+      ],
+      "reponses": [
+        "J'ai très bien connu Charlemagne. Il détestait ses médecins parce qu'ils voulaient lui faire manger du bouilli au lieu de ses chers rôtis. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Éginhard, Vie de Charlemagne, 22",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Jeanne d'Arc",
+      "mots": [
+        "jeanne d'arc",
+        "jeanne d’arc"
+      ],
+      "reponses": [
+        "J'ai très bien connu Jeanne d'Arc. À ses juges, elle déclara ne craindre aucune femme de Rouen pour filer et coudre. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Procès de condamnation de Jeanne d'Arc, séance du 22 février 1431",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Gutenberg",
+      "mots": [
+        "gutenberg"
+      ],
+      "reponses": [
+        "J'ai très bien connu Gutenberg. Avant la Bible, il voulait faire fortune en fabriquant de petits miroirs pour les pèlerins d'Aix-la-Chapelle. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Procès de Strasbourg, 1439 (actes conservés)",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Christophe Colomb",
+      "mots": [
+        "christophe colomb"
+      ],
+      "reponses": [
+        "J'ai très bien connu Christophe Colomb. Mis au défi de faire tenir un œuf debout, il en écrasa la pointe sur la table. C'est l'« œuf de Colomb » (légende). Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Girolamo Benzoni, Historia del Mondo Nuovo, 1565",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Léonard de Vinci",
+      "mots": [
+        "leonard de vinci",
+        "de vinci"
+      ],
+      "reponses": [
+        "J'ai très bien connu Léonard de Vinci. Il achetait des oiseaux en cage au marché, uniquement pour leur rendre la liberté. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Giorgio Vasari, Les Vies des meilleurs peintres, sculpteurs et architectes, 1568",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Michel-Ange",
+      "mots": [
+        "michel-ange",
+        "michel ange"
+      ],
+      "reponses": [
+        "J'ai très bien connu Michel-Ange. Il avait le nez cassé : son camarade Torrigiano, agacé par ses moqueries, lui avait donné un coup de poing. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Benvenuto Cellini, La Vie de Benvenuto Cellini, I, 12-13",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Copernic",
+      "mots": [
+        "copernic"
+      ],
+      "reponses": [
+        "J'ai très bien connu Copernic. Avant de déplacer la Terre, il écrivit un traité sur la monnaie et sa dévaluation. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Nicolas Copernic, Monetae cudendae ratio, 1526",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Machiavel",
+      "mots": [
+        "machiavel"
+      ],
+      "reponses": [
+        "J'ai très bien connu Machiavel. Exilé, il passait la journée à jouer au trictrac à l'auberge, puis il enfilait le soir ses habits de cour pour converser avec les Anciens dans ses livres. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Machiavel, lettre à Francesco Vettori, 10 décembre 1513",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Shakespeare",
+      "mots": [
+        "shakespeare"
+      ],
+      "reponses": [
+        "J'ai très bien connu Shakespeare. Dans son testament, il légua à sa femme son « second meilleur lit ». Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Testament de William Shakespeare, 1616 (Archives nationales britanniques)",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Galilée",
+      "mots": [
+        "galilee",
+        "galileo"
+      ],
+      "reponses": [
+        "J'ai très bien connu Galilée. Son majeur droit est exposé dans une vitrine à Florence, prélevé sur sa dépouille en 1737. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Museo Galileo, Florence, collections permanentes",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Kepler",
+      "mots": [
+        "kepler"
+      ],
+      "reponses": [
+        "J'ai très bien connu Kepler. Pour ses étrennes, il offrit à un ami un traité sur la forme hexagonale des flocons de neige. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Johannes Kepler, Strena seu de nive sexangula, 1611",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Descartes",
+      "mots": [
+        "descartes"
+      ],
+      "reponses": [
+        "J'ai très bien connu Descartes. Il ne se levait jamais avant la fin de la matinée. La reine Christine l'obligea à donner ses leçons à cinq heures du matin, et il en mourut en plein hiver suédois. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Adrien Baillet, La Vie de Monsieur Des-Cartes, 1691",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Blaise Pascal",
+      "mots": [
+        "blaise pascal"
+      ],
+      "reponses": [
+        "J'ai très bien connu Blaise Pascal. Il inventa la machine à calculer pour aider son père à faire ses comptes d'impôts, et lança les premiers omnibus de Paris, les carrosses à cinq sols. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Gilberte Périer, La Vie de Monsieur Pascal ; lettres patentes de 1662",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Molière",
+      "mots": [
+        "moliere"
+      ],
+      "reponses": [
+        "J'ai très bien connu Molière. Pris de malaise sur scène lors de la quatrième représentation du Malade imaginaire, il joua jusqu'au bout et mourut quelques heures plus tard. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Registre de La Grange, 17 février 1673",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Louis XIV",
+      "mots": [
+        "louis xiv",
+        "roi-soleil",
+        "roi soleil"
+      ],
+      "reponses": [
+        "J'ai très bien connu Louis XIV. Sa belle-sœur l'a vu manger, en un seul repas, quatre assiettes de soupe, un faisan entier, une perdrix, une grande assiette de salade, du mouton, du jambon, des pâtisseries, des fruits et des confitures. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Élisabeth-Charlotte, princesse Palatine, Correspondance",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Isaac Newton",
+      "mots": [
+        "newton"
+      ],
+      "reponses": [
+        "J'ai très bien connu Isaac Newton. Il raconta à un ami que l'idée de la gravitation lui était venue sous un pommier, en voyant tomber une pomme. Il fut aussi directeur de la Monnaie royale, où il traquait les faux-monnayeurs. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "William Stukeley, Memoirs of Sir Isaac Newton's Life, 1752",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Montesquieu",
+      "mots": [
+        "montesquieu"
+      ],
+      "reponses": [
+        "J'ai très bien connu Montesquieu. Il était aussi vigneron dans le Bordelais, et vendait fort bien son vin aux Anglais. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Louis Desgraves, Montesquieu, Mazarine, 1986",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Voltaire",
+      "mots": [
+        "voltaire"
+      ],
+      "reponses": [
+        "J'ai très bien connu Voltaire. Il buvait, dit-on, plusieurs dizaines de tasses de café par jour (chiffre jamais établi). Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Tradition biographique ; voir René Pomeau, Voltaire en son temps",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Rousseau",
+      "mots": [
+        "rousseau"
+      ],
+      "reponses": [
+        "J'ai très bien connu Rousseau. Il gagnait sa vie comme copiste de musique, et présenta à l'Académie des sciences un système de notation musicale par chiffres. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Rousseau, Les Confessions, livre VII",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Benjamin Franklin",
+      "mots": [
+        "benjamin franklin"
+      ],
+      "reponses": [
+        "J'ai très bien connu Benjamin Franklin. Il trouvait l'aigle « d'un mauvais caractère moral », et lui préférait le dindon, oiseau bien plus respectable. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Benjamin Franklin, lettre à Sarah Bache, 26 janvier 1784",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : George Washington",
+      "mots": [
+        "george washington"
+      ],
+      "reponses": [
+        "J'ai très bien connu George Washington. Ses dentiers n'étaient pas en bois, contrairement à la légende, mais en ivoire d'hippopotame, avec des dents humaines. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Mount Vernon, George Washington's Mount Vernon, notice « Washington's False Teeth »",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Kant",
+      "mots": [
+        "kant"
+      ],
+      "reponses": [
+        "J'ai très bien connu Kant. Il faisait sa promenade si ponctuellement que les habitants de Königsberg réglaient, dit-on, leurs horloges sur son passage (légende popularisée par Heine). Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Heinrich Heine, De l'Allemagne, 1835",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Lavoisier",
+      "mots": [
+        "lavoisier"
+      ],
+      "reponses": [
+        "J'ai très bien connu Lavoisier. Il pesait tout, jusqu'à ce que son assistant Seguin respirait et transpirait dans un masque étanche. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Lavoisier et Seguin, Mémoires sur la respiration, Académie des sciences, 1789-1790",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Marie-Antoinette",
+      "mots": [
+        "marie-antoinette",
+        "marie antoinette"
+      ],
+      "reponses": [
+        "J'ai très bien connu Marie-Antoinette. Elle n'a jamais dit « Qu'ils mangent de la brioche ». Rousseau attribue le mot à une « grande princesse » à une époque où elle n'était encore qu'une enfant à Vienne. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Rousseau, Les Confessions, livre VI",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Mozart",
+      "mots": [
+        "mozart"
+      ],
+      "reponses": [
+        "J'ai très bien connu Mozart. Il acheta un étourneau qui sifflait l'un de ses concertos. À la mort de l'oiseau, il lui fit des funérailles avec un poème. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Carnet de dépenses de Mozart, 27 mai 1784 ; poème du 4 juin 1787",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Bach",
+      "mots": [
+        "jean-sebastien bach",
+        "js bach",
+        "bach"
+      ],
+      "reponses": [
+        "J'ai très bien connu Bach. Jeune organiste, il fit environ 400 kilomètres à pied pour aller entendre Buxtehude à Lübeck, et prolongea son congé de trois mois. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Nécrologe de 1754 (C. P. E. Bach et J. F. Agricola)",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Robespierre",
+      "mots": [
+        "robespierre"
+      ],
+      "reponses": [
+        "J'ai très bien connu Robespierre. L'Incorruptible logeait chez un menuisier, rue Saint-Honoré, et se promenait avec son gros chien Brount. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Charlotte Robespierre, Mémoires, 1835",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Napoléon",
+      "mots": [
+        "napoleon",
+        "bonaparte"
+      ],
+      "reponses": [
+        "J'ai très bien connu Napoléon. Il buvait son chambertin coupé d'eau et expédiait ses repas en moins d'un quart d'heure. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Louis Constant Wairy, Mémoires de Constant, premier valet de chambre de l'Empereur",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Beethoven",
+      "mots": [
+        "beethoven"
+      ],
+      "reponses": [
+        "J'ai très bien connu Beethoven. Il comptait soixante grains de café pour chaque tasse. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Anton Schindler, Biographie von Ludwig van Beethoven, 1840",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Victor Hugo",
+      "mots": [
+        "victor hugo"
+      ],
+      "reponses": [
+        "J'ai très bien connu Victor Hugo. Pour finir Notre-Dame de Paris à temps, il fit enfermer ses habits et ne garda qu'un grand tricot gris, afin de ne pas pouvoir sortir. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Adèle Hugo, Victor Hugo raconté par un témoin de sa vie, 1863",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Darwin",
+      "mots": [
+        "darwin"
+      ],
+      "reponses": [
+        "J'ai très bien connu Darwin. Étudiant à Cambridge, il fréquentait le Glutton Club, qui goûtait des animaux étranges. Pendant le voyage du Beagle, il mangea du tatou et du nandou. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Charles Darwin, Autobiographie ; Voyage d'un naturaliste autour du monde",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Karl Marx",
+      "mots": [
+        "marx"
+      ],
+      "reponses": [
+        "J'ai très bien connu Karl Marx. Il écrivit à Engels que la bourgeoisie se souviendrait de ses furoncles jusqu'à sa mort. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Karl Marx, lettre à Friedrich Engels, 22 juin 1867",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Louis Pasteur",
+      "mots": [
+        "louis pasteur"
+      ],
+      "reponses": [
+        "J'ai très bien connu Louis Pasteur. Adolescent, il était un remarquable portraitiste au pastel, et faillit devenir peintre. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Institut Pasteur, musée Pasteur, portraits de jeunesse",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Edison",
+      "mots": [
+        "edison"
+      ],
+      "reponses": [
+        "J'ai très bien connu Edison. C'est lui qui proposa « hello » pour décrocher le téléphone. Graham Bell préférait « ahoy ». Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Thomas Edison, lettre à T. B. A. David, 15 août 1877 (Thomas Edison Papers, Rutgers)",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Abraham Lincoln",
+      "mots": [
+        "abraham lincoln",
+        "lincoln"
+      ],
+      "reponses": [
+        "J'ai très bien connu Abraham Lincoln. Il rangeait ses papiers dans son haut-de-forme, et il a été intronisé au temple de la renommée de la lutte américaine. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Library of Congress ; National Wrestling Hall of Fame",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Freud",
+      "mots": [
+        "freud"
+      ],
+      "reponses": [
+        "J'ai très bien connu Freud. Il fumait une vingtaine de cigares par jour, et ne s'en priva jamais tout à fait. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Ernest Jones, La Vie et l'œuvre de Sigmund Freud",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Nikola Tesla",
+      "mots": [
+        "nikola tesla"
+      ],
+      "reponses": [
+        "J'ai très bien connu Nikola Tesla. Il était épris d'une colombe blanche, et faisait tout par trois, jusqu'aux tours d'immeuble avant d'entrer. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "John J. O'Neill, Prodigal Genius, 1944",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Marie Curie",
+      "mots": [
+        "marie curie",
+        "curie"
+      ],
+      "reponses": [
+        "J'ai très bien connu Marie Curie. Ses carnets sont encore si radioactifs qu'on les consulte à la BnF avec des gants, après avoir signé une décharge. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Bibliothèque nationale de France, fonds Pierre et Marie Curie",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Gandhi",
+      "mots": [
+        "gandhi"
+      ],
+      "reponses": [
+        "J'ai très bien connu Gandhi. En Afrique du Sud, il fonda des clubs de football, dont les Passive Resisters. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Peter Alegi, African Soccerscapes, 2010",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Churchill",
+      "mots": [
+        "churchill"
+      ],
+      "reponses": [
+        "J'ai très bien connu Churchill. Il buvait du champagne Pol Roger avec une telle constance que la maison donna son nom à une cuvée. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Maison Pol Roger, cuvée Sir Winston Churchill (1984)",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Einstein",
+      "mots": [
+        "einstein"
+      ],
+      "reponses": [
+        "J'ai très bien connu Einstein. Il ne portait jamais de chaussettes, et s'en vantait dans ses lettres. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Walter Isaacson, Einstein, 2007 ; lettres à Elsa Einstein",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : De Gaulle",
+      "mots": [
+        "de gaulle"
+      ],
+      "reponses": [
+        "J'ai très bien connu De Gaulle. Il demanda un jour comment gouverner un pays qui compte 246 variétés de fromage (mot qui lui est attribué). Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Ernest Mignon, Les Mots du Général, 1962",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Hegel",
+      "mots": [
+        "hegel"
+      ],
+      "reponses": [
+        "J'ai très bien connu Hegel. Le jour où les troupes de Napoléon entrèrent dans Iéna, il bouclait la Phénoménologie de l'esprit. Il écrivit le soir même avoir vu passer l'Empereur, « cette âme du monde », à cheval. Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Hegel, lettre à Friedrich Immanuel Niethammer, 13 octobre 1806",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "J'ai connu : Bertrand Russell",
+      "mots": [
+        "bertrand russell",
+        "russell"
+      ],
+      "reponses": [
+        "J'ai très bien connu Bertrand Russell. Avec Whitehead, il lui fallut plus de trois cent soixante pages des Principia Mathematica pour établir que 1 + 1 = 2. Ils notèrent que la proposition « est parfois utile ». Le mage de la Zone Libre a parlé."
+      ],
+      "_source": "Whitehead et Russell, Principia Mathematica, vol. I, 1910, proposition ✱54.43",
+      "probabilite_reponse": 1,
+      "delai_reponse_secondes": 0
+    },
+    {
+      "nom": "Le mage se reconnaît",
+      "mots": [
+        "magie",
+        "magique",
+        "magicien*",
+        "sortilege*",
+        "fougueux",
+        "belzebuth"
+      ],
+      "reactions": [
+        "🪄"
+      ],
+      "delai_salon_secondes": 0
+    },
+    {
+      "nom": "Philosophie",
+      "mots": [
+        "philosoph*",
+        "epistemolog*",
+        "ontolog*"
+      ],
+      "reactions": [
+        "🦉"
+      ],
+      "probabilite": 1
+    },
+    {
+      "nom": "Économie",
+      "mots": [
+        "economi*",
+        "inflation",
+        "pib"
+      ],
+      "reactions": [
+        "📈"
+      ],
+      "probabilite": 1
+    }
+  ]
+}

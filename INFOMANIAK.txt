@@ -1,0 +1,9 @@
+Hébergement du magicien fougueux sur Infomaniak (site Node.js 24, magediscord.dys-society.com).
+- Commande de lancement : node lanceur.js   (commande de construction : vide)
+- lanceur.js installe les composants Python au premier démarrage (dossier pylib), lance bot.py et le relance s'il s'arrête.
+- Le fichier .env (jeton du bot) doit se trouver à côté de bot.py. Il n'est jamais dans ce dépôt.
+- Mise à jour automatique : avec MAJ_DEPOT et MAJ_JETON dans .env (posés par installer.sh), le lanceur compare
+  toutes les 10 minutes (MAJ_MINUTES) les fichiers du dépôt GitHub privé à ceux du serveur, télécharge ceux qui
+  ont changé et redémarre le bot. Jamais touchés : .env, pylib/, journaux/, quiz_etat.json.
+  Une modification de lanceur.js lui-même ne prend effet qu'au prochain redémarrage du site (Run).
+- Journal : console d'exécution d'Infomaniak et journaux/arrets.log.
