@@ -274,10 +274,10 @@ async def main():
 
     print("== 16. Insultes dures : chaque forme déclenche réactions ET réponse de magie noire")
     POS = ["Salope?", "SALOPE", "salopes !", "saloooope", "connard", "Connasse", "CONNAAARD",
-           "enculé", "Enculés", "bâtard", "Bâtarde", "fils de pute", "fdp", "nique ta mère", "NTM", "tg", "ta gueule",
-           "pd", "pédé", "sale pédale", "tapette", "fiotte", "enfoiré", "salaud", "salaude", "salopard", "pouffiasse",
-           "bitch", "asshole", "motherfucker", "va te faire foutre", "trou du cul", "sous-merde", "pute",
-           "raclure", "ferme ta gueule", "bougnoule", "chinetoque", "Ta gueule!!!", "«salope»", "(connard)", "gouine"]
+           "enculé", "Enculés", "fils de pute", "fdp", "nique ta mère", "NTM",
+           "pd", "pédé", "sale pédale", "fiotte", "salopard", "tarlouze",
+           "motherfucker", "va te faire foutre", "pute",
+           "bougnoule", "chinetoque", "«salope»", "(connard)", "gouine"]
     cG, stG, fG = construire()
     rates = []
     for t in POS:
@@ -289,13 +289,17 @@ async def main():
     COURANTS = ["Putain", "PUTAIIIN", "ptn", "Merde.", "merdique", "bordel", "quel bordel", "abruti", "crétine", "débile",
                 "imbécile", "idiot", "FUCK", "fuuuck", "fucking", "WTF", "shit", "bouffon", "cassos", "couillon", "t'es con",
                 "conne", "gogol", "taré", "fait chier", "chiant", "branleur", "garce", "emmerdeur", "il traîne", "ta mère",
-                "nique", "saloperie", "c'est de la merde", "foutre", "cul", "couilles"]
+                "nique", "saloperie", "c'est de la merde", "foutre", "cul", "couilles",
+                "Mon cul..", "dans le cul", "trou du cul", "sous-merde", "ces sous merdes", "ta gueule", "TG le vioc!", "tg",
+                "ferme ta gueule", "enfoiré", "salaud", "bâtard", "Bâtarde", "pouffiasse", "raclure", "grognasse", "catin",
+                "bitch", "asshole", "bastard", "enculer les mouches", "la pédale de frein", "une tapette à mouches",
+                "faire la bamboula", "chier", "chiasse", "emmerder", "merdeux", "putain de merde", "con comme un balai"]
     sortis = []
     for t in COURANTS:
         n, r = len(fG.envois), len(fG.reactions)
         await ecrire(cG, stG, SALON_OK, t)
         if any("gros mots" in l for l in LOGS) or len(fG.envois) != n: sortis.append(t)
-    verifie(not sortis, f"{len(COURANTS)} grossièretés devenues courantes (bordel, merde, putain…) : plus de magie noire ; encore déclenchées : {sortis}")
+    verifie(not sortis, f"{len(COURANTS)} grossièretés courantes ou ambiguës (merde, cul, ta gueule…) : plus de magie noire ; encore déclenchées : {sortis}")
     NEG = ["salopette", "consensus", "constitution", "concours", "une connexion", "unique", "la dispute", "computer",
            "Scunthorpe", "il s'est attardé", "l'Empire mongol", "bitcoin", "assassin", "classique", "shitake", "putride",
            "conférence", "déconnecté", "raconter", "pédagogie", "pédiatre", "pédalo", "chiffre", "culture", "reculer",
