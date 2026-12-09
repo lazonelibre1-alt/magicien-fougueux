@@ -4,7 +4,7 @@
 //   2. installe une fois les composants du bot (requirements.txt) dans le dossier pylib ;
 //   3. démarre bot.py et le relance s'il s'arrête ;
 //   4. répond sur le port PORT fourni par Infomaniak (page d'état du bot) ;
-//   5. mise à jour automatique (si MAJ_DEPOT et MAJ_JETON figurent dans .env) : toutes les 10 minutes, il
+//   5. mise à jour automatique (si MAJ_DEPOT figure dans .env ; MAJ_JETON seulement pour un dépôt privé) : toutes les 10 minutes, il
 //      compare les fichiers du dépôt GitHub privé à ceux du dossier, télécharge ceux qui ont changé et
 //      redémarre le bot. Jamais touchés : .env, pylib, journaux, quiz_etat.json, dossiers des compagnons ;
 //   6. bots compagnons : chaque sous-dossier nommé dans COMPAGNONS (.env ; « logicien » par défaut) qui
@@ -52,7 +52,7 @@ function shaGit(fichier) {  // empreinte « blob » de Git : permet de comparer 
 async function appelGitHub(conf, chemin, accept = "application/vnd.github+json") {
   const api = conf.MAJ_API || "https://api.github.com";
   const r = await fetch(`${api}${chemin}`, {
-    headers: { Authorization: `Bearer ${conf.MAJ_JETON}`, Accept: accept, "User-Agent": "magicien-fougueux-lanceur",
+    headers: { ...(conf.MAJ_JETON ? { Authorization: `Bearer ${conf.MAJ_JETON}` } : {}), Accept: accept, "User-Agent": "magicien-fougueux-lanceur",
                "X-GitHub-Api-Version": "2022-11-28" },
     signal: AbortSignal.timeout(60000),
   });
@@ -62,7 +62,7 @@ async function appelGitHub(conf, chemin, accept = "application/vnd.github+json")
 
 async function verifierMaj(motif) {
   const conf = lireEnv();
-  if (!conf.MAJ_DEPOT || !conf.MAJ_JETON) return false;
+  if (!conf.MAJ_DEPOT) return false;  // dépôt public : MAJ_JETON facultatif
   const branche = conf.MAJ_BRANCHE || "main";
   try {
     const sha = (await (await appelGitHub(conf, `/repos/${conf.MAJ_DEPOT}/commits/${branche}`, "application/vnd.github.sha")).text()).trim();
