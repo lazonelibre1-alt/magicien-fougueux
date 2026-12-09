@@ -13,7 +13,7 @@ RACINE="${3:-$HOME}"
 if [ -z "$JETON" ]; then echo "ERREUR : jeton GitHub absent."; exit 1; fi
 
 # Dossier du site : celui qui contient à la fois lanceur.js et bot.py
-DOSSIERS=$(find "$RACINE" -maxdepth 6 -name lanceur.js -not -path '*/node_modules/*' 2>/dev/null | while read -r f; do
+DOSSIERS=$(find "$RACINE" -maxdepth 6 -name lanceur.js -not -path '*/node_modules/*' -not -path '*/logicien/*' 2>/dev/null | while read -r f; do
   d=$(dirname "$f"); [ -f "$d/bot.py" ] && echo "$d"; done)
 NB=$(printf '%s\n' "$DOSSIERS" | grep -c . || true)
 if [ "$NB" -ne 1 ]; then

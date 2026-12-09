@@ -6,7 +6,10 @@
 //   4. répond sur le port PORT fourni par Infomaniak (page d'état du bot) ;
 //   5. mise à jour automatique (si MAJ_DEPOT et MAJ_JETON figurent dans .env) : toutes les 10 minutes, il
 //      compare les fichiers du dépôt GitHub privé à ceux du dossier, télécharge ceux qui ont changé et
-//      redémarre le bot. Jamais touchés : .env, pylib, journaux, quiz_etat.json.
+//      redémarre le bot. Jamais touchés : .env, pylib, journaux, quiz_etat.json, dossiers des compagnons ;
+//   6. bots compagnons : chaque sous-dossier nommé dans COMPAGNONS (.env ; « logicien » par défaut) qui
+//      contient son propre lanceur.js est démarré à part (son bot, son .env, ses mises à jour, ses journaux)
+//      et relancé s'il s'arrête. Une panne d'un compagnon ne touche pas le magicien.
 // Tout ce qu'il fait s'affiche dans la console d'exécution d'Infomaniak et dans journaux/arrets.log.
 "use strict";
 const http = require("http");
@@ -26,7 +29,7 @@ let python = null, enfant = null, demarrages = 0, dernierCode = null, depuis = n
 let relanceImmediate = false, versionDepot = null, derniereMaj = null;
 
 // ---- mise à jour automatique depuis GitHub -------------------------------------------------
-const PROTEGES = [/^\.env/, /^pylib\//, /^journaux\//, /^quiz_etat\./, /^node_modules\//, /^\.git\//, /^\.maj/];
+const PROTEGES = [/^\.env/, /^pylib\//, /^journaux\//, /^quiz_etat\./, /^node_modules\//, /^\.git\//, /^\.maj/, /^logicien\//];
 
 function lireEnv() {
   const conf = {};
@@ -180,15 +183,55 @@ function demarrer() {
   });
 }
 
+// ---- bots compagnons -------------------------------------------------------------------------
+const compagnons = {};  // nom -> { enfant, demarrages, attente, depuis }
+
+function nomsCompagnons() {
+  const brut = lireEnv().COMPAGNONS;
+  return (brut === undefined ? "logicien" : brut).split(",").map((n) => n.trim()).filter((n) => /^[\w-]+$/.test(n));
+}
+
+function demarrerCompagnon(nom) {
+  const dossier = path.join(DOSSIER, nom);
+  if (!fs.existsSync(path.join(dossier, "lanceur.js"))) return;
+  const c = compagnons[nom] || (compagnons[nom] = { enfant: null, demarrages: 0, attente: 15, depuis: 0 });
+  if (c.enfant) return;
+  c.demarrages += 1;
+  c.depuis = Date.now();
+  noter(`compagnon ${nom} : démarrage (n° ${c.demarrages})`);
+  // Pas de MAJ_* hérités : le compagnon lit les siens dans son propre .env. PORT=0 : port libre au hasard,
+  // seul le magicien répond sur le port public d'Infomaniak.
+  const env = Object.fromEntries(Object.entries(process.env).filter(([k]) => !k.startsWith("MAJ_")));
+  c.enfant = spawn(process.execPath, ["lanceur.js"], { cwd: dossier, stdio: "inherit", env: { ...env, PORT: "0" } });
+  c.enfant.on("error", (err) => noter(`compagnon ${nom} : lancement impossible (${err.message})`));
+  c.enfant.on("exit", (code, signal) => {
+    c.enfant = null;
+    if (arret) return;
+    if (Date.now() - c.depuis > 600000) c.attente = 15;
+    const delai = c.attente;
+    c.attente = Math.min(c.attente * 2, 600);
+    noter(`compagnon ${nom} arrêté (code ${code === null ? signal : code}), nouvel essai dans ${delai} s`);
+    setTimeout(() => demarrerCompagnon(nom), delai * 1000);
+  });
+}
+
+let arret = false;
+
 http.createServer((req, res) => {
   const etat = enfant ? `en marche depuis ${Math.round((Date.now() - depuis) / 1000)} s` : etatTexte;
   res.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" });
   res.end(`Le magicien fougueux : ${etat}. Démarrages : ${demarrages}.` +
-          (versionDepot ? ` Version du dépôt : ${versionDepot.slice(0, 7)} (contrôle : ${derniereMaj}).` : "") + "\n");
+          (versionDepot ? ` Version du dépôt : ${versionDepot.slice(0, 7)} (contrôle : ${derniereMaj}).` : "") +
+          Object.entries(compagnons).map(([n, c]) => ` Compagnon ${n} : ${c.enfant ? "en marche" : "arrêté"} (démarrages : ${c.demarrages}).`).join("") + "\n");
 }).listen(PORT, () => noter(`lanceur prêt, port ${PORT}`));
 
-function quitter() { if (enfant) enfant.kill("SIGTERM"); process.exit(0); }
+function quitter() {
+  arret = true;
+  if (enfant) enfant.kill("SIGTERM");
+  for (const c of Object.values(compagnons)) if (c.enfant) c.enfant.kill("SIGTERM");
+  process.exit(0);
+}
 process.on("SIGTERM", quitter);
 process.on("SIGINT", quitter);
 try { versionDepot = fs.readFileSync(path.join(DOSSIER, ".maj_version"), "utf8").trim() || null; } catch (_) {}
-verifierMaj("démarrage").finally(() => { demarrer(); boucleMaj(); });
+verifierMaj("démarrage").finally(() => { demarrer(); boucleMaj(); nomsCompagnons().forEach(demarrerCompagnon); });
