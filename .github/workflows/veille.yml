@@ -23,7 +23,10 @@ jobs:
       - name: Tests hors réseau
         run: python3 -I veille/tests/test_veille.py
       - name: Lecture des flux
-        run: python3 -I veille/veille.py --sortie "$RUNNER_TEMP/veille/veille"
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/precedent.json" \
+            "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/veille/veille/derniere.json" || true
+          python3 -I veille/veille.py --sortie "$RUNNER_TEMP/veille/veille" --precedent "$RUNNER_TEMP/precedent.json"
       - name: Publication sur la branche veille
         working-directory: ${{ runner.temp }}/veille
         env:

@@ -13,8 +13,8 @@ rdf = f"""<?xml version="1.0"?><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-
 <item><title>RDF un</title><link>https://ex.org/d</link><dc:date>{r(1).isoformat()}</dc:date></item>
 <item><title>Doublon</title><link>https://ex.org/a?utm=1</link><dc:date>{r(1).isoformat()}</dc:date></item></rdf:RDF>""".encode()
 cr = json.dumps({"message": {"items": [
-  {"DOI": "10.1038/s41586-026-1", "title": ["Un <i>article</i>"], "published-online": {"date-parts": [[now.year, now.month, now.day]]}},
-  {"DOI": "10.1038/d41586-026-2", "title": ["Une actu"], "created": {"date-time": r(3).isoformat()}}]}}).encode()
+  {"DOI": "10.1038/s41586-026-11111-x", "title": ["Un <i>article</i>"], "published-online": {"date-parts": [[now.year, now.month, now.day]]}},
+  {"DOI": "10.1038/d41586-026-02222-y", "title": ["Une actu"], "created": {"date-time": r(3).isoformat()}}]}}).encode()
 flux = {"https://f/rss": rss, "https://f/atom": atom, "https://f/rdf": rdf}
 def faux(url, timeout=25):
     if url in flux: return flux[url]
@@ -23,6 +23,8 @@ def faux(url, timeout=25):
         assert url.endswith(now.strftime("%Y/%B/%d").lower()) or url.endswith((now - dt.timedelta(days=1)).strftime("%Y/%B/%d").lower()), url
         return ('<a href="/news/AB12/un-titre.html">Un titre de communiqué assez long pour compter</a>'
                 '<a href="/menu">Menu</a><a class="x" href="https://autre.org/news/ZZ/">Lien externe hors motif ici</a>').encode()
+    if url.startswith("https://www.nature.com/articles/"):
+        return b'<meta name="dc.description" content="Un r&#233;sum&#233; complet de l\'article, assez long pour compter comme r&#233;sum&#233;."/>'
     if url == "https://f/html": return b"<html><body>bloque</body></html><p>"
     raise V.urllib.error.HTTPError(url, 403, "Forbidden", {}, None)
 V.telecharger = faux
@@ -49,5 +51,8 @@ v("[article] Un article" in titres and "[actualité] Une actu" in titres, "Cross
 v("erreur 403" in j["etats"]["X"] and "erreur" in j["etats"]["H"], f"sources en échec rapportées ({j['etats']['H']})")
 v(j["sources_ok"] == 5, "5 sources lues sur 7")
 v([i["url"] for i in j["items"] if i["source"] == "L"] == ["https://f/news/AB12/un-titre.html"], "page HTML : liens filtrés, dédoublonnés sur deux jours")
+nat = [i for i in j["items"] if "41586" in i["url"]]
+v(len(nat) == 2 and all(i.get("resume_long", "").startswith("Un résumé complet") for i in nat), "résumés Nature récupérés")
+v("Résumés Nature (pages d'articles)" in j["etats"], "état des résumés rapporté")
 v("## international" in md and "https://ex.org/c" in md, "condensé Markdown")
 print("TOUS LES TESTS PASSENT" if ok else "ÉCHEC"); sys.exit(not ok)

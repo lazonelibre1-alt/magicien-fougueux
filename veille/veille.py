@@ -170,11 +170,46 @@ def lire_source(src, depuis):
     return src, recents[:src.get("max", MAX_PAR_SOURCE)], etat
 
 
+def resume_nature(url):
+    """Résumé d'un article de Nature (balise dc.description de la page : résumé de l'article ou chapeau de l'actualité)."""
+    m = re.search(r"([sd]41586-\d{3}-\d+-\w)", url)
+    page = telecharger(f"https://www.nature.com/articles/{m.group(1)}").decode("utf-8", "replace")
+    for nom in ("dc.description", "description", "og:description"):
+        t = re.search(r'<meta[^>]+(?:name|property)="' + re.escape(nom) + r'"[^>]+content="([^"]*)"', page)
+        if t and len(t.group(1)) > 40:
+            return nettoyer(t.group(1), 1500)
+    return ""
+
+
+def enrichir(items, precedent, maximum=40):
+    """Ajoute le résumé complet des articles Nature ; réutilise ceux du passage précédent."""
+    anciens = {x["url"]: x.get("resume_long", "") for x in (precedent or {}).get("items", [])}
+    a_lire = []
+    for x in items:
+        if not re.search(r"[sd]41586-", x["url"]):
+            continue
+        if anciens.get(x["url"]):
+            x["resume_long"] = anciens[x["url"]]
+        else:
+            a_lire.append(x)
+    a_lire = a_lire[:maximum]
+
+    def lire(x):
+        try:
+            x["resume_long"] = resume_nature(x["url"])
+        except Exception:  # noqa: BLE001
+            x["resume_long"] = ""
+    with cf.ThreadPoolExecutor(6) as ex:
+        list(ex.map(lire, a_lire))
+    return len(a_lire)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--sortie", required=True)
     ap.add_argument("--sources", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "sources.json"))
     ap.add_argument("--heures", type=int, default=72)
+    ap.add_argument("--precedent", help="derniere.json du passage précédent (réutilise les résumés Nature)")
     a = ap.parse_args()
     sources = json.load(open(a.sources, encoding="utf-8"))["sources"]
     maintenant = dt.datetime.now(UTC)
@@ -197,7 +232,17 @@ def main():
                           "date": x["date"].isoformat(timespec="minutes") if x["date"] else None,
                           "resume": x["resume"]})
 
-    ok = sum(1 for _, e in etats if e.startswith("ok"))
+    precedent = None
+    if a.precedent and os.path.exists(a.precedent):
+        try:
+            precedent = json.load(open(a.precedent, encoding="utf-8"))
+        except ValueError:
+            precedent = None
+    lus = enrichir(items, precedent)
+    etats.append(({"nom": "Résumés Nature (pages d'articles)", "rubrique": "-"},
+                  f"ok ({lus} lus ce passage, {sum(1 for x in items if x.get('resume_long'))} disponibles)"))
+
+    ok = sum(1 for s, e in etats if e.startswith("ok") and s["rubrique"] != "-")
     entete = {"genere": maintenant.isoformat(timespec="minutes"), "heures": a.heures,
               "sources_ok": ok, "sources_total": len(sources)}
     with open(os.path.join(a.sortie, "derniere.json"), "w", encoding="utf-8") as f:
