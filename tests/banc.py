@@ -196,7 +196,10 @@ async def main():
         verifie(len(f.envois) == n and len(f.reactions) == r, f"« {texte} » → rien (pas de faux positif)")
 
     print("== 5. Autres règles")
-    for texte, regle in [("souveraineté", "souveraineté"), ("c'est un homme de paille", "sophismes"), ("source ?", "sources"),
+    c.auteurs.clear(); n = len(f.envois); r = len(f.reactions)
+    await ecrire(c, st, SALON_OK, "c'est un homme de paille", auteur=AUTRE)
+    verifie(len(f.envois) == n and [e for *_, e in f.reactions[r:]] == ["🧐"], "« homme de paille » → 🧐 seulement (le logicien répond)")
+    for texte, regle in [("souveraineté", "souveraineté"), ("source ?", "sources"),
                          ("tu as raison", "courtoisie"), ("grand mage", "On interpelle"), ("je suis nouvelle ici", "Nouvel apprenti")]:
         c.auteurs.clear(); [setattr(x, "probabilite_reponse", 1.0) for x in c.regles]
         await ecrire(c, st, SALON_OK, texte, auteur=AUTRE)
