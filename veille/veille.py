@@ -120,9 +120,41 @@ def lire_crossref(src, depuis):
     return sortie
 
 
+def lire_html(src):
+    """Page HTML de liste : liens dont l'adresse correspond au motif (date inconnue). L'URL peut contenir
+    {aujourdhui} / {hier} au format strftime de src["format_date"] (ex. « %Y/%B/%d »)."""
+    maintenant = dt.datetime.now(UTC)
+    urls = [src["url"]]
+    if "{" in src["url"]:
+        fmt = src.get("format_date", "%Y-%m-%d")
+        urls = [src["url"].format(aujourdhui=maintenant.strftime(fmt).lower(),
+                                  hier=(maintenant - dt.timedelta(days=1)).strftime(fmt).lower())]
+        if "{hier}" not in src["url"]:
+            urls.append(src["url"].format(aujourdhui=(maintenant - dt.timedelta(days=1)).strftime(fmt).lower()))
+    sortie, vus, erreurs = [], set(), []
+    for url in urls:
+        try:
+            page = telecharger(url).decode("utf-8", "replace")
+        except Exception as e:  # noqa: BLE001
+            erreurs.append(e)
+            continue
+        for href, texte in re.findall(r'<a\b[^>]*?href="([^"]+)"[^>]*>(.*?)</a>', page, re.S | re.I):
+            lien = urllib.parse.urljoin(url, html.unescape(href))
+            titre = nettoyer(texte)
+            if re.search(src["motif"], lien) and len(titre) >= 25 and lien not in vus:
+                vus.add(lien)
+                sortie.append({"titre": titre, "url": lien, "date": None, "resume": ""})
+    if not sortie and erreurs:
+        raise erreurs[0]
+    return sortie
+
+
 def lire_source(src, depuis):
     try:
-        if src["type"] == "crossref":
+        if src["type"] == "html":
+            elements = lire_html(src)
+            limite = depuis
+        elif src["type"] == "crossref":
             jours = src.get("jours", 3)
             elements = lire_crossref(src, dt.datetime.now(UTC) - dt.timedelta(days=jours))
             limite = dt.datetime.now(UTC) - dt.timedelta(days=jours)
@@ -156,7 +188,8 @@ def main():
     for src, elements, etat in resultats:
         etats.append((src, etat))
         for x in elements:
-            cle = x["url"].split("?")[0].rstrip("/")
+            m = re.search(r"([sd]41586-\d{3}-\d+-\w)", x["url"])  # même article Nature : DOI ou nature.com
+            cle = m.group(1) if m else x["url"].split("?")[0].rstrip("/")
             if cle in vus:
                 continue
             vus.add(cle)

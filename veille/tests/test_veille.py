@@ -19,6 +19,10 @@ flux = {"https://f/rss": rss, "https://f/atom": atom, "https://f/rdf": rdf}
 def faux(url, timeout=25):
     if url in flux: return flux[url]
     if "crossref" in url: assert "0028-0836" in url; return cr
+    if url.startswith("https://f/liste/"):
+        assert url.endswith(now.strftime("%Y/%B/%d").lower()) or url.endswith((now - dt.timedelta(days=1)).strftime("%Y/%B/%d").lower()), url
+        return ('<a href="/news/AB12/un-titre.html">Un titre de communiqué assez long pour compter</a>'
+                '<a href="/menu">Menu</a><a class="x" href="https://autre.org/news/ZZ/">Lien externe hors motif ici</a>').encode()
     if url == "https://f/html": return b"<html><body>bloque</body></html><p>"
     raise V.urllib.error.HTTPError(url, 403, "Forbidden", {}, None)
 V.telecharger = faux
@@ -27,6 +31,7 @@ src = {"sources": [{"nom": "R", "rubrique": "international", "type": "rss", "url
   {"nom": "D", "rubrique": "international", "type": "rss", "url": "https://f/rdf"},
   {"nom": "N", "rubrique": "sciences", "type": "crossref", "issn": "0028-0836"},
   {"nom": "H", "rubrique": "tech", "type": "rss", "url": "https://f/html"},
+  {"nom": "L", "rubrique": "sciences", "type": "html", "url": "https://f/liste/{aujourdhui}", "format_date": "%Y/%B/%d", "motif": "f/news/[A-Z0-9]+/"},
   {"nom": "X", "rubrique": "tech", "type": "rss", "url": "https://f/403"}]}
 d = tempfile.mkdtemp(); p = os.path.join(d, "s.json"); json.dump(src, open(p, "w"))
 sys.argv = ["veille.py", "--sortie", d, "--sources", p]; code = V.main()
@@ -42,6 +47,7 @@ v("Atom un" in titres and "RDF un" in titres, "Atom et RDF")
 v("Doublon" not in titres, "doublon d'URL écarté")
 v("[article] Un article" in titres and "[actualité] Une actu" in titres, "Crossref : articles et actualités Nature")
 v("erreur 403" in j["etats"]["X"] and "erreur" in j["etats"]["H"], f"sources en échec rapportées ({j['etats']['H']})")
-v(j["sources_ok"] == 4, "4 sources lues sur 6")
+v(j["sources_ok"] == 5, "5 sources lues sur 7")
+v([i["url"] for i in j["items"] if i["source"] == "L"] == ["https://f/news/AB12/un-titre.html"], "page HTML : liens filtrés, dédoublonnés sur deux jours")
 v("## international" in md and "https://ex.org/c" in md, "condensé Markdown")
 print("TOUS LES TESTS PASSENT" if ok else "ÉCHEC"); sys.exit(not ok)

@@ -1,40 +1,203 @@
 {
-  "_note": "Flux lus par veille.py (GitHub Actions). rubrique : international, economie, sciences, tech. type : rss (RSS, Atom ou RDF) ou crossref (API Crossref, ISSN).",
+  "_note": "Flux lus par veille.py (GitHub Actions). rubrique : international, economie, sciences, tech. type : rss (RSS, Atom ou RDF) ou crossref (API Crossref, ISSN). html : page de liste, liens filtrés par « motif » (regex) ; {aujourdhui} remplacé selon « format_date ».",
   "sources": [
-    {"nom": "Nature (articles parus, Crossref)", "rubrique": "sciences", "type": "crossref", "issn": "0028-0836", "jours": 4},
-    {"nom": "Nature (flux)", "rubrique": "sciences", "type": "rss", "url": "https://www.nature.com/nature.rss"},
-    {"nom": "Science (AAAS), actualités", "rubrique": "sciences", "type": "rss", "url": "https://www.science.org/rss/news_current.xml"},
-    {"nom": "EurekAlert", "rubrique": "sciences", "type": "rss", "url": "https://www.eurekalert.org/rss.xml"},
-    {"nom": "ESA", "rubrique": "sciences", "type": "rss", "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News"},
-    {"nom": "NASA", "rubrique": "sciences", "type": "rss", "url": "https://www.nasa.gov/news-release/feed/"},
-    {"nom": "OMS", "rubrique": "sciences", "type": "rss", "url": "https://www.who.int/rss-feeds/news-english.xml"},
-    {"nom": "Le Monde, sciences", "rubrique": "sciences", "type": "rss", "url": "https://www.lemonde.fr/sciences/rss_full.xml"},
-    {"nom": "Phys.org", "rubrique": "sciences", "type": "rss", "url": "https://phys.org/rss-feed/"},
-
-    {"nom": "ONU Info", "rubrique": "international", "type": "rss", "url": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml"},
-    {"nom": "Le Monde, international", "rubrique": "international", "type": "rss", "url": "https://www.lemonde.fr/international/rss_full.xml"},
-    {"nom": "France 24", "rubrique": "international", "type": "rss", "url": "https://www.france24.com/fr/rss"},
-    {"nom": "RFI", "rubrique": "international", "type": "rss", "url": "https://www.rfi.fr/fr/rss"},
-    {"nom": "franceinfo, monde", "rubrique": "international", "type": "rss", "url": "https://www.francetvinfo.fr/monde.rss"},
-    {"nom": "BBC World", "rubrique": "international", "type": "rss", "url": "https://feeds.bbci.co.uk/news/world/rss.xml"},
-    {"nom": "Al Jazeera", "rubrique": "international", "type": "rss", "url": "https://www.aljazeera.com/xml/rss/all.xml"},
-    {"nom": "DW", "rubrique": "international", "type": "rss", "url": "https://rss.dw.com/rdf/rss-en-world"},
-    {"nom": "NPR World", "rubrique": "international", "type": "rss", "url": "https://feeds.npr.org/1004/rss.xml"},
-    {"nom": "Just Security", "rubrique": "international", "type": "rss", "url": "https://www.justsecurity.org/feed/"},
-    {"nom": "The Kyiv Independent", "rubrique": "international", "type": "rss", "url": "https://kyivindependent.com/feed/"},
-
-    {"nom": "Le Monde, économie", "rubrique": "economie", "type": "rss", "url": "https://www.lemonde.fr/economie/rss_full.xml"},
-    {"nom": "franceinfo, économie", "rubrique": "economie", "type": "rss", "url": "https://www.francetvinfo.fr/economie.rss"},
-    {"nom": "BBC Business", "rubrique": "economie", "type": "rss", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
-    {"nom": "CNBC Économie", "rubrique": "economie", "type": "rss", "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html"},
-    {"nom": "BLS (statistiques américaines)", "rubrique": "economie", "type": "rss", "url": "https://www.bls.gov/feed/bls_latest.rss"},
-    {"nom": "Réserve fédérale", "rubrique": "economie", "type": "rss", "url": "https://www.federalreserve.gov/feeds/press_all.xml"},
-    {"nom": "BCE", "rubrique": "economie", "type": "rss", "url": "https://www.ecb.europa.eu/rss/press.html"},
-    {"nom": "Banque d'Angleterre", "rubrique": "economie", "type": "rss", "url": "https://www.bankofengland.co.uk/rss/news"},
-    {"nom": "ONS (Royaume-Uni)", "rubrique": "economie", "type": "rss", "url": "https://www.ons.gov.uk/releasecalendar?rss"},
-    {"nom": "Insee", "rubrique": "economie", "type": "rss", "url": "https://www.insee.fr/fr/flux/1"},
-
-    {"nom": "Ars Technica", "rubrique": "tech", "type": "rss", "url": "https://feeds.arstechnica.com/arstechnica/index"},
-    {"nom": "MIT Technology Review", "rubrique": "tech", "type": "rss", "url": "https://www.technologyreview.com/feed/"}
+    {
+      "nom": "Nature (articles parus, Crossref)",
+      "rubrique": "sciences",
+      "type": "crossref",
+      "issn": "0028-0836",
+      "jours": 4
+    },
+    {
+      "nom": "Nature (flux)",
+      "rubrique": "sciences",
+      "type": "rss",
+      "url": "https://www.nature.com/nature.rss"
+    },
+    {
+      "nom": "Science (AAAS), actualités",
+      "rubrique": "sciences",
+      "type": "rss",
+      "url": "https://www.science.org/rss/news_current.xml"
+    },
+    {
+      "nom": "EurekAlert",
+      "rubrique": "sciences",
+      "type": "html",
+      "url": "https://www.eurekalert.org/news-releases/browse",
+      "motif": "eurekalert\\.org/news-releases/\\d+$",
+      "max": 30
+    },
+    {
+      "nom": "BrightSurf (communiqués du jour, dont Nature)",
+      "rubrique": "sciences",
+      "type": "html",
+      "url": "https://www.brightsurf.com/archive/{aujourdhui}",
+      "format_date": "%Y/%B/%d",
+      "motif": "brightsurf\\.com/news/[A-Z0-9]+/",
+      "max": 40
+    },
+    {
+      "nom": "ESA (actualités spatiales)",
+      "rubrique": "sciences",
+      "type": "rss",
+      "url": "http://www.esa.int/rssfeed/Our_Activities/Space_News"
+    },
+    {
+      "nom": "ESA",
+      "rubrique": "sciences",
+      "type": "rss",
+      "url": "https://www.esa.int/rssfeed/Our_Activities/Human_Spaceflight"
+    },
+    {
+      "nom": "NASA",
+      "rubrique": "sciences",
+      "type": "rss",
+      "url": "https://www.nasa.gov/news-release/feed/"
+    },
+    {
+      "nom": "OMS",
+      "rubrique": "sciences",
+      "type": "rss",
+      "url": "https://www.who.int/rss-feeds/news-english.xml"
+    },
+    {
+      "nom": "Le Monde, sciences",
+      "rubrique": "sciences",
+      "type": "rss",
+      "url": "https://www.lemonde.fr/sciences/rss_full.xml"
+    },
+    {
+      "nom": "Phys.org",
+      "rubrique": "sciences",
+      "type": "rss",
+      "url": "https://phys.org/rss-feed/"
+    },
+    {
+      "nom": "ONU Info",
+      "rubrique": "international",
+      "type": "rss",
+      "url": "https://news.un.org/feed/subscribe/fr/news/all/rss.xml"
+    },
+    {
+      "nom": "Le Monde, international",
+      "rubrique": "international",
+      "type": "rss",
+      "url": "https://www.lemonde.fr/international/rss_full.xml"
+    },
+    {
+      "nom": "RFI",
+      "rubrique": "international",
+      "type": "rss",
+      "url": "https://www.rfi.fr/fr/rss"
+    },
+    {
+      "nom": "franceinfo, monde",
+      "rubrique": "international",
+      "type": "rss",
+      "url": "https://www.francetvinfo.fr/monde.rss"
+    },
+    {
+      "nom": "BBC World",
+      "rubrique": "international",
+      "type": "rss",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "nom": "Al Jazeera",
+      "rubrique": "international",
+      "type": "rss",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "nom": "DW",
+      "rubrique": "international",
+      "type": "rss",
+      "url": "https://rss.dw.com/rdf/rss-en-world"
+    },
+    {
+      "nom": "NPR World",
+      "rubrique": "international",
+      "type": "rss",
+      "url": "https://feeds.npr.org/1004/rss.xml"
+    },
+    {
+      "nom": "Just Security",
+      "rubrique": "international",
+      "type": "rss",
+      "url": "https://www.justsecurity.org/feed/"
+    },
+    {
+      "nom": "The Kyiv Independent",
+      "rubrique": "international",
+      "type": "rss",
+      "url": "https://kyivindependent.com/news-archive/rss/"
+    },
+    {
+      "nom": "Le Monde, économie",
+      "rubrique": "economie",
+      "type": "rss",
+      "url": "https://www.lemonde.fr/economie/rss_full.xml"
+    },
+    {
+      "nom": "franceinfo, économie",
+      "rubrique": "economie",
+      "type": "rss",
+      "url": "https://www.francetvinfo.fr/economie.rss"
+    },
+    {
+      "nom": "BBC Business",
+      "rubrique": "economie",
+      "type": "rss",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+    },
+    {
+      "nom": "CNBC Économie",
+      "rubrique": "economie",
+      "type": "rss",
+      "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html"
+    },
+    {
+      "nom": "Réserve fédérale",
+      "rubrique": "economie",
+      "type": "rss",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml"
+    },
+    {
+      "nom": "BCE",
+      "rubrique": "economie",
+      "type": "rss",
+      "url": "https://www.ecb.europa.eu/rss/press.html"
+    },
+    {
+      "nom": "Banque d'Angleterre",
+      "rubrique": "economie",
+      "type": "rss",
+      "url": "https://www.bankofengland.co.uk/rss/news"
+    },
+    {
+      "nom": "ONS (Royaume-Uni)",
+      "rubrique": "economie",
+      "type": "rss",
+      "url": "https://www.ons.gov.uk/releasecalendar?rss"
+    },
+    {
+      "nom": "Insee",
+      "rubrique": "economie",
+      "type": "rss",
+      "url": "https://www.insee.fr/fr/flux/1"
+    },
+    {
+      "nom": "Ars Technica",
+      "rubrique": "tech",
+      "type": "rss",
+      "url": "https://feeds.arstechnica.com/arstechnica/index"
+    },
+    {
+      "nom": "MIT Technology Review",
+      "rubrique": "tech",
+      "type": "rss",
+      "url": "https://www.technologyreview.com/feed/"
+    }
   ]
 }
