@@ -168,12 +168,7 @@
       "reactions": [
         "🧐"
       ],
-      "reponses": [
-        "Un sophisme ? Voilà un tour d'illusionniste, une magie noire déguisée en raisonnement. Démasquons-le : on réfute l'argument, non la personne. Le mage de la Zone Libre a parlé.",
-        "Prudence, ce sortilège est connu des grimoires : il donne l'apparence d'une preuve sans en avoir la substance. Le mage de la Zone Libre a parlé."
-      ],
-      "probabilite_reponse": 1,
-      "delai_reponse_secondes": 0
+      "_note": "Depuis décembre 2026, le logicien répond lui-même sur ces mots (analyse du message visé) : le mage ne fait plus que réagir 🧐, pour que les deux bots ne parlent pas en même temps."
     },
     {
       "nom": "Magie blanche : sources et rigueur",
