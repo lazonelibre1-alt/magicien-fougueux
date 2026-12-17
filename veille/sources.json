@@ -38,12 +38,6 @@
       "max": 40
     },
     {
-      "nom": "ESA (actualités spatiales)",
-      "rubrique": "sciences",
-      "type": "rss",
-      "url": "http://www.esa.int/rssfeed/Our_Activities/Space_News"
-    },
-    {
       "nom": "ESA",
       "rubrique": "sciences",
       "type": "rss",
