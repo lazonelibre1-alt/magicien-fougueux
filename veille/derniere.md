@@ -1,0 +1,435 @@
+# Veille du 2026-12-19 16:52 UTC : 398 éléments de moins de 72 h (30/31 sources lues)
+
+## international
+### ONU Info
+- 18/12 12:00 Afghanistan : la double peine des femmes — https://news.un.org/feed/view/fr/story/2026/12/1160040
+- 18/12 12:00 En RDC, le Conseil de sécurité ouvre la voie à un retour des Casques bleus au Sud-Kivu — https://news.un.org/feed/view/fr/story/2026/12/1160045
+- 18/12 12:00 Gaza : faute de moyens, l’OMS prévoit jusqu’à six ans d’attente pour équiper les amputés de prothèse — https://news.un.org/feed/view/fr/story/2026/12/1160039
+- 18/12 12:00 Avant son départ, Guterres appelle à poursuivre la réforme de l’ONU — https://news.un.org/feed/view/fr/story/2026/12/1160043
+- 18/12 12:00 Liban : l’ONU aménage le retrait des Casques bleus sans trancher l’après-FINUL — https://news.un.org/feed/view/fr/story/2026/12/1160041
+- 18/12 12:00 Près de la moitié des migrants internationaux vivent dans leur région d’origine — https://news.un.org/feed/view/fr/story/2026/12/1160038
+- 17/12 12:00 L’adieu du Conseil de sécurité à Guterres, un rare moment d’unité — https://news.un.org/feed/view/fr/story/2026/12/1160037
+- 17/12 12:00 Les crimes contre les Casques bleus restent largement impunis, selon un rapport de l’ONU — https://news.un.org/feed/view/fr/story/2026/12/1160036
+- 17/12 12:00 Soudan du Sud : le nombre de victimes civiles bondit d'un tiers en trois mois — https://news.un.org/feed/view/fr/story/2026/12/1160031
+- 17/12 12:00 RDC : Ebola recule dans les provinces épargnées par l’insécurité, mais persiste dans les zones de violences — https://news.un.org/feed/view/fr/story/2026/12/1160034
+- 17/12 12:00 Golan syrien : la mort de quatre Casques bleus ravive les tensions autour de la présence militaire israélienne — https://news.un.org/feed/view/fr/story/2026/12/1160035
+- 17/12 12:00 Cisjordanie : la colonisation israélienne s’accélère malgré les injonctions de l’ONU — https://news.un.org/feed/view/fr/story/2026/12/1160033
+- 17/12 12:00 Corne de l’Afrique : le chef de l’ONU s’inquiète des répercussions régionales de la guerre au Soudan — https://news.un.org/feed/view/fr/story/2026/12/1160032
+- 17/12 12:00 Yémen : un million de civils pris au piège dans Taëz assiégée — https://news.un.org/feed/view/fr/story/2026/12/1160030
+### Le Monde, international
+- 19/12 16:39 La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables » — https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html
+- 19/12 16:00 En Corée du Sud, la grande ruée sur les calendriers des banques, censés porter chance — https://www.lemonde.fr/economie/article/2026/12/19/en-coree-du-sud-la-grande-ruee-sur-les-calendriers-des-banques-censes-porter-chance_6823432_3234.html
+- 19/12 15:40 EN DIRECT, guerre en Ukraine : Emmanuel Macron dénonce la poursuite de l’« escalade » russe en mer Noire après l’attaque de navires marchands — https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-emmanuel-macron-denonce-la-poursuite-de-l-escalade-russe-en-mer-noire-apres-l-attaque-de-navires-marchands_6821338_3210.html
+- 19/12 13:00 Au Liban, l’épreuve de force entre le Hezbollah et les autorités ravive les fractures de la société : « Pourquoi jouer la carte de la rue ? » — https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-epreuve-de-force-entre-le-hezbollah-et-les-autorites-ravive-les-fractures-de-la-societe-pourquoi-jouer-la-carte-de-la-rue_6823423_3210.html
+- 19/12 13:00 CAN 2028 : l’Afrique ne sait toujours pas où se déroulera la compétition — https://www.lemonde.fr/afrique/article/2026/12/19/can-2028-l-afrique-ne-sait-toujours-pas-ou-se-deroulera-la-competition_6823421_3212.html
+- 19/12 12:06 A Lampedusa, deux nouveaux corps retrouvés après le naufrage d’un canot contre les rochers de l’île, portant le bilan à 19 morts — https://www.lemonde.fr/international/article/2026/12/19/a-lampedusa-deux-nouveaux-corps-retrouves-apres-le-naufrage-d-un-canot-contre-les-rochers-de-l-ile-portant-le-bilan-a-17-morts_6823417_3210.html
+- 19/12 11:28 A Berlin, dix ans après l’attentat contre un marché de Noël, Friedrich Merz rend hommage aux victimes — https://www.lemonde.fr/international/article/2026/12/19/a-berlin-dix-ans-apres-l-attentat-contre-un-marche-de-noel-friedrich-merz-rend-hommage-aux-victimes_6823414_3210.html
+- 19/12 11:18 A Gaza, plusieurs membres d’une même famille tués par un bombardement israélien — https://www.lemonde.fr/international/article/2026/12/19/a-gaza-plusieurs-membres-d-une-meme-famille-tues-par-un-bombardement-israelien_6823413_3210.html
+- 19/12 09:00 Ebola : le photographe Philémon Barbier raconte l’épicentre de l’épidémie en République démocratique du Congo — https://www.lemonde.fr/videos/video/2026/12/19/ebola-le-photographe-philemon-barbier-raconte-l-epicentre-de-l-epidemie-en-republique-democratique-du-congo_6823400_1669088.html
+- 19/12 08:40 L’Allemagne signe l’acquisition de 50 % de KNDS et contrôle le groupe d’armement terrestre à parité avec la France — https://www.lemonde.fr/economie/article/2026/12/19/l-allemagne-signe-l-acquisition-de-50-de-knds-et-controle-le-groupe-d-armement-terrestre-a-parite-avec-la-france_6823397_3234.html
+- 19/12 08:24 « Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama — https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html
+- 19/12 07:34 Giorgia Meloni exige de nouvelles règles européennes favorables aux moteurs thermiques pour valider l’accord sur le « made in Europe » — https://www.lemonde.fr/economie/article/2026/12/19/giorgia-meloni-exige-de-nouvelles-regles-europeennes-favorables-aux-moteurs-thermiques-pour-valider-l-accord-sur-le-made-in-europe_6823393_3234.html
+- 19/12 07:27 Au Liban, l’ONU acte le retrait d’une Finul affaiblie, laissant craindre un « vide sécuritaire » dans le sud du pays — https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-onu-acte-le-retrait-d-une-finul-affaiblie-laissant-craindre-un-vide-securitaire-dans-le-sud-du-pays_6823391_3210.html
+- 19/12 07:00 Débris de drones, hérissons antichars, carcasses de dauphins, nids de flamants roses abandonnés… Au cœur du parc national des limans de Touzly, les ravages de la guerre en Ukraine — https://www.lemonde.fr/m-le-mag/article/2026/12/19/debris-de-drones-herissons-antichars-carcasses-de-dauphins-nids-de-flamants-roses-abandonnes-au-c-ur-du-parc-national-des-limans-de-touzly-les-ravages-de-la-guerre-en-ukraine_6823389_4500055.html
+- 19/12 05:00 Entre la France et Israël, l’amorce d’un dégel diplomatique — https://www.lemonde.fr/international/article/2026/12/19/entre-la-france-et-israel-l-amorce-d-un-degel-diplomatique_6823352_3210.html
+- 19/12 04:42 L’administration Trump approuve la vente d’armes à Israël pour près de 7 milliards de dollars — https://www.lemonde.fr/international/article/2026/12/19/l-administration-trump-approuve-la-vente-d-armes-a-israel-pour-pres-de-7-milliards-de-dollars_6823315_3210.html
+- 19/12 04:30 Le Rwanda va accueillir des migrants expulsés d’Europe : « L’idée est de leur montrer qu’emprunter ces routes dangereuses ne sert plus à rien » — https://www.lemonde.fr/afrique/article/2026/12/19/le-rwanda-va-accueillir-des-migrants-expulses-d-europe-l-idee-est-de-leur-montrer-qu-emprunter-ces-routes-dangereuses-ne-sert-plus-a-rien_6823284_3212.html
+- 19/12 02:57 Au Pérou, une coulée de boue fait au moins 21 morts dans un village de montagne — https://www.lemonde.fr/international/article/2026/12/19/au-perou-une-coulee-de-boue-fait-au-moins-21-morts_6823117_3210.html
+- 19/12 02:40 Les Etats-Unis ouvrent la voie à l’expulsion de milliers de réfugiés somaliens n’ayant pas le statut de résident permanent — https://www.lemonde.fr/international/article/2026/12/19/les-etats-unis-ouvrent-la-voie-a-l-expulsion-de-milliers-de-refugies-somaliens-n-ayant-pas-le-statut-de-resident-permanent_6823084_3210.html
+- 19/12 00:57 Un militaire américain reconnu coupable de fraude pour avoir misé sur la chute de Nicolas Maduro, tout en étant impliqué dans sa capture — https://www.lemonde.fr/international/article/2026/12/19/un-militaire-americain-reconnu-coupable-de-fraude-pour-avoir-mise-sur-la-chute-de-nicolas-maduro-tout-en-etant-implique-dans-sa-capture_6823018_3210.html
+### RFI
+- 19/12 15:10 La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire — https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire
+- 19/12 13:56 États-Unis: Washington autorise près de sept milliards de dollars de vente d'armes à Israël — https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-washington-autorise-pr%C3%A8s-de-sept-milliards-de-dollars-de-vente-d-armes-%C3%A0-isra%C3%ABl
+- 19/12 13:48 Mobilisation du 19 décembre: pour le gouvernement, l'enjeu est de «faire oublier le fiasco du 17 octobre» — https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261219-mobilisation-du-19-d%C3%A9cembre-pour-le-gouvernement-l-enjeu-est-de-faire-oublier-le-fiasco-du-17-octobre
+- 19/12 13:32 Australie: des pénuries chez la chaîne de supermarchés Woolworth après une cyberattaque — https://www.rfi.fr/fr/asie-pacifique/20261219-australie-des-p%C3%A9nuries-chez-la-cha%C3%AEne-de-supermarch%C3%A9s-woolworth-apr%C3%A8s-une-cyberattaque
+- 19/12 10:21 États-Unis: un militaire du commando ayant capturé Maduro reconnu coupable d'avoir parié sur sa chute — https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-un-militaire-du-commando-ayant-captur%C3%A9-maduro-reconnu-coupable-d-avoir-pari%C3%A9-sur-sa-chute
+- 19/12 09:46 EN DIRECT - Mobilisation du 19 décembre: une journée très peu suivie face à un dispositif policier massif — https://www.rfi.fr/fr/france/20261219-ri
+- 19/12 09:35 Centrafrique: après la «Journée sans information», les journalistes toujours menacés — https://www.rfi.fr/fr/podcasts/menaces-sur-l-information/20261219-centrafrique-apr%C3%A8s-la-journ%C3%A9e-sans-information-les-journalistes-toujours-menac%C3%A9s
+- 19/12 09:21 Ukraine: des adolescentes manipulées par la Russie pour tuer des soldats ukraniens — https://www.rfi.fr/fr/europe/20261219-adolescentes-manipul%C3%A9es-par-la-russie-pour-tuer-des-soldats-ukraniensdol
+- 19/12 08:53 En Amérique latine, El Niño fait des ravages dans certains pays du continent — https://www.rfi.fr/fr/am%C3%A9riques/20261219-en-am%C3%A9rique-latine-el-ni%C3%B1o-fait-des-ravages-dans-certains-pays-du-continent
+- 19/12 08:06 «Dune 3» : l'avant-première officielle en Chine annulée après une allusion au dalaï-lama — https://www.rfi.fr/fr/asie-pacifique/20261219-dune-3-l-avant-premi%C3%A8re-officielle-en-chine-annul%C3%A9e-apr%C3%A8s-une-allusion-au-dala%C3%AF-lama
+- 19/12 07:58 Mobilisation du 19 décembre: «La doctrine du maintien de l'ordre s'est durcie», selon l'historien Sylvain Boulouque — https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261219-mobilisation-du-19-d%C3%A9cembre-la-doctrine-du-maintien-de-l-ordre-s-est-durcie
+- 19/12 07:31 Chili: un an après l'élection de José Antonio Kast, le taux de chômage au plus haut et un pays en récession — https://www.rfi.fr/fr/am%C3%A9riques/20261219-chili-un-an-apr%C3%A8s-l-%C3%A9lection-de-jos%C3%A9-antonio-kast-le-taux-de-ch%C3%B4mage-au-plus-haut-et-un-pays-en-r%C3%A9cession
+- 19/12 07:11 Vote à 16 ans: ces pays l’autorisent déjà, la France va-t-elle suivre? — https://www.rfi.fr/fr/monde/20261219-vote-%C3%A0-16-ans-ces-pays-l-autorisent-d%C3%A9j%C3%A0-la-france-va-t-elle-suivre
+- 19/12 06:50 Vols habités dans l'espace: derrière l'ambition de l'Europe, quelques projets concrets — https://www.rfi.fr/fr/europe/20261219-vols-habit%C3%A9s-dans-l-espace-derri%C3%A8re-l-ambition-de-l-europe-quelques-projets-concrets
+- 19/12 06:29 États-Unis: Luigi Mangione condamné à 35 ans de prison pour le meurtre du patron d'UnitedHealthcare — https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-luigi-mangione-condamn%C3%A9-%C3%A0-35-ans-de-prison-pour-le-meurtre-du-patron-d-unitedhealthcare
+- 19/12 06:18 Irak: une localité tenue par une milice pro-Iran retourne sous le giron gouvernemental — https://www.rfi.fr/fr/moyen-orient/20261219-irak-une-localit%C3%A9-tenue-par-une-milice-pro-iran-retourne-sous-le-giron-gouvernemental
+- 19/12 06:01 De Copernic à CRISPR: six découvertes scientifiques qui ont bouleversé notre vision du monde — https://www.rfi.fr/fr/connaissances/20261219-de-copernic-%C3%A0-crispr-six-d%C3%A9couvertes-scientifiques-qui-ont-boulevers%C3%A9-notre-vision-du-monde
+- 19/12 05:54 Cisjordanie occupée: à Ofra, le démantèlement d'avant-postes provoque la colère des colons — https://www.rfi.fr/fr/moyen-orient/20261219-cisjordanie-occup%C3%A9e-%C3%A0-ofra-le-d%C3%A9mant%C3%A8lement-d-avant-postes-provoque-la-col%C3%A8re-des-colons
+- 19/12 05:42 À Gaza, plus de 6000 personnes sont toujours dans l'attente d'une prothèse alerte l'OMS — https://www.rfi.fr/fr/moyen-orient/20261219-%C3%A0-gaza-plus-de-6000-personnes-sont-toujours-dans-l-attente-d-une-proth%C3%A8se-alerte-l-oms
+- 18/12 23:04 France : des lycéens envoyés en volontariat dans l'armée israélienne — https://www.rfi.fr/fr/france/20261218-france-des-lyc%C3%A9ens-envoy%C3%A9s-en-volontariat-dans-l-arm%C3%A9e-isra%C3%A9lienne
+- 18/12 22:51 Gaza : Gadi Eisenkot exclut un retrait israélien «dans un avenir proche» — https://www.rfi.fr/fr/moyen-orient/20261218-gaza-gadi-eisenkot-exclut-un-retrait-isra%C3%A9lien-dans-un-avenir-proche
+- 18/12 20:32 France: le budget 2027 définitivement adopté au terme d'un long marathon — https://www.rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon
+- 18/12 19:16 France: un dernier samedi de mobilisation avant Noël, sous haute surveillance — https://www.rfi.fr/fr/france/20261218-france-un-dernier-samedi-de-mobilisation-avant-no%C3%ABl-sous-haute-surveillance
+### franceinfo, monde
+- 19/12 16:05 Struffoli, mostaccioli… Un Noël gourmand dans les rues de Naples — https://www.franceinfo.fr/replay-jt/france-2/13-heures/struffoli-mostaccioli-voyage-gourmand-a-naples-pour-noel_8336574.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 15:42 La tempête Diane déferle sur le littoral atlantique, des rafales à 100 km/h attendues samedi soir sur l'ouest de la France — https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/la-tempete-diane-deferle-sur-le-littoral-atlantique-des-rafales-de-100-km-h-attendues-samedi-soir-sur-l-ouest-de-la-france_8336622.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 15:18 Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne ? — https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 14:46 Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou — https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 14:23 Le musée Guggenheim de New York réduit ses effectifs après l'ouverture de celui d'Abou Dhabi — https://www.franceinfo.fr/culture/arts-expos/le-musee-guggenheim-de-new-york-reduit-ses-effectifs-apres-l-ouverture-de-celui-d-abou-dhabi_8336565.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 14:13 Le bilan du naufrage d'une embarcation de migrants près de Lampedusa atteint 19 morts — https://www.franceinfo.fr/monde/europe/migrants/le-bilan-du-naufrage-d-une-embarcation-de-migrants-pres-de-lampedusa-atteint-19-morts_8336568.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 14:08 Le Hamas dénonce un "mépris flagrant" du cessez-le-feu après les propos de Gadi Eisenkot, qui ne veut pas quitter Gaza dans un "avenir proche" — https://www.franceinfo.fr/monde/palestine/gaza/le-hamas-denonce-un-mepris-flagrant-du-cessez-le-feu-a-gaza-apres-les-propos-de-gadi-eisenkot_8336553.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 14:03 En Pologne, les députés s’attaquent aux dangers de l’alcool avec une nouvelle législation pour encadrer sa vente et sa promotion — https://www.franceinfo.fr/monde/europe/en-pologne-les-deputes-s-attaquent-aux-dangers-de-l-alcool-avec-une-nouvelle-legislation-pour-encadrer-sa-vente-et-sa-promotion_8336304.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 13:03 La compagnie ferroviaire publique espagnole annonce avoir été la cible d'une cyberattaque — https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-compagnie-ferroviaire-publique-espagnole-annonce-avoir-ete-la-cible-d-une-cyberattaque_8336514.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 12:42 Plusieurs membres d'une même famille tués dans une frappe israélienne à Gaza — https://www.franceinfo.fr/monde/proche-orient/israel-palestine/plusieurs-membres-d-une-meme-famille-tues-dans-une-frappe-israelienne-a-gaza_8336367.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 11:08 Un étudiant a reconstitué grâce à l'IA des documents déchiquetés de l'affaire Epstein — https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/un-etudiant-a-reconstitue-grace-a-l-ia-des-documents-dechiquetes-de-l-affaire-epstein_8336280.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 11:05 Dix ans après l'attentat contre le marché de Noël de Berlin, Friedrich Merz rend hommage aux victimes — https://www.franceinfo.fr/monde/europe/attaque-au-camion-a-berlin/dix-ans-apres-l-attentat-contre-un-marche-de-noel-a-berlin-friedrich-merz-rend-hommage-aux-victimes_8336403.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 10:42 Un militaire américain reconnu coupable pour des paris sur la chute de Nicolas Maduro — https://www.franceinfo.fr/monde/venezuela/un-militaire-americain-reconnu-coupable-pour-des-paris-sur-la-chute-de-nicolas-maduro_8336382.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 10:10 Le groupe sud-coréen BTS rend hommage au cuisinier chinois tué dans le métro de New York — https://www.franceinfo.fr/culture/musique/le-groupe-sud-coreen-bts-rend-hommage-au-cuisinier-chinois-tue-dans-le-metro-de-new-york_8336319.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 09:00 "Wikipédia fait face à de grands défis pour les années à venir" explique le directeur exécutif de Wikimédia France. — https://www.franceinfo.fr/internet/securite-sur-internet/wikipedia-fait-face-a-de-grands-defis-pour-les-annees-a-venir-explique-le-directeur-executif-de-wikimedia-france_8334834.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 08:46 Washington autorise près de 7 milliards de dollars de vente d'armes à Israël — https://www.franceinfo.fr/monde/israel/washington-autorise-pres-de-7-milliards-de-dollars-de-vente-d-armes-a-israel_8336205.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 07:38 L'avant-première officielle de "Dune 3" annulée en Chine, après une polémique autour d'un costume inspiré du dalaï-lama — https://www.franceinfo.fr/culture/cinema/l-avant-premiere-officielle-de-dune-3-annulee-en-chine-apres-une-polemique-autour-d-un-costume-inspire-du-dalai-lama_8336250.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 07:38 Belgique : deux détenus se font la belle — https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/belgique-deux-detenus-se-font-la-belle_8336253.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 07:22 Les traversées tragiques des migrants — https://www.franceinfo.fr/replay-jt/franceinfo/21h-minuit/23-heures/les-traversees-tragiques-des-migrants_8336241.html#xtor=RSS-3-%5Bmonde%5D
+- 19/12 06:36 Des pluies liées au phénomène El Niño font 11 morts et 12 disparus en Equateur — https://www.franceinfo.fr/environnement/crise-climatique/el-nino/des-pluies-liees-au-phenomene-el-nino-font-11-morts-et-12-disparus-en-equateur_8336202.html#xtor=RSS-3-%5Bmonde%5D
+### BBC World
+- 19/12 16:20 Romania accuses Russia of attacking three cargo ships in Nato country's waters — https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss
+- 19/12 15:59 Ukraine says it has identified suspect in Kyiv car bomb that killed senior general — https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss
+- 19/12 13:01 Sydney to host William's environmental Earthshot Prize in 2027 — https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss
+- 19/12 12:37 Dune distributor apologises for costume designer's comments after China premiere cancelled — https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss
+- 19/12 07:27 US says thousands of Somali refugees could be deported — https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss
+- 19/12 05:13 Ukraine strikes Russian bridge to Crimea, Russia says — https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss
+- 19/12 04:47 Fiji extends state of disaster as El Niño fuels severe drought — https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss
+- 19/12 03:33 Release of new Epstein files faces uncertain path even with new law, legal experts say — https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss
+- 19/12 03:10 Japan approves major defence spending boost in response to 'strong sense of crisis' — https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss
+- 19/12 01:58 How Tulum's 'barefoot-luxury' tourism boom went bust — https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss
+- 19/12 01:13 I make unsettling, spiky outfits out of the tools I used as a child labourer — https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss
+- 19/12 00:33 'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony — https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss
+- 19/12 00:28 'I feel like a beggar' - the financial burden cancer patients face in Kenya — https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss
+- 19/12 00:16 Emotional testimony and an apology: Inside Luigi Mangione’s sentencing — https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss
+- 19/12 00:12 US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal — https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss
+- 19/12 00:01 A little boy's thank you letter takes this Indian film to Oscars — https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss
+- 18/12 23:54 Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO — https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss
+- 18/12 23:01 Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him — https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss
+- 18/12 21:18 Chile firefighters and forestry workers get long jail terms for starting deadly blazes — https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss
+- 18/12 19:57 UN peacekeepers to phase out Lebanon withdrawal over next year — https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss
+- 18/12 19:55 Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial — https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss
+- 18/12 14:21 US fans enjoy 'Dunesday' as blockbuster films released on same day — https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss
+- 18/12 02:38 Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down — https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss
+- 17/12 22:41 Watch: Why is the US population growing at its lowest rate in history? — https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss
+- 17/12 07:52 Watch: Moment Trump's last-minute veto of Epstein bill is read to House — https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss
+### Al Jazeera
+- 19/12 16:46 ‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy — https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss
+- 19/12 15:45 Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit — https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss
+- 19/12 15:11 Jerusalem Daily: Israel tightens grip on occupied West Bank — https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss
+- 19/12 15:11 US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others — https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss
+- 19/12 14:30 Liverpool vs Tottenham Hotspur LIVE: Premier League — https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss
+- 19/12 14:28 Mahjong revival: Why young Americans are trading phones for tiles — https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss
+- 19/12 14:07 Russian strike kills a child in Ukraine’s Zaporizhzhia — https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss
+- 19/12 13:41 Nepal, Syria press Israel for accountability over peacekeepers’ deaths — https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss
+- 19/12 13:33 Is Israel funding five Palestinian armed groups accused of Gaza war crimes? — https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss
+- 19/12 13:29 Iran targets ship-to-ship transfers – can it drive down Hormuz shipping? — https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss
+- 19/12 13:26 France deploys 70,000 police nationwide ahead of cost-of-living protests — https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss
+- 19/12 13:21 Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia — https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss
+- 19/12 12:58 Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting — https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss
+- 19/12 12:35 Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US — https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss
+- 19/12 12:27 Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers — https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss
+- 19/12 12:10 Displaced Iraqis return home as Kataib Hezbollah withdraws — https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss
+- 19/12 11:55 Mourinho rules out Endrick exit from Real Madrid amid game time concerns — https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss
+- 19/12 11:30 Why is the world fighting over AI chips? — https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss
+- 19/12 11:20 UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission — https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss
+- 19/12 11:17 Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups — https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss
+- 19/12 11:08 What is the scale of Israel’s ‘operation’ in the occupied West Bank? — https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss
+- 19/12 11:03 Proposed $7bn US weapons deal for Israel: What we know — https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss
+- 19/12 11:00 India’s food safety crisis: A growing threat to public health — https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss
+- 19/12 10:35 Israeli air attack on central Gaza kills mother and her teenage daughter — https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss
+- 19/12 10:17 Powerful floods leave 11 dead and more missing in Ecuador — https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss
+### DW
+- 19/12 12:34 Niger: Expulsion of Mahamid Arabs leaves future uncertain for all — https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf
+- 19/12 07:24 Viktor Orban weaved a repressive web of state surveillance in Hungary — https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf
+- 18/12 19:17 What will happen to Epstein files after Congress overrides Trump veto? — https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf
+- 18/12 17:33 Germany calls for 'safe sea routes' amid Ukraine, Iran wars — https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf
+- 18/12 14:51 China warns Japan to 'stop crossing the line' on Taiwan — https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf
+- 18/12 13:35 What Sara Duterte's ouster means for Philippine politics — https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf
+- 18/12 11:03 Are Serbia and the EU turning a new page? — https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129?maca=en-rss-en-world-4025-rdf
+- 18/12 08:29 Why UN's search for a new leader has proven to be so difficult — https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-world-4025-rdf
+- 18/12 06:39 A reset of diplomatic ties between the EU and the Sahel? — https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135?maca=en-rss-en-world-4025-rdf
+- 17/12 19:32 Israel-Syria security deal in high demand, but details still unclear — https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-world-4025-rdf
+- 17/12 19:15 US Congress overrides Trump's veto of Epstein files bill — https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf
+- 17/12 14:54 ECB raises interest rates again amid Iran war energy inflation — https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf
+### NPR World
+- 19/12 11:58 As in-laws take their property, these widows have no time to mourn — https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya
+- 18/12 23:51 In Italy, a new generation of peace activists pushes back as European countries rearm — https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm
+- 18/12 11:00 U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world' — https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres
+- 18/12 10:00 As data centers boom in Brazil, some Brazilians worry about climate impacts — https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas
+- 18/12 09:11 After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait' — https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account
+- 18/12 09:06 Britain's prime minister proposes abolishing the unelected House of Lords — https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords
+- 17/12 22:09 The EU fines TikTok $2 billion over its 'addictive' design — https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok
+- 17/12 12:13 Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case — https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick
+- 17/12 10:22 Philippine senators find Sara Duterte guilty of having unexplained wealth — https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial
+- 17/12 09:26 Four states are suing AI giants. New Mexico's attorney general explains why — https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez
+### Just Security
+- 18/12 15:00 OLC’s Unconvincing Effort to Facilitate the Unlawful Exclusion of Millions of Foreign U.S. Residents from the Census Count — https://www.justsecurity.org/179802/olc-unlawful-exclusion-foreign-residents-census/?utm_source=rss&utm_medium=rss&utm_campaign=olc-unlawful-exclusion-foreign-residents-census
+- 18/12 14:04 In Third-Country Deportation Case, Supreme Court Should Reject False Analogy to Expedited Removal — https://www.justsecurity.org/179477/third-country-deportation-case-scotus-false-analogy/?utm_source=rss&utm_medium=rss&utm_campaign=third-country-deportation-case-scotus-false-analogy
+- 18/12 13:49 Congress Needs a Foreign Assistance Commission — https://www.justsecurity.org/179376/congress-needs-a-foreign-assistance-commission/?utm_source=rss&utm_medium=rss&utm_campaign=congress-needs-a-foreign-assistance-commission
+- 18/12 13:23 Early Edition: December 18, 2026 — https://www.justsecurity.org/179779/early-edition-december-18-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-18-2026
+- 18/12 05:01 Timeline of Boat Strikes and Related Actions — https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions
+- 17/12 14:14 The ITAR Needs a Capability Test, Not an “Autonomy” Test — https://www.justsecurity.org/166640/itar-capability-test-autonomous-technology/?utm_source=rss&utm_medium=rss&utm_campaign=itar-capability-test-autonomous-technology
+- 17/12 14:04 The Trust Deficit: How U.S Foreign Policy is Reshaping Global AI Procurement — https://www.justsecurity.org/177981/foreign-policy-global-ai-procurement/?utm_source=rss&utm_medium=rss&utm_campaign=foreign-policy-global-ai-procurement
+- 17/12 13:51 Another Russian Demand to Stymie the Peace Process? — https://www.justsecurity.org/179135/russian-demand-europe-peace-process/?utm_source=rss&utm_medium=rss&utm_campaign=russian-demand-europe-peace-process
+- 17/12 13:15 Early Edition: December 17, 2026 — https://www.justsecurity.org/179308/early-edition-december-17-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-17-2026
+### The Kyiv Independent
+- 19/12 16:41 Exclusive: Drone chief Magyar unveils Operation Griffin's Claws, Kyiv's master plan to cut off Crimea — https://kyivindependent.com/exclusive-drone-chief-magyar-unveils-operation-griffins-claws-kyivs-master-plan-to-cut-off-crimea/
+- 19/12 16:18 The US should do more to protect Ukraine's energy system — https://kyivindependent.com/the-us-should-do-more-to-protect-ukraines-energy-system/
+- 19/12 16:15 Belarus smuggler balloon hits Ryanair plane in Lithuania airport — https://kyivindependent.com/belarus-smuggler-balloon-hits-ryanair-plane-in-lithuania-airport/
+- 19/12 14:38 Ukraine's drone chief Magyar on record Russian losses, isolating Crimea, and the future of war — https://kyivindependent.com/ukraines-drone-chief-magyar-on-record-russian-losses-isolating-crimea-and-the-future-of-war/
+- 19/12 14:37 World Aquatics freezes Russia's place in women's water polo after Portugal enforces EU sports ban — https://kyivindependent.com/world-aquatics-freezes-russias-place-in-womens-water-polo-after-portugal-enforces-eu-sports-ban/
+- 19/12 12:39 Stalin is back in fashion in Russia — https://kyivindependent.com/stalin-is-back-in-fashion-in-russia/
+- 19/12 12:33 Japan pledges $3.5 billion World Bank 2027 budget support to Ukraine, Zelensky says — https://kyivindependent.com/japan-pledges-3-5-billion-world-bank-2027-budget-support-to-ukraine-zelensky-says/
+- 19/12 10:50 SBU formally identifies suspect behind Kyiv car bomb attack that killed 3 military servicemen — https://kyivindependent.com/sbu-formally-identifies-suspect-behind-kyiv-car-bomb-attack-that-killed-3-military-servicemen/
+- 19/12 10:06 Russian attacks kill 8, injure at least 42 across Ukraine over past day — https://kyivindependent.com/russian-attacks-kill-8-injure-at-least-39-across-ukraine-over-past-day-as-russia-deploys-attack-helicopter-against-civilians/
+- 19/12 07:52 General Staff: Russia has lost 1,694,757 troops in Ukraine since Feb. 24, 2022 — https://kyivindependent.com/general-staff-russia-has-lost-1-694-757-troops-in-ukraine-since-feb-24-2022/
+- 19/12 05:50 Smoke seen near aviation plant in Russia's Rostov Oblast amid Ukrainian attack — https://kyivindependent.com/smoke-seen-near-aviation-plant-in-russias-rostov-oblast-amid-ukrainian-attack/
+- 19/12 02:21 UN Security Council to appoint caretaker after failing to agree on new secretary-general, diplomats say — https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/
+- 19/12 01:00 Russian attack on Zaporizhzhia kills 1, injures 3, including 5-year-old child — https://kyivindependent.com/russian-attack-on-zaporizhzhia-kills-1-injures-3-including-5-year-old-child/
+- 19/12 00:18 Drones strike 3 ships off Romania's Black Sea coast — https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/
+- 18/12 21:05 Ukraine's General Staff confirms that it struck Russia's Ilsky oil refinery — https://kyivindependent.com/ukraine-reportedly-strikes-russias-ilsky-oil-refinery/
+
+## economie
+### Le Monde, économie
+- 19/12 13:00 Toulouse, perpétuellement embouteillée, cherche des voies de sortie — https://www.lemonde.fr/economie/article/2026/12/19/toulouse-perpetuellement-embouteillee-cherche-des-voies-de-sortie_6823426_3234.html
+- 19/12 12:39 « Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste » — https://www.lemonde.fr/politique/article/2026/12/19/frontieres-un-organe-d-influence-a-but-lucratif-pour-erik-tegner-je-suis-plus-chef-d-entreprise-que-journaliste_6823418_823448.html
+- 19/12 12:00 Airbus, à l’étroit dans ses sites de l’agglomération de Toulouse, divise les riverains avec son projet de nouvelle usine — https://www.lemonde.fr/economie/article/2026/12/19/airbus-a-l-etroit-dans-ses-sites-de-l-agglomeration-de-toulouse-divise-les-riverains-avec-son-projet-de-nouvelle-usine_6823416_3234.html
+- 19/12 11:30 Budget 2027 : des économies sur les politiques de l’emploi et une taxation plus forte des indemnités — https://www.lemonde.fr/politique/article/2026/12/19/budget-2027-des-economies-sur-les-politiques-de-l-emploi-et-une-taxation-plus-forte-des-indemnites_6823415_823448.html
+- 19/12 09:10 Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande — https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html
+- 19/12 08:54 Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR — https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html
+- 19/12 05:30 Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat — https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html
+- 19/12 05:30 Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon — https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html
+- 19/12 05:00 Dominique Méda : « A droite, la compétition est engagée pour savoir qui amputera le plus les ressources de la Sécurité sociale » — https://www.lemonde.fr/idees/article/2026/12/19/dominique-meda-a-droite-la-competition-est-engagee-pour-savoir-qui-amputera-le-plus-les-ressources-de-la-securite-sociale_6823354_3232.html
+- 19/12 05:00 Le régime matrimonial est-il vraiment pour la vie ? — https://www.lemonde.fr/economie/article/2026/12/19/le-regime-matrimonial-est-il-vraiment-pour-la-vie_6823355_3234.html
+- 19/12 05:00 Dans les télécoms, la France perd la main sur des infrastructures critiques, comme les câbles sous-marins et l’Internet par satellite — https://www.lemonde.fr/economie/article/2026/12/19/dans-les-telecoms-la-france-perd-la-main-sur-des-infrastructures-critiques-comme-les-cables-sous-marins-et-l-internet-par-satellite_6823349_3234.html
+- 18/12 18:52 Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés — https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html
+- 18/12 18:00 Dans « Le Visage du capital », Laurent Binet relate sans temps mort le procès Lafarge — https://www.lemonde.fr/idees/article/2026/12/18/dans-le-visage-du-capital-laurent-binet-relate-sans-temps-mort-le-proces-lafarge_6822875_3232.html
+- 18/12 17:29 SNCF : le déraillement d’une rame d’essai Oxygène perturbe la ligne Paris-Orléans-Limoges-Toulouse et menace le calendrier du renouvellement des vieux trains Corail — https://www.lemonde.fr/economie/article/2026/12/18/sncf-le-deraillement-d-une-rame-d-essai-oxygene-perturbe-la-ligne-paris-orleans-limoges-toulouse-et-menace-le-calendrier-du-renouvellement-des-vieux-trains-corail_6822872_3234.html
+- 18/12 17:23 Airbags Takata : l’accord de médiation contesté — https://www.lemonde.fr/argent/article/2026/12/18/airbags-takata-l-accord-de-mediation-conteste_6822870_1657007.html
+- 18/12 16:11 Agriculture : Agrial et Terrena fusionnent pour former Orizera, la première coopérative de France — https://www.lemonde.fr/economie-francaise/article/2026/12/18/agriculture-agrial-et-terrena-fusionnent-pour-former-orizera-la-premiere-cooperative-de-france_6822857_1656968.html
+- 18/12 12:30 Serge Moati : disparition d’un « seigneur de la prise de vue » et compagnon de route de François Mitterrand — https://www.lemonde.fr/disparitions/article/2026/12/18/serge-moati-disparition-d-un-seigneur-de-la-prise-de-vue-et-compagnon-de-route-de-francois-mitterrand_6822823_3382.html
+### franceinfo, économie
+- 19/12 16:24 Les librairies Gibert, en redressement judiciaire, obtiennent six mois supplémentaires pour trouver "de nouveaux investisseurs" ou "un plan de cession" — https://www.franceinfo.fr/economie/les-librairies-gibert-en-redressement-judiciaire-obtiennent-six-mois-supplementaires-pour-trouver-de-nouveaux-investisseurs-ou-un-plan-de-cession_8336643.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 16:16 La viande végétale est-elle bonne pour la santé ? — https://www.franceinfo.fr/sante/alimentation/la-viande-vegetale-est-elle-bonne-pour-la-sante_8336607.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 16:07 Grande distribution : les supermarchés gagnent-ils vraiment si peu d'argent sur nos achats ? — https://www.franceinfo.fr/vrai-ou-fake/grande-distribution-les-supermarches-gagnent-ils-vraiment-si-peu-d-argent-sur-nos-achats_8336628.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 16:00 Les gilets jaunes sont nés d'une contestation rurale et périurbaine — https://www.franceinfo.fr/replay-radio/l-info-de-l-histoire/les-gilets-jaunes-sont-nes-d-une-contestation-rurale-et-periurbaine_8315580.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 16:00 Immobilier, villes, architecture : conseils de lecture — https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-villes-architecture-conseils-de-lecture_8315556.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 15:52 Le BHV, grand magasin historique, placé en liquidation judiciaire : 650 emplois menacés — https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-bhv-grand-magasin-historique-place-en-liquidation-judiciaire-650-emplois-menaces_8336559.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 15:25 Un vol Paris-Miami dérouté en Islande : que s’est-il passé ? — https://www.franceinfo.fr/replay-jt/france-2/13-heures/un-vol-paris-miami-deroute-en-islande-que-s-est-il-passe_8336502.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 13:45 Un vol d'Air France reliant Paris à Miami dérouté en Islande après le déclenchement d'une alarme en soute — https://www.franceinfo.fr/economie/transports/un-vol-d-air-france-reliant-paris-a-miami-deroute-en-islande-apres-le-declenchement-d-une-alarme-en-soute_8336556.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 11:52 Un incendie sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, cinq personnes légèrement blessées — https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 11:15 "L'impact du 17 octobre a été majeur" : les restaurateurs parisiens notent une baisse de la fréquentation depuis le début de la mobilisation — https://www.franceinfo.fr/societe/manifestations/l-impact-du-17-octobre-a-ete-majeur-les-restaurateurs-parisiens-notent-une-baisse-de-la-frequentation-depuis-le-debut-de-la-mobilisation_8335674.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 10:26 Pour réduire les déficits et lutter contre l'inflation, risque-t-on d'étouffer la croissance économique ? — https://www.franceinfo.fr/replay-radio/les-debats-de-l-eco/pour-reduire-les-deficits-et-lutter-contre-l-inflation-risque-t-on-d-etouffer-la-croissance-economique_8315592.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 09:49 Les budgets de l'État et de la Sécurité sociale pour 2027 définitivement adoptés — https://www.franceinfo.fr/economie/budget/les-budgets-de-l-etat-et-de-la-securite-sociale-pour-2027-definitivement-adoptes_8336331.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 09:31 "Un gâchis abominable" : après 170 ans, le BHV se dirige vers une liquidation judiciaire, les salariés désabusés — https://www.franceinfo.fr/economie/commerce/un-gachis-abominable-apres-170-ans-le-bhv-se-dirige-vers-une-liquidation-judiciaire-les-salaries-desabuses_8336265.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 09:14 Bouygues Telecom, Iliad, Orange et Altice signent un "accord engageant" en vue de la vente de SFR, toujours soumise à autorisation — https://www.franceinfo.fr/economie/telecom/rachat-de-sfr/bouygues-telecom-iliad-orange-et-altice-signent-un-accord-engageant-en-vue-de-la-vente-de-sfr-toujours-soumise-a-autorisation_8336298.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 08:36 "David Lisnard est un candidat extrêmement ambigu", lance Agnès Pannier-Runacher, co-responsable du programme de Gabriel Attal — https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/david-lisnard-est-un-candidat-extremement-ambigu-lance-agnes-pannier-runacher-co-responsable-du-programme-de-gabriel-attal_8307888.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 08:27 VIDÉO. Au lendemain de l'adoption du budget pour 2027, Roland Lescure assure "qu'on a rassuré les marchés et répondu aux crises" — https://www.franceinfo.fr/economie/budget/video-au-lendemain-de-l-adoption-du-budget-pour-2027-roland-lescure-assure-qu-on-a-rassure-les-marches-et-repondu-aux-crises_8336274.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 08:00 Pour les fêtes, les virements bancaires classiques marquent une pause — https://www.franceinfo.fr/replay-radio/c-est-mon-budget/pour-les-fetes-les-virements-bancaires-classiques-marquent-une-pause_8315613.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 08:00 Un tiers des salariés (37%) ont un salaire net inférieur à celui qu'ils avaient en 2021, quand on prend on compte l'inflation — https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/un-tiers-des-salaries-37-ont-un-salaire-net-inferieur-a-celui-qu-ils-avaient-en-2021-quand-on-prend-on-compte-l-inflation_8315610.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 08:00 À quelques jours de Noël, les grandes surfaces s'éclatent sur les réseaux sociaux — https://www.franceinfo.fr/replay-radio/l-il-de-julie/a-quelques-jours-de-noel-les-grandes-surfaces-s-eclatent-sur-les-reseaux-sociaux_8315601.html#xtor=RSS-3-%5Beconomie%5D
+- 19/12 07:16 Un vol d'Air France reliant Paris à Miami a atterri en urgence en Islande "à la suite du déclenchement d'une alarme en soute" — https://www.franceinfo.fr/economie/transports/un-vol-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande-a-la-suite-du-declenchement-d-une-alarme-en-soute_8336226.html#xtor=RSS-3-%5Beconomie%5D
+### BBC Business
+- 19/12 09:01 Late Christmas shopping surge 'essential' says retail association — https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss
+- 19/12 07:20 Is it still affordable to study in Bristol? — https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss
+- 19/12 07:12 Flat owners complain about 'unfair' service charges — https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss
+- 19/12 06:39 What's your total Christmas present spend? — https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss
+- 18/12 21:26 Gas bills to rise by £237 a year from January — https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss
+- 18/12 16:25 We have never seen this many cyber-attacks. This is why they're happening — https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss
+- 18/12 12:20 Cartel of building firms overcharged for schools and hospitals, regulator says — https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss
+- 18/12 10:28 Huge demand for Grand Theft Auto VI drives up shop sales — https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss
+- 18/12 08:12 Japan lifts interest rate again, ending the year with most hikes since 1989 — https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss
+- 18/12 07:48 Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed — https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss
+- 18/12 02:13 Crypto thefts soar past $9bn to new high, researchers say — https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss
+- 18/12 00:42 Can the Avengers assemble more job opportunities in the UK's film industry? — https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss
+- 18/12 00:02 Amazon versus Walmart – the race for faster delivery — https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss
+- 18/12 00:01 Why some cyclists run red lights - and what could stop them — https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss
+- 17/12 23:22 Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing — https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss
+- 17/12 20:47 House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details — https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss
+- 17/12 18:35 Christmas joy for Poundland workers after jobs are saved — https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss
+- 17/12 17:26 Housing, health and welfare: BBC reporters on what PM's plan means for you — https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss
+- 17/12 16:30 US lawmakers vote to ban Chinese vehicle sales until 2042 — https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss
+- 17/12 15:34 Interest rates held at 4% in knife-edge vote but February rise possible — https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss
+- 17/12 14:04 Poundland rescued in last-minute deal that will save more than 10,000 jobs — https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss
+- 17/12 14:03 TikTok fined €1.9bn and told to stop 'addictive features' — https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss
+- 17/12 13:43 What's happening to UK interest rates and what does it mean for mortgages? — https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss
+- 17/12 12:02 My £83 a year pension forecast was a shock - it's never too late to start saving — https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss
+### CNBC Économie
+- 18/12 03:58 Japan raises rates to fresh 31-year high as core inflation surges to highest in a year — https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html
+- 17/12 15:09 European Central Bank follows Fed with rate hike after surprise UK hold — https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html
+- 17/12 08:56 Modi’s mega trade deals could turn India into a $2 trillion export powerhouse — https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html
+- 17/12 03:52 Singapore non-oil exports growth plunges in November, missing expectations by a wide margin — https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html
+- 17/12 00:01 Europe’s major central banks poised to follow the Fed with year-end rate hikes — https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html
+### Réserve fédérale
+- 17/12 20:30 Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy — https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm
+- 17/12 16:00 Federal Reserve Board issues enforcement action with former employee of Heritage State Bank — https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm
+- 17/12 16:00 Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank — https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm
+### BCE
+- 18/12 14:00 Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates) — https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html
+- 18/12 09:00 ECB wage tracker at 2.7% in 2027 — https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html
+- 17/12 14:00 Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A) — https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html
+- 17/12 13:15 Monetary policy decisions — https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html
+### Banque d'Angleterre
+- 18/12 10:00 PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market — https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market
+- 17/12 15:00 Transcript of the Governor's pooled broadcast interview given on 17 December 2026 — https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026
+- 17/12 12:00 Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes — https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026
+- 17/12 12:00 Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026 — https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026
+- 17/12 12:00 Monetary Policy Committee dates for 2028 — https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028
+### ONS (Royaume-Uni)
+- 18/12 09:30 Labour demand volumes by Standard Occupation Classification (SOC 2020), UK: January 2017 to November 2026 — https://www.ons.gov.uk/releases/labourdemandvolumesbystandardoccupationclassificationsoc2020ukjanuary2017tonovember2026
+- 18/12 09:30 Beyond GDP insights, UK headline measures of National Well-being: December 2026 — https://www.ons.gov.uk/releases/beyondgdpinsightsukheadlinemeasuresofnationalwellbeingdecember2026
+- 18/12 09:30 National balance sheet estimates for the UK: 2026 — https://www.ons.gov.uk/releases/nationalbalancesheetestimatesfortheuk2026
+- 18/12 09:30 Reason for international migration, international students update: December 2026 — https://www.ons.gov.uk/releases/reasonforinternationalmigrationinternationalstudentsupdatedecember2026
+- 18/12 07:00 Retail sales, Great Britain: November 2026 — https://www.ons.gov.uk/releases/retailsalesgreatbritainnovember2026
+- 18/12 07:00 Retail sales, Great Britain: November 2026 time series — https://www.ons.gov.uk/releases/retailsalesgreatbritainnovember2026timeseries
+- 17/12 09:30 Economic activity and social change in the UK, real-time indicators: 17 December 2026 — https://www.ons.gov.uk/releases/economicactivityandsocialchangeintheukrealtimeindicators17december2026
+- 17/12 09:30 Deaths registered monthly in England and Wales: November 2026 — https://www.ons.gov.uk/releases/deathsregisteredmonthlyinenglandandwalesnovember2026
+- 17/12 09:30 Dwelling stock by tenure, UK: 2025 — https://www.ons.gov.uk/releases/dwellingstockbytenureuk2025
+- 17/12 09:30 Foreign direct investment involving UK companies: 2025 — https://www.ons.gov.uk/releases/foreigndirectinvestmentinvolvingukcompanies2025
+### Insee
+- 18/12 14:01 Activité des formes de vente du commerce de détail — https://www.insee.fr/fr/statistiques/2015073
+- 18/12 14:01 Évolution des ventes du commerce — https://www.insee.fr/fr/statistiques/2016224
+- 18/12 13:59 Revenu, niveau de vie et pauvreté en 2024 — https://www.insee.fr/fr/statistiques/9167299
+- 18/12 11:15 La situation du commerce en 2026 (éd. décembre) — https://www.insee.fr/fr/statistiques/9195859
+- 18/12 11:05 Logement – tableau de bord de l’économie française — https://www.insee.fr/fr/statistiques/5368128
+- 18/12 11:00 Taux de chômage localisés au 3ᵉ trimestre 2026 — https://www.insee.fr/fr/statistiques/2012804
+- 18/12 11:00 Estimations trimestrielles d'emploi salarié au 3ᵉ trimestre 2026 et évolutions par grand secteur d'activité — https://www.insee.fr/fr/statistiques/2134435
+- 18/12 11:00 En octobre 2026, le chiffre d’affaires dans l’industrie manufacturière se replie (-1,0 % après +2,1 %) — https://www.insee.fr/fr/statistiques/9207685
+- 18/12 11:00 En novembre 2026, les prix des produits agricoles à la production ralentissent sur un an — https://www.insee.fr/fr/statistiques/9201499
+- 18/12 11:00 Au troisième trimestre 2026, les prix des logements reculent de 0,3 % — https://www.insee.fr/fr/statistiques/9177960
+- 18/12 10:32 Tableaux de synthèse : TES et TEE en 2025 — https://www.insee.fr/fr/statistiques/8988861
+- 18/12 09:35 Dette des administrations publiques au sens de Maastricht — https://www.insee.fr/fr/statistiques/2830301
+- 18/12 07:45 À la fin du troisième trimestre 2026, le ratio de dette publique s’établit à 119,6 % du PIB — https://www.insee.fr/fr/statistiques/9203481
+- 18/12 07:45 En octobre 2026, le volume des ventes dans le commerce recule (‑0,5 %) — https://www.insee.fr/fr/statistiques/9207222
+- 18/12 07:45 Forte hausse en glissement annuel des créations d’entreprises de septembre à novembre 2026 — https://www.insee.fr/fr/statistiques/9193578
+- 18/12 07:45 En octobre 2026, la production dans les services se replie (‑0,6 % après +0,7 %) — https://www.insee.fr/fr/statistiques/9208911
+- 18/12 07:45 En novembre 2026, les prix de production de l’industrie française augmentent de 2,4 % sur un mois et de 9,6 % sur un an — https://www.insee.fr/fr/statistiques/9207874
+- 17/12 16:11 Comptes nationaux — https://www.insee.fr/fr/statistiques/8071406
+- 17/12 16:06 Les entreprises en France — https://www.insee.fr/fr/statistiques/7667330
+- 17/12 16:00 Patrimoine national par secteur institutionnel et grand type d’actif — https://www.insee.fr/fr/statistiques/2830290
+- 17/12 16:00 Economie et Statistique / Economics and Statistics no 551 - 2026 — https://www.insee.fr/fr/statistiques/9193603
+- 17/12 11:00 Téléchargement des données — https://www.insee.fr/fr/statistiques/9205351
+- 17/12 11:00 Les populations de référence des communes au 1er janvier 2025 — https://www.insee.fr/fr/statistiques/9195882
+- 17/12 11:00 En novembre 2026, le prix du pétrole se replie nettement — https://www.insee.fr/fr/statistiques/9201611
+- 17/12 07:45 En décembre 2026, le climat des affaires dans le bâtiment s’améliore un peu — https://www.insee.fr/fr/statistiques/9200336
+
+## sciences
+### Nature (articles parus, Crossref)
+- 19/12 00:00 [actualité] 100 Years of Attenborough: a festive song by Nature — https://doi.org/10.1038/d41586-026-04164-y
+- 18/12 00:00 [article] Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene — https://doi.org/10.1038/s41586-026-11410-w
+- 18/12 00:00 [actualité] Speed up retractions — or slow down publication — https://doi.org/10.1038/d41586-026-04144-2
+- 18/12 00:00 [actualité] Briefing Chat: What's in store for AI in 2027? — https://doi.org/10.1038/d41586-026-04172-y
+- 18/12 00:00 [actualité] Five AI discoveries from the world’s biggest machine-learning conference — https://doi.org/10.1038/d41586-026-04106-8
+- 18/12 00:00 [actualité] European research funding under threat as ‘runner up’ schemes face budget cuts — https://doi.org/10.1038/d41586-026-03912-4
+- 18/12 00:00 [actualité] The nostalgia trap — https://doi.org/10.1038/d41586-026-04091-y
+- 18/12 00:00 [actualité] The setbacks that catapulted these 14 scientists to career success — https://doi.org/10.1038/d41586-026-04073-0
+- 18/12 00:00 [actualité] Magical leaves and dug-up poetry: Books in brief — https://doi.org/10.1038/d41586-026-04046-3
+- 18/12 00:00 [actualité] Developing your grant-proposal playbook — https://doi.org/10.1038/d41586-026-03778-6
+- 18/12 00:00 [article] Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria — https://doi.org/10.1038/s41586-026-11216-w
+- 17/12 00:00 [actualité] Gene-editing animal study retracted following death of child — https://doi.org/10.1038/d41586-026-04134-4
+- 17/12 00:00 [actualité] AI flags hundreds of papers with data seemingly created by random number generators — https://doi.org/10.1038/d41586-026-04116-6
+- 17/12 00:00 [actualité] What does Jason Arday’s death mean for sociology? — https://doi.org/10.1038/d41586-026-03873-8
+- 17/12 00:00 [article] Descriptor-guided coordination engineering for perovskite–CIGS tandems — https://doi.org/10.1038/s41586-026-11536-x
+- 17/12 00:00 [actualité] Retinas, robots and rainforests: experts explain a year of remarkable science — https://doi.org/10.1038/d41586-026-03860-z
+- 17/12 00:00 [actualité] This Moon rock could be long-sought piece of lunar mantle — https://doi.org/10.1038/d41586-026-04158-w
+- 17/12 00:00 [actualité] Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them — https://doi.org/10.1038/d41586-026-04156-y
+- 17/12 00:00 [actualité] Peptide cuts weight and appetite — without side effects of GLP-1 drugs — https://doi.org/10.1038/d41586-026-04072-1
+- 17/12 00:00 [actualité] Science in 2027: the discoveries to watch for in the coming year — https://doi.org/10.1038/d41586-026-03975-3
+- 17/12 00:00 [actualité] No oxygen? No problem! Simplifying the synthesis of anaerobic proteins — https://doi.org/10.1038/d41586-026-04022-x
+- 16/12 00:00 [article] Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H — https://doi.org/10.1038/s41586-026-11437-z
+- 16/12 00:00 [article] Projected AMOC weakening linked to numerical rather than physical mixing — https://doi.org/10.1038/s41586-026-11446-y
+- 16/12 00:00 [article] Autoantibody-bound extracellular MDA5 filaments on LINE RNA drive autoimmunity — https://doi.org/10.1038/s41586-026-11405-7
+- 16/12 00:00 [article] Spatial single-cell transcriptome–translatome co-profiling in the ageing brain — https://doi.org/10.1038/s41586-026-11434-2
+### Nature (flux)
+- 18/12 00:00 A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin — https://www.nature.com/articles/d41586-026-04162-0
+- 18/12 00:00 The super El Niño is spurring an ‘unprecedented’ surge of CO 2 in Earth’s atmosphere — https://www.nature.com/articles/d41586-026-04094-9
+- 17/12 00:00 Naked mole rats can breathe through their skin — https://www.nature.com/articles/d41586-026-04132-6
+- 17/12 00:00 Daily briefing: The ‘unicorn’ antibiotic in a 20-year-old soil sample — https://www.nature.com/articles/d41586-026-04168-8
+- 17/12 00:00 Scientists vow to protect academic freedom after far-right win in Germany — https://www.nature.com/articles/d41586-026-04053-4
+### Science (AAAS), actualités
+- 18/12 00:00 UV light reveals a hidden glowing world in fossil leaves — https://www.science.org/content/article/uv-light-reveals-hidden-glowing-world-fossil-leaves
+- 18/12 00:00 Scientists discover entire family of weird particles called tetraquarks — https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks
+- 18/12 00:00 A mischievous mathematician creates physical objects that defy intuition — https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition
+- 18/12 00:00 Researchers gave this AI a fifth grade education. Could it learn to pass eighth grade tests? — https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests
+- 18/12 00:00 ‘Giant experiment’ will give endangered fish new migration route through massive sea wall — https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall
+- 18/12 00:00 PET scans can detect ‘zombie’ cells linked to aging and cancer — https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer
+- 17/12 00:00 New brain-stimulation approach could create richer visual experiences for blind people — https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people
+- 17/12 00:00 Science ’s 2026 Breakthrough of the Year: AI transforms math — https://www.science.org/content/article/breakthrough-2026
+- 17/12 00:00 U.S. company moves to fix sickle cell disease mutations directly in patients — https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients
+- 17/12 00:00 Meet the scientists checking the health claims for RFK’s favorite peptides — https://www.science.org/content/article/meet-scientists-checking-health-claims-rfk-s-favorite-peptides
+### EurekAlert
+- ??/?? 19-Dec-2026 Exclusive chemical recycling, upcycling of polyesters, PET bottle, textile waste mixtures Tokyo Metropolitan University Peer-Reviewed Publication Tokyo, Japan – The research group of Professor Kotohiro Nomura, Tokyo Metropolitan University, in collaboration with the research groups of Senior Researcher Hiroshi Hirano and Director Seiji Higashi, Osaka Research Institute of Industrial Science and Technology, has developed an efficient method for the exclusive catalytic chemical conversion of polyesters, including PET (polyethylene terephthalate), using alcohols. This method can be applied to the exclusive chemical recycling and upcycling of both textile and plastic waste mixtures. Journal JACS Au — https://www.eurekalert.org/news-releases/1156000
+### NASA
+- 19/12 05:05 APOD: 2026 December 19 – Pinhole Panorama Solargraph — https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/
+- 19/12 03:21 Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data — https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/
+- 18/12 23:22 Space Technology Early Stage Innovations Smallsat Technology Partnerships Released — https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/
+- 18/12 20:21 NASA-Supported Mission to Test Cryogenic Propellant Technologies — https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/
+- 18/12 19:22 NASA Takes Quantum Communications to Skies — https://www.nasa.gov/aeronautics/quantum-communications-first/
+- 18/12 17:10 Space Station Festivities — https://www.nasa.gov/image-article/space-station-festivities/
+- 18/12 16:56 NASA’s Dragonfly Gears Up to Probe Titan, Element by Element — https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/
+- 18/12 16:00 EIC: Earth Science Technology Office — https://science.nasa.gov/svs/eic-earth-science-technology-office/
+- 18/12 15:42 NASA Announces New Awards for 11 Innovative Aerospace Concepts — https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/
+- 18/12 15:27 Venus Atmosphere and Cloud Particle Sample Return for Astrobiology — https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/
+### Le Monde, sciences
+- 19/12 13:00 IA et mathématiques : « Un résultat n’existe vraiment que s’il est adopté par la communauté scientifique » — https://www.lemonde.fr/idees/article/2026/12/19/ia-et-mathematiques-un-resultat-n-existe-vraiment-que-s-il-est-adopte-par-la-communaute-scientifique_6823422_3232.html
+- 19/12 09:00 Les dominombres, l’énigme maths du « Monde » nᵒ 124 — https://www.lemonde.fr/sciences/article/2026/12/19/les-dominombres-l-enigme-maths-du-monde-n-124_6823401_1650684.html
+- 18/12 10:30 « Les exigences de preuve s’appliquent à tous les produits de santé, et il n’y a aucune raison d’en dispenser l’IA et les outils numériques destinés aux soins » — https://www.lemonde.fr/sciences/article/2026/12/18/les-exigences-de-preuve-s-appliquent-a-tous-les-produits-de-sante-et-il-n-y-a-aucune-raison-d-en-dispenser-l-ia-et-les-outils-numeriques-destines-aux-soins_6822808_1650684.html
+- 18/12 02:14 IA : Anthropic publie des pistes de découvertes en biologie moléculaire et prévoit jusqu’à 100 millions de dollars pour aider des chercheurs à les tester — https://www.lemonde.fr/pixels/article/2026/12/18/ia-anthropic-publie-des-pistes-de-decouvertes-en-biologie-moleculaire-et-offre-jusqu-a-100-millions-de-dollars-pour-des-chercheurs-prets-a-les-tester_6822689_4408996.html
+- 17/12 16:20 La « fin » d’Anna’s Archive, l’un des plus gros sites de téléchargement illégal de livres et de documents — https://www.lemonde.fr/pixels/article/2026/12/17/la-fin-d-anna-s-archive-l-un-des-plus-gros-sites-de-telechargement-illegal-de-livres-et-de-documents_6822580_4408996.html
+- 17/12 16:00 Jacqueline Bloch, la physicienne qui habille la lumière de matière — https://www.lemonde.fr/sciences/article/2026/12/17/jacqueline-bloch-la-physicienne-qui-habille-la-lumiere-de-matiere_6822576_1650684.html
+- 17/12 10:30 « Pour vacciner contre les papillomavirus, il faut des soignants au collège toute l’année ! » — https://www.lemonde.fr/sciences/article/2026/12/17/pour-vacciner-contre-les-papillomavirus-il-faut-des-soignants-au-college-toute-l-annee_6822528_1650684.html
+- 16/12 19:00 Chez les néandertaliens, des techniques de boucherie différentes pour la viande humaine et celle de renne — https://www.lemonde.fr/sciences/article/2026/12/16/chez-les-neandertaliens-des-techniques-de-boucherie-differentes-pour-la-viande-humaine-et-celle-de-renne_6822266_1650684.html
+- 16/12 17:05 Maladie des langes bleus : le mystère de la couche qui vire à l’indigo, résolu après six décennies — https://www.lemonde.fr/realites-biomedicales/article/2026/12/16/maladie-des-langes-bleus-le-mystere-de-la-couche-qui-vire-a-l-indigo-resolu-apres-six-decennies_6822245_6579630.html
+### Phys.org
+- 19/12 16:00 Should you save the best for last? Not always, according to psychology — https://phys.org/news/2026-12-psychology.html
+- 19/12 16:00 Removing short polymer chains helps organic semiconductors perform more consistently — https://phys.org/news/2026-12-short-polymer-chains-semiconductors.html
+- 19/12 15:20 Pointed shoes may help explain why foot arthritis was more common in wealthy Dutch — https://phys.org/news/2026-12-foot-arthritis-common-wealthy-dutch.html
+- 19/12 14:30 AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter? — https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html
+- 19/12 14:00 Accidental discovery leads to a flu test that uses an airborne signal — https://phys.org/news/2026-12-accidental-discovery-flu-airborne.html
+- 19/12 13:30 Targeted litter fell after Canada's plastic ban, but researchers say bigger problems remain — https://phys.org/news/2026-12-litter-fell-canada-plastic-bigger.html
+- 19/12 13:00 New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery — https://phys.org/news/2026-12-chemistry-strategy-access-hard-chiral.html
+- 19/12 13:00 A woman buried in France 23,000 years ago carried Siberian DNA, revealing long-distance contacts during the ice age — https://phys.org/news/2026-12-woman-france-years-siberian-dna.html
+- 19/12 03:00 Most small near-Earth asteroids are spinning wildly fast — https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html
+- 19/12 02:00 IRS Direct File helped taxpayers but ended due to industry opposition, shifting political priorities — https://phys.org/news/2026-12-irs-taxpayers-due-industry-opposition.html
+- 19/12 01:20 How a bacterial motor captures proteins during membrane translocation — https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html
+- 19/12 00:20 East Asia sees more heat waves followed by heavy rainfall — https://phys.org/news/2026-12-east-asia-heavy-rainfall.html
+- 18/12 23:20 Bat wings do double duty in flight, generating lift and regulating heat loss — https://phys.org/news/2026-12-wings-duty-flight-generating-loss.html
+- 18/12 23:00 El Niño flooding submerges Paraguayan village, displaces thousands nationwide — https://phys.org/news/2026-12-el-nio-submerges-paraguayan-village.html
+- 18/12 23:00 What is fluctuation engineering? How light in the dark can reshape materials — https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html
+- 18/12 22:40 Kerr effect in interfacial water estimated to be several times as strong as in bulk water — https://phys.org/news/2026-12-kerr-effect-interfacial-strong-bulk.html
+- 18/12 22:40 From auroras to ice: A possible pathway toward life's chemical beginnings — https://phys.org/news/2026-12-auroras-ice-pathway-life-chemical.html
+- 18/12 22:20 Forget 'The Odyssey'—follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia — https://phys.org/news/2026-12-odyssey-true-story-greek-mercenaries.html
+- 18/12 22:20 UV laser pulses open a cobalt cage and let water in — https://phys.org/news/2026-12-uv-laser-pulses-cobalt-cage.html
+- 18/12 22:00 Shakespeare excerpts from 'Much Ado About Nothing' discovered in late 16th-century 'notebook' — https://phys.org/news/2026-12-shakespeare-excerpts-ado-late-16th.html
+- 18/12 22:00 We excavated fireplaces deep in the Gulf of Carpentaria and found evidence of Indonesian seafarers from 275 years ago — https://phys.org/news/2026-12-excavated-fireplaces-deep-gulf-carpentaria.html
+- 18/12 21:40 Climate change may reshape where harmful algal blooms threaten coastlines — https://phys.org/news/2026-12-climate-reshape-algal-blooms-threaten.html
+- 18/12 21:40 Experimental vaccine offers a new approach to preventing drug-resistant bacterial infections — https://phys.org/news/2026-12-experimental-vaccine-approach-drug-resistant.html
+- 18/12 21:20 One of the largest ocean fish is returning to British waters after decades—an expert explains why — https://phys.org/news/2026-12-largest-ocean-fish-british-decades.html
+- 18/12 21:20 Physicists uncover a fundamental rule for magnetic memory switching — https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html
+
+## tech
+### Ars Technica
+- 19/12 12:15 Trump aims to cement lax methane rules for oil and gas — https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/
+- 18/12 23:23 Chemists turn carbon dioxide from the air into recyclable plastic — https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/
+- 18/12 22:55 PBS station learned “important lessons” after losing access to 50TB of data — https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/
+- 18/12 21:59 Mom sues Google, says Gemini urged teen daughter to run away — https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
+- 18/12 21:06 Here's the roadmap for Starship's first flight from Florida's Space Coast — https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/
+- 18/12 20:48 State Department takes systems offline amid cybersecurity investigation — https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/
+- 18/12 19:40 Foxfire is the key to this wooden necklace's green glow — https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/
+- 18/12 18:41 Dozens of ICE critics may be unmasked as judge declines to block data demands — https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/
+- 18/12 17:59 Drone swarm talks like dolphins to hide military comms while hunting subs — https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/
+- 18/12 17:45 Reminder: Donate to win swag in our annual Charity Drive sweepstakes — https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/
+- 18/12 17:23 A new era of meaner, stealthier payment card skimming attacks is dawning — https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/
+- 18/12 17:00 Anthropic wants to solve biology. It needs scientists’ help. — https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
+- 18/12 17:00 Edible "battery noodles" used to power implants — https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/
+- 18/12 16:33 Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen — https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
+- 18/12 15:47 Smartphones have been two-handed devices for years—wide foldables make it official — https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/
+- 18/12 12:00 Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis? — https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/
+- 17/12 21:45 OpenAI reportedly delays smart speaker as it mulls potential business use — https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/
+- 17/12 20:51 Celebrate the holidays with this nanoscale Christmas tree — https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/
+- 17/12 19:51 Apple and Micron announce $8.5 billion deal for American-made memory — https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/
+- 17/12 19:18 LG announces "AI sidekick" software for its 2027 monitors — https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/
+### MIT Technology Review
+- 18/12 13:10 The Download: Changing Hollywood’s longevity narrative — https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/
+- 18/12 10:00 Why people aren’t always on board with longevity research — https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/
+- 18/12 10:00 The shocking methane math of the data center boom — https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/
+- 17/12 18:30 Longevity seekers are usually the bad guys. One couple wants to flip the script. — https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/
+- 17/12 13:10 The Download: AI’s year in 10 charts and China’s grip on rare earths — https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/
+- 17/12 11:00 Why is the world so worried about China’s control of rare earths? — https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/
+- 17/12 09:40 These 10 charts show what changed in AI in 2026 — https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/
