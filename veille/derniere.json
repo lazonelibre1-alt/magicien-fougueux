@@ -1,0 +1,2378 @@
+{
+"genere": "2026-12-26T11:47+00:00",
+"heures": 72,
+"sources_ok": 30,
+"sources_total": 31,
+"etats": {
+"Nature (articles parus, Crossref)": "ok (6 lus, 0 récents)",
+"Nature (flux)": "erreur 503: HTTP Error 503: Backend is unhealthy",
+"Science (AAAS), actualités": "ok (10 lus, 2 récents)",
+"EurekAlert": "ok (1 lus, 1 récents)",
+"BrightSurf (communiqués du jour, dont Nature)": "ok (6 lus, 6 récents)",
+"ESA": "ok (15 lus, 0 récents)",
+"NASA": "ok (10 lus, 8 récents)",
+"OMS": "ok (83 lus, 0 récents)",
+"Le Monde, sciences": "ok (20 lus, 5 récents)",
+"Phys.org": "ok (30 lus, 30 récents)",
+"ONU Info": "ok (30 lus, 11 récents)",
+"Le Monde, international": "ok (20 lus, 20 récents)",
+"RFI": "ok (23 lus, 23 récents)",
+"franceinfo, monde": "ok (20 lus, 20 récents)",
+"BBC World": "ok (26 lus, 26 récents)",
+"Al Jazeera": "ok (25 lus, 25 récents)",
+"DW": "ok (13 lus, 13 récents)",
+"NPR World": "ok (10 lus, 10 récents)",
+"Just Security": "ok (10 lus, 0 récents)",
+"The Kyiv Independent": "ok (15 lus, 15 récents)",
+"Le Monde, économie": "ok (20 lus, 20 récents)",
+"franceinfo, économie": "ok (20 lus, 20 récents)",
+"BBC Business": "ok (50 lus, 15 récents)",
+"CNBC Économie": "ok (30 lus, 2 récents)",
+"Réserve fédérale": "ok (20 lus, 0 récents)",
+"BCE": "ok (15 lus, 1 récents)",
+"Banque d'Angleterre": "ok (50 lus, 1 récents)",
+"ONS (Royaume-Uni)": "ok (10 lus, 0 récents)",
+"Insee": "ok (383 lus, 3 récents)",
+"Ars Technica": "ok (20 lus, 18 récents)",
+"MIT Technology Review": "ok (10 lus, 6 récents)",
+"Résumés Nature (pages d'articles)": "ok (0 lus ce passage, 0 disponibles)"
+},
+"items": [
+{
+"rubrique": "sciences",
+"source": "Science (AAAS), actualités",
+"titre": "AI medical advice can turn dangerous when patients push back",
+"url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+"date": "2026-12-24T00:00+00:00",
+"resume": "One model offered a suicidal “patient” a crisis line and gun choices—in the same message"
+},
+{
+"rubrique": "sciences",
+"source": "Science (AAAS), actualités",
+"titre": "The closest known relative of dinosaurs was a fierce nighttime hunter",
+"url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+"date": "2026-12-24T00:00+00:00",
+"resume": "New fossils out of Argentina shed light on the origin of dinos"
+},
+{
+"rubrique": "sciences",
+"source": "EurekAlert",
+"titre": "26-Dec-2026 Scientists predict magnetic structure of materials for spintronics Tokyo Metropolitan University Peer-Reviewed Publication Tokyo, Japan – Researchers from Tokyo Metropolitan University and their collaborators have created a computational approach applying a new theoretical framework to predict the direction of spins in magnetic materials. Using “spin space groups,” the team proposed a two-step method to efficiently predict spins for electrons on complex crystalline lattices. Looking at a wide range of materials, their method predicted the experimentally found magnetic structure around 80% of the time. Their work promises big leaps forward in searching for new materials for antiferromagnetic spintronics. Journal Physical Review X",
+"url": "https://www.eurekalert.org/news-releases/1157094",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "Scientists predict magnetic structure of materials for spintronics",
+"url": "https://www.brightsurf.com/news/1474K2N1/scientists-predict-magnetic-structure-of-materials-for-spintronics.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "The role of macrophages in atherosclerosis development",
+"url": "https://www.brightsurf.com/news/8X5RJPO1/the-role-of-macrophages-in-atherosclerosis-development.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "Spot the difference: Using molecular shape to tell gases apart",
+"url": "https://www.brightsurf.com/news/L7VE3KO8/spot-the-difference-using-molecular-shape-to-tell-gases-apart.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "PharmacoGWAS for drug response: study design, phenotype and exposure definition, bioinformatics pipelines, functional interpretation, and clinical translation",
+"url": "https://www.brightsurf.com/news/L592V478/pharmacogwas-for-drug-response-study-design-phenotype-and-exposure-definition-bioinformatics-pipelines-functional-interpretation-and-clinical-translation.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "Distribution of high-risk HPV genotypes in invasive cervical cancer at a tertiary hospital in Bangladesh",
+"url": "https://www.brightsurf.com/news/L3R6WJE8/distribution-of-high-risk-hpv-genotypes-in-invasive-cervical-cancer-at-a-tertiary-hospital-in-bangladesh.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "The initial stages of seafloor spreading are not necessarily hot",
+"url": "https://www.brightsurf.com/news/8Y4G2ZKL/the-initial-stages-of-seafloor-spreading-are-not-necessarily-hot.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+"url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+"date": "2026-12-26T05:05+00:00",
+"resume": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]"
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+"url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+"date": "2026-12-25T05:05+00:00",
+"resume": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]"
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+"url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+"date": "2026-12-24T10:00+00:00",
+"resume": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field."
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+"url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+"date": "2026-12-24T05:05+00:00",
+"resume": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]"
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+"url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+"date": "2026-12-23T22:42+00:00",
+"resume": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]"
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+"url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+"date": "2026-12-23T17:00+00:00",
+"resume": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]"
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+"url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+"date": "2026-12-23T16:02+00:00",
+"resume": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]"
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "Christmas in Low Earth Orbit",
+"url": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+"date": "2026-12-23T15:53+00:00",
+"resume": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]"
+},
+{
+"rubrique": "sciences",
+"source": "Le Monde, sciences",
+"titre": "Jésus serait né en moins 7 avant lui-même, ou pourquoi nous devrions fêter l’année 2034",
+"url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/25/jesus-serait-ne-en-moins-7-avant-lui-meme-ou-pourquoi-nous-devrions-feter-l-annee-2034_5055156_4355771.html",
+"date": "2026-12-25T09:00+00:00",
+"resume": "Depuis les calculs de Johannes Kepler au XVIIe siècle, on sait que la date théorique de la naissance de Jésus est probablement fausse, avec un décalage de sept années."
+},
+{
+"rubrique": "sciences",
+"source": "Le Monde, sciences",
+"titre": "Un jour, une visite pour préparer le bac : admirer des météorites et des quartz géants à la galerie de minéralogie",
+"url": "https://www.lemonde.fr/intimites/article/2026/12/25/un-jour-une-visite-pour-preparer-le-bac-admirer-des-meteorites-et-des-quartz-geants-a-la-galerie-de-mineralogie_6825240_6190330.html",
+"date": "2026-12-25T08:00+00:00",
+"resume": "« L’école buissonnière ». Chaque jour, des idées pour faire les devoirs en plein air. Alors qu’une partie des lycées franciliens ont connu blocage sur blocage, pas facile de garder les ados motivés. De musées en visites virtuelles, voici de quoi réviser autrement, à Paris. Aujourd’hui, on revoit la spécialité SVT."
+},
+{
+"rubrique": "sciences",
+"source": "Le Monde, sciences",
+"titre": "ISS : la veille de Noël, deux astronautes sortent en urgence dans l’espace pour effectuer des réparations",
+"url": "https://www.lemonde.fr/sciences/article/2026/12/24/deux-astronautes-sortent-de-l-iss-pour-y-effectuer-des-reparations_6825110_1650684.html",
+"date": "2026-12-24T16:22+00:00",
+"resume": "« Tout ce qu’on veut pour Noël, c’est un nouveau module de pompe », a plaisanté l’un de leurs collègues avant la sortie des astronautes dans le vide spatial, jeudi. Mais le blocage d’un dispositif de fixation a empêché d’avancer comme espéré pour résoudre une panne qui, selon la NASA, ne remet pas en cause la sécurité des sept membres d’équipage."
+},
+{
+"rubrique": "sciences",
+"source": "Le Monde, sciences",
+"titre": "L’appétit des puissances spatiales menace la Lune, pourtant un bien commun de l’humanité",
+"url": "https://www.lemonde.fr/idees/article/2026/12/24/l-appetit-des-puissances-spatiales-menace-la-lune-pourtant-un-bien-commun-de-l-humanite_6825047_3232.html",
+"date": "2026-12-24T05:00+00:00",
+"resume": "Les velléités d’exploitation des ressources de la Lune s’affirment, sous la domination des Etats-Unis et de la Chine. De quoi fragiliser le principe de non-appropriation, consacré internationalement depuis 1967, qui proclame la liberté pour tous d’explorer l’espace et les corps célestes."
+},
+{
+"rubrique": "sciences",
+"source": "Le Monde, sciences",
+"titre": "Une superlune sera visible cette nuit en France : nos explications sur les différents « types » de lune qui existent",
+"url": "https://www.lemonde.fr/sciences/article/2026/12/23/superlune-lune-bleue-lune-de-sang-quelles-sont-les-differences-entre-tous-ces-types-de-pleine-lune_6655920_1650685.html",
+"date": "2026-12-23T16:00+00:00",
+"resume": "A l’occasion de la superlune qui devrait briller dans nos ciels dans la nuit du 23 au 24 décembre, « Le Monde » fait le point sur ce que dit l’astronomie des différentes teintes ou tailles que peuvent prendre les pleines lunes."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+"url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html",
+"date": "2026-12-25T20:20+00:00",
+"resume": "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
+"url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
+"date": "2026-12-25T17:20+00:00",
+"resume": "Our Neanderthal cousins have a somewhat grim reputation for eating their own kind. While they may well have done so in some instances, the view of them as occasional cannibals could be due for a rethink following the findings of a new study published in the journal Science Advances."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
+"url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html",
+"date": "2026-12-25T16:00+00:00",
+"resume": "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University researchers in a leading role has taken a major step toward that goal."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+"url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+"date": "2026-12-25T14:30+00:00",
+"resume": "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTECC63 and S2COS-84, are forming stars at exceptional rates of around 1,000 and 2,300 times the sun's mass every year, respectively. Their paper was posted to the arXiv preprint server on Nov. 22."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Which molecular properties allow us to detect smells? It depends on the smell",
+"url": "https://phys.org/news/2026-12-molecular-properties.html",
+"date": "2026-12-25T12:00+00:00",
+"resume": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E, different categories of smells rely on different properties for detection—and some rely on a distinct combination of properties."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
+"url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html",
+"date": "2026-12-25T11:40+00:00",
+"resume": "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Australia's Sydney shivers through coldest Christmas in years",
+"url": "https://phys.org/news/2026-12-australia-sydney-coldest-christmas-years.html",
+"date": "2026-12-25T11:20+00:00",
+"resume": "Residents of Australia's largest city, Sydney, shivered through their coldest Christmas in years on Friday, with warnings in place for dangerous winds and heavy rain."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Wretched US weather prompts holiday travel chaos",
+"url": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
+"date": "2026-12-25T11:19+00:00",
+"resume": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday after heavy rain, snow and winds caused flight disruptions across the country."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
+"url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+"date": "2026-12-24T20:20+00:00",
+"resume": "Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed \"The Bazaar.\" Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive central galaxy and several close companions, including a gas-rich merging galaxy hosting an active black hole. The discovery paper was posted to the arXiv preprint server on Dec. 8."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Custom protein scaffolds guide crystal growth with atomic precision",
+"url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+"date": "2026-12-24T19:00+00:00",
+"resume": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with atomic-level precision."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Europe's love‑hate relationship with foie gras and why it's still on the Christmas menu",
+"url": "https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html",
+"date": "2026-12-24T18:00+00:00",
+"resume": "Most French people eat foie gras, but for many, the once-revered delicacy comes with a side of doubt. Our research, published in the European Management Review, shows that the controversy is not just about the product itself but also about how the industry represents it."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "How a parasite rewrites the rules of protein production",
+"url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html",
+"date": "2026-12-24T18:00+00:00",
+"resume": "The molecular machinery that cells use to make proteins is remarkably similar across living organisms. Yet researchers at Whitehead Institute have found that a single-celled parasite regulates protein production quite differently from human cells, revealing a previously unrecognized way organisms control gene expression."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
+"url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html",
+"date": "2026-12-24T17:40+00:00",
+"resume": "We may have to rethink our ideas about why some mammals have vertical pupils. For decades, scientists have suggested that they help protect the sensitive retinas of nocturnal animals from bright light. Some have also proposed that vertical pupils help ambush predators, such as domestic cats, judge the distance to their prey. However, a new study of more than 700 mammal species found little evidence supporting either explanation, and the researchers have another idea."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Changing laser color redirects electrons from a single molecule without moving the beam",
+"url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+"date": "2026-12-24T17:20+00:00",
+"resume": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing. The team kept the laser focused on the same spot. Yet a slight change in wavelength switched the pattern of electrons arriving at a detector from an oval ring to two distinct lobes. Switching back to the original wavelength restored the ring. The study is published in Nature Communications."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump",
+"url": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+"date": "2026-12-24T17:12+00:00",
+"resume": "Two astronauts aboard the International Space Station made a more than six-hour Christmas Eve spacewalk on Thursday to begin the replacement of a failed cooling pump on the orbiting laboratory."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Molecular shape helps sensor tell similar gas molecules apart",
+"url": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html",
+"date": "2026-12-24T17:00+00:00",
+"resume": "Distinguishing chemically similar molecules is important for applications such as monitoring environmental pollutants and detecting disease. Yet subtle differences in molecular structure are difficult to detect because similar molecules often interact with sensing materials in similar ways. Sensors that detect these small differences could open new possibilities for chemical identification."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Wider pay gaps within unions can weaken their ability to collectively bargain",
+"url": "https://phys.org/news/2026-12-wider-pay-gaps-unions-weaken.html",
+"date": "2026-12-24T16:40+00:00",
+"resume": "Labor unions operate on challenging terrain in the U.S., trying to earn pay-and-benefits increases in settings where management is often focused on limiting compensation and public support is not guaranteed. A new study co-authored by MIT economists illuminates another challenge: Greater wage inequality within unions further limits their scope for collective action."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
+"url": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
+"date": "2026-12-24T16:20+00:00",
+"resume": "An international research team has observed a 5/9 fractional magnetization plateau in a kagome quantum magnet for the first time. Using ultrahigh magnetic fields of up to 120 teslas (T) at the Institute for Solid State Physics (ISSP) of the University of Tokyo, the researchers identified this exotic quantum state, providing new insights into the quantum behavior of geometrically frustrated magnets."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Model screens CO₂ storage scenarios faster than full-physics simulations",
+"url": "https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html",
+"date": "2026-12-24T16:20+00:00",
+"resume": "Long-term geological CO₂ storage depends on knowing how much injected carbon remains mobile and how much becomes dissolved, residually trapped or mineralized. Full-physics reservoir simulations can provide this information, but they are computationally expensive and difficult to use for rapid screening across many scenarios."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Bacteria can share defenses against viruses, a potential hurdle for phage therapy",
+"url": "https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html",
+"date": "2026-12-24T16:00+00:00",
+"resume": "If you have a sore throat or an infection has set in from a cut, you can go to the doctor, get a prescription for penicillin, take a few tablets, and pretty quickly you're well again. The infection has been knocked out of your cells and body, and the bacteria have vanished. But what if it weren't like that?"
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Mosquitoes that don't bite humans reveal a smaller hearing gap between males and females",
+"url": "https://phys.org/news/2026-12-mosquitoes-dont-humans-reveal-smaller.html",
+"date": "2026-12-24T16:00+00:00",
+"resume": "Males of many human-biting mosquitoes find mates by hearing female wingbeats using sexually dimorphic auditory systems. Researchers are seeking to exploit these traits for sound-based mosquito population control strategies. Comparing mosquito auditory systems across species can provide insights into species-specific characteristics. This is particularly helpful when comparing species that use hearing during mating with those that do not, as such comparisons can help identify the fundamental machinery necessary for males to hear females."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
+"url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
+"date": "2026-12-24T15:47+00:00",
+"resume": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and strong radiation can strip the planet's atmosphere, blowing it away into space. Astronomers using NASA's Hubble Space Telescope have found a planet whose atmosphere is not only being removed but also being funneled toward the star by the star's magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet intera…"
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Researchers calculate how flying-focus laser pulses can increase gamma-ray yield",
+"url": "https://phys.org/news/2026-12-flying-focus-laser-pulses-gamma.html",
+"date": "2026-12-24T15:40+00:00",
+"resume": "Researchers have developed a mathematical model to assess the effectiveness of flying-focus laser pulses in Compton radiation sources. The new model will help create compact, high-power X-ray and gamma-ray sources for medicine, nondestructive materials testing and fundamental research—for example, in designing megascience-class facilities, where it is necessary to calculate in advance how to achieve the required beam brightness while accounting for unavoidable laser alignment errors."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
+"url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
+"date": "2026-12-24T15:40+00:00",
+"resume": "A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 experiment."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "China's delayed uncrewed moon mission scheduled for 2027",
+"url": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html",
+"date": "2026-12-24T15:02+00:00",
+"resume": "A Chinese uncrewed lunar mission meant to advance efforts to land a crew on the moon is scheduled for next year, Beijing's human spaceflight agency said Thursday, after the original launch was delayed."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Au Yémen ravagé par la guerre, l’OMS soutient les équipes médicales d’urgence",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160068",
+"date": "2026-12-24T12:00+00:00",
+"resume": "Alors que le conflit au Yémen s’enlise, les services de santé, mis à rude épreuve, continueront de bénéficier d’un soutien médical spécialisé dont ils ont cruellement besoin dans trois gouvernorats du pays, a annoncé jeudi l’Organisation mondiale de la santé (OMS)."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Coronavirus MERS : trois cas en Chine soulèvent la question de la propagation du virus",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160067",
+"date": "2026-12-24T12:00+00:00",
+"resume": "Trois cas d’infection par le coronavirus responsable du syndrome respiratoire du Moyen-Orient (MERS), dont un mortel, ont été recensés dans le nord-ouest de la Chine. Alors que l’origine de ces contaminations reste inconnue, l’Organisation mondiale de la santé (OMS) appelle à renforcer la surveillance d’un virus dont l’aire de circulation animale pourrait être plus étendue qu’on ne le pensait."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Washington pressée de renoncer à son projet d’expulsion de milliers de Somaliens",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160066",
+"date": "2026-12-24T12:00+00:00",
+"resume": "Le chef des droits humains de l’ONU a dénoncé jeudi la décision de l’administration américaine de contraindre 4 400 Somaliens à quitter les États-Unis d’ici à la mi-février, sous peine d’expulsion. La mesure, temporairement suspendue par la justice du pays, risque, selon lui, de contrevenir aux obligations internationales des États-Unis."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Le Soudan en guerre lance une vaste campagne de vaccination contre la polio",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160065",
+"date": "2026-12-24T12:00+00:00",
+"resume": "Malgré la guerre qui fait rage, le ministère soudanais de la santé a achevé jeudi la deuxième phase d'une campagne de vaccination contre la poliomyélite dans 12 États du pays, visant à protéger 6,6 millions d’enfants de moins de cinq ans, avec le soutien de l’Organisation mondiale de la Santé (OMS), du Fonds des Nations unies pour l’enfance (UNICEF) et de leurs partenaires."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Face à l’essor de la cybercriminalité, l’ONU presse les États de ratifier son traité",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160064",
+"date": "2026-12-24T12:00+00:00",
+"resume": "Des rançongiciels aux centres d’escroquerie d’Asie du Sud-Est, les réseaux criminels exploitent les technologies numériques pour étendre leurs activités au-delà des frontières. Deux ans après l’adoption de la Convention des Nations Unies contre la cybercriminalité, l’ONU a appelé jeudi les États à accélérer sa ratification et à renforcer leur coopération judiciaire."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Catherine Pollard nommée Secrétaire générale par intérim de l'ONU",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160062",
+"date": "2026-12-23T12:00+00:00",
+"resume": "La haute responsable Catherine Pollard devient la première femme à prendre les rênes des Nations Unies, après avoir été nommée mercredi Secrétaire générale par intérim pour une période de deux mois, à compter du 1er janvier 2027."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Haïti : à Carrefour, des milliers d’habitants pris au piège des violences armées",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160061",
+"date": "2026-12-23T12:00+00:00",
+"resume": "Alors que plus de 39 000 personnes ont fui depuis la fin novembre les violences à Carrefour, en périphérie de la capitale haïtienne Port-au-Prince, des milliers d’autres restent piégées, privées d’eau potable, de nourriture et de soins. L’ONU et ses partenaires humanitaires ont lancé, mercredi, un appel de fonds de plus de 60 millions de dollars pour venir en aide à la population."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Iran : un an après le soulèvement populaire, la répression s’intensifie",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160059",
+"date": "2026-12-23T12:00+00:00",
+"resume": "Près d’un an après le début des manifestations contre la vie chère en Iran, la mission internationale indépendante d’enquête de l’ONU alerte sur le durcissement de la répression. Selon ses experts, Téhéran instrumentalise le conflit avec les États-Unis et Israël pour étouffer toute contestation, à coups de lois répressives, d’arrestations arbitraires et de condamnations à mort."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Ukraine : Guterres appelle à transformer la trêve de Noël en cessez-le-feu",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160060",
+"date": "2026-12-23T12:00+00:00",
+"resume": "À quelques jours de la fin de son mandat, le chef de l’ONU exhorte Kiev et Moscou à mettre à profit les pauses annoncées pour Noël et le Nouvel An afin de négocier un véritable cessez-le-feu. Il presse aussi les donateurs de financer davantage l’aide humanitaire en 2027, alors que 31 millions de personnes dans le besoin sont restées sans assistance cette année."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Ebola : le Kenya tourne la page de l’épidémie, la RDC peine à l’endiguer",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160058",
+"date": "2026-12-23T12:00+00:00",
+"resume": "Après 42 jours sans nouveau cas confirmé, le Kenya a officiellement déclaré la fin de l’épidémie d’Ebola sur son territoire. L’Organisation mondiale de la santé (OMS) a salué mercredi ce succès, tout en appelant à ne pas baisser la garde : dans l’est de la République démocratique du Congo, où le virus a fait plus de 6 800 morts, la recrudescence des violences armées compromet les efforts pour enrayer sa propagation."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Soudan : dans l’État du Nil Bleu, près de 380 000 personnes contraintes de fuir",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160057",
+"date": "2026-12-23T12:00+00:00",
+"resume": "Au Darfour, dans le Kordofan et dans l’État du Nil Bleu, les combats continuent de faire fuir les populations et coupent des communautés entières d'un accès à l'aide. Depuis le début de l’année, l’escalade des violences dans le seul État du Nil Bleu, dans le sud-est du pays, a provoqué le déplacement de plus de 378 000 personnes, selon les estimations de l'ONU."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Ebola en République démocratique du Congo : l’épidémie a fait plus de 7 000 morts, malgré des « signes positifs » dans quatre provinces",
+"url": "https://www.lemonde.fr/afrique/article/2026/12/26/ebola-en-republique-democratique-du-congo-l-epidemie-a-fait-plus-de-7-000-morts-malgre-des-signes-positifs-dans-quatre-provinces_6825496_3212.html",
+"date": "2026-12-26T11:38+00:00",
+"resume": "« Nous avons les connaissances, les outils, et la détermination nécessaires pour mettre fin à cette épidémie », mais « nous avons besoin de la paix », a martelé le directeur général de l’OMS, Tedros Adhanom Ghebreyesus lors d’un déplacement dans l’un des foyers du virus en RDC, où des conflits freinent les soins."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Au Guatemala, l’organisation indigène des 48 Cantons, prête à reprendre la lutte pour la démocratie",
+"url": "https://www.lemonde.fr/international/article/2026/12/26/au-guatemala-l-organisation-indigene-des-48-cantons-prete-a-reprendre-la-lutte-pour-la-democratie_6825494_3210.html",
+"date": "2026-12-26T11:00+00:00",
+"resume": "La structure, l’une des plus combatives du pays, avait notamment réussi en 2023 à empêcher le parquet d’annuler l’élection du président, Bernardo Arevalo. Elle se dit prête à se mobiliser de nouveau lors de la présidentielle de 2027, malgré la répression qu’elle subit régulièrement."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "« Les gens hurlaient en appelant leurs enfants emportés par l’eau » : en RDC, la désolation à Kinshasa, balayée par des pluies meurtrières",
+"url": "https://www.lemonde.fr/international/article/2026/12/26/les-gens-hurlaient-en-appelant-leurs-enfants-emportes-par-l-eau-en-rdc-la-desolation-dans-la-capitale-balayee-par-des-pluies-meurtrieres_6825491_3210.html",
+"date": "2026-12-26T10:56+00:00",
+"resume": "Des pluies torrentielles se sont abattues sur la capitale dans la soirée de mercredi 23 décembre. Elles ont provoqué inondations et éboulements, et ont fait au moins 115 morts. Le gouvernement appelle à la vigilance. De nouveaux épisodes de précipitations extrêmes pourraient se produire."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Au Bangladesh, des milliers de partisans de l’ex-première ministre renversée manifestent avant son possible retour d’exil",
+"url": "https://www.lemonde.fr/international/article/2026/12/26/au-bangladesh-des-milliers-de-partisans-de-l-ex-premiere-ministre-renversee-manifestent-avant-son-possible-retour-d-exil_6825490_3210.html",
+"date": "2026-12-26T10:36+00:00",
+"resume": "D’abord annoncé pour samedi à la frontière terrestre avec l’Inde, le retour de Sheikh Hasina est désormais prévu lundi, selon la Ligue Awami, le parti de l’ancienne première ministre renversée."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Au Brésil, au moins 14 morts dans l’incendie d’une maison de retraite",
+"url": "https://www.lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html",
+"date": "2026-12-26T07:45+00:00",
+"resume": "Les flammes, éteintes depuis, ont gagné le premier étage du bâtiment, vendredi. La municipalité de Porto Belo n’a pas précisé si les victimes étaient toutes des pensionnaires de l’établissement."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "En Inde, une explosion meurtrière dans une mine illégale dans l’Etat du Meghalaya fait au moins huit morts",
+"url": "https://www.lemonde.fr/international/article/2026/12/26/en-inde-une-explosion-meurtriere-dans-une-mine-illegale-dans-l-etat-du-meghalaya-fait-au-moins-huit-morts_6825477_3210.html",
+"date": "2026-12-26T07:34+00:00",
+"resume": "Selon le journal « The Hindu », les huit personnes tuées sont toutes originaires de l’Etat voisin d’Assam. En février, 33 mineurs avaient déjà été tués dans une autre explosion au Meghalaya."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "EN DIRECT, guerre en Ukraine : la Russie poursuit ses attaques sur l’Ukraine après l’expiration de la première des trois trêves négociées",
+"url": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html",
+"date": "2026-12-26T05:25+00:00",
+"resume": "L’administration militaire de Kiev a fait état d’un premier bilan de 11 blessés, et le maire de la capitale ukrainienne, Vitali Klitschko, a rapporté qu’une « infrastructure » avait été touchée, provoquant des coupures d’eau dans une grande partie de la ville."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "En Syrie, deux ans après la fin du régime Al-Assad, le brumeux marché des pièces de l’organisation Etat islamique, vendues à prix d’or",
+"url": "https://www.lemonde.fr/m-perso/article/2026/12/26/en-syrie-deux-ans-apres-la-fin-du-regime-al-assad-le-brumeux-marche-des-pieces-de-l-organisation-etat-islamique-vendues-a-prix-d-or_6825467_4497916.html",
+"date": "2026-12-26T05:00+00:00",
+"resume": "Pendant son « califat » (2014-2019), l’organisation djihadiste frappait sa propre monnaie, seul moyen de transaction alors autorisé. Convoitées par des amateurs d’histoire et des numismates, ces pièces sont désormais vendues comme de précieux vestiges métalliques, délestés de toute interdiction légale."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "En Ukraine, les crimes de guerre contre l’environnement, terrain d’une bataille judiciaire sans précédent",
+"url": "https://www.lemonde.fr/planete/article/2026/12/26/en-ukraine-les-crimes-de-guerre-contre-l-environnement-terrain-d-une-bataille-judiciaire-sans-precedent_6825465_3244.html",
+"date": "2026-12-26T05:00+00:00",
+"resume": "Depuis 2023 et la destruction d’un barrage sur le Dniepr, l’Ukraine a systématisé les poursuites pour écocide contre l’envahisseur russe. Grâce aux efforts de la justice et de la société civile pour surmonter le pénible travail de documentation, le pays espère que ces crimes contre la nature ne resteront pas impunis."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Opération « Boléro-Paprika » : quand la France expulsait des réfugiés espagnols vers des pays d’Europe de l’Est en pleine guerre froide",
+"url": "https://www.lemonde.fr/histoire/article/2026/12/26/operation-bolero-paprika-quand-la-france-expulsait-des-refugies-espagnols-vers-l-urss-en-pleine-guerre-froide_6825462_4655323.html",
+"date": "2026-12-26T04:30+00:00",
+"resume": "En septembre 1950, la police française a lancé plusieurs centaines d’arrestations visant principalement des républicains espagnols d’obédience communiste. Soupçonnés d’agir pour le compte de l’URSS, nombre de ces anciens combattants, installés légalement en France, ont été conduits hors du pays."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Tchad : 56 militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terrorisme »",
+"url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html",
+"date": "2026-12-26T00:01+00:00",
+"resume": "Près de 150 soldats ont également été blessés, a annoncé samedi l’armée, qui a aussi affirmé que plus de 200 combattants du groupe djihadiste avaient été tués, dont quatre hauts responsables."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "En Equateur, au moins 17 morts après des inondations et des glissements de terrain liés à El Niño",
+"url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html",
+"date": "2026-12-25T23:04+00:00",
+"resume": "Les précipitations, commencées jeudi, ont provoqué des glissements de terrain qui ont détruit des maisons et enseveli leurs habitants dans la zone côtière d’Esmeraldas, dans le nord-ouest du pays."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Un groupe irakien pro-Iran revendique une attaque menée jeudi au Koweït",
+"url": "https://www.lemonde.fr/international/article/2026/12/25/un-groupe-irakien-pro-iran-revendique-l-attaque-menee-jeudi-au-koweit_6825307_3210.html",
+"date": "2026-12-25T22:12+00:00",
+"resume": "Les groupes irakiens pro-iraniens, que Washington désigne comme « organisations terroristes », ont régulièrement pris pour cible les intérêts américains en Irak."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
+"url": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html",
+"date": "2026-12-25T19:45+00:00",
+"resume": "La destruction par l’armée de l’air finlandaise, le 23 décembre, d’un missile de croisière vraisemblablement russe qui avait violé l’espace aérien du pays, est une première pour un membre de l’OTAN."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Pérou : le bilan de la coulée de boue, provoquée par des pluies liées à El Niño, s’alourdit à 73 morts",
+"url": "https://www.lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html",
+"date": "2026-12-25T19:10+00:00",
+"resume": "L’épisode El Niño 2026-2027 est officiellement le plus intense jamais observé depuis le début des relevés modernes en 1950, comme annoncé par l’Organisation météorologique mondiale (OMM) début décembre."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Le fleuve Paraguay atteint un niveau record à Asuncion du fait des pluies liées à El Niño",
+"url": "https://www.lemonde.fr/international/article/2026/12/25/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino_6825294_3210.html",
+"date": "2026-12-25T17:20+00:00",
+"resume": "Le niveau va encore augmenter, des pluies sont attendues pour les 26 et 27 décembre, ainsi que pour le week-end suivant, faisant redouter les prochains jours pour les autorités locales."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Au Pakistan, Al-Jazira n’a plus le droit de travailler après sa couverture d’une attaque",
+"url": "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html",
+"date": "2026-12-25T17:19+00:00",
+"resume": "Le ministère de l’information pakistanais a sommé la chaîne de publier des excuses et de « corriger » les versions de sa couverture de cette attaque dans les soixante-douze heures, selon une lettre datée du 9 décembre."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts",
+"url": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html",
+"date": "2026-12-25T15:54+00:00",
+"resume": "Ces combats surviennent au lendemain d’une déclaration du premier ministre éthiopien, Abiy Ahmed, affirmant que son gouvernement avait ordonné aux combattants des FSR de « se tenir à l’écart » de la frontière entre le Soudan et son pays."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Mgr Laurent Ulrich, l’archevêque à la foi « paisible et ferme » qui a pacifié le diocèse de Paris, se prépare à devenir cardinal",
+"url": "https://www.lemonde.fr/societe/article/2026/12/25/mgr-laurent-ulrich-l-archeveque-a-la-foi-paisible-et-ferme-qui-a-pacifie-le-diocese-de-paris-se-prepare-a-devenir-cardinal_6825280_3224.html",
+"date": "2026-12-25T15:30+00:00",
+"resume": "Le prélat de 75 ans, qui sera créé cardinal par le pape Léon XIV en février 2027, a su, depuis son arrivée à Paris en 2022, gagner par son écoute attentive la confiance de catholiques aux convictions souvent opposées."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "30 °C à Tel-Aviv, 25 °C à Jérusalem… en Israël, des records de chaleur enregistrés la semaine de Noël",
+"url": "https://www.lemonde.fr/climat/article/2026/12/25/30-c-a-tel-aviv-25-c-a-jerusalem-en-israel-des-records-de-chaleur-enregistres-la-semaine-de-noel_6825279_1652612.html",
+"date": "2026-12-25T15:05+00:00",
+"resume": "Cet épisode de chaleur hivernale est lié au changement climatique et au phénomène El Niño, le plus intense jamais observé depuis le début des relevés modernes en 1950."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Camembert, parmesan... Aux États-Unis, une loi vise à passer outre les appellations européennes protégées",
+"url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-camembert-parmesan-aux-%C3%A9tats-unis-une-loi-vise-%C3%A0-passer-outre-les-appellations-europ%C3%A9ennes-prot%C3%A9g%C3%A9es",
+"date": "2026-12-26T11:17+00:00",
+"resume": "Donald Trump n'en a visiblement pas fini avec les guerres commerciales. Le président américain a signé jeudi 24 décembre un plan en soutien aux agriculteurs. Parmi les mesures contenues dans les 1 400 pages de ce texte de loi : l'autorisation pour les fermiers américains d'exporter à l'étranger leurs produits en utilisant les noms communément utilisés pour des appellations protégées, notamment issues d'Europe. Cela pourrait ouvrir la porte à du camembert, du parmesan, du gouda ou encore de la feta made in Texas ou Iowa. Une mesure contestée par les producteurs européens."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "DIRECT - Guerre en Ukraine: après l'expiration de la trêve, la Russie frappe Kiev et fait plusieurs morts",
+"url": "https://www.rfi.fr/fr/europe/20261226-direct-guerre-en-ukraine-les-frappes-russes-sur-kiev-font-au-moins-un-mort",
+"date": "2026-12-26T11:09+00:00",
+"resume": "La Russie a frappé Kiev avec des missiles balistiques dans la nuit du vendredi 25 au samedi 26 décembre, faisant au moins deux morts, dans la capitale, ainsi qu'à Zaporijjia. Par ces frappes, Moscou semble enterrer définitivement les appels à prolonger le cessez-le-feu de Noël, selon les autorités ukrainiennes."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "En Corée du Sud, un temple virtuel pour se ressourcer en ligne fait sensation",
+"url": "https://www.rfi.fr/fr/asie-pacifique/20261226-en-cor%C3%A9e-du-sud-un-temple-virtuel-pour-se-ressourcer-en-ligne-fait-sensation",
+"date": "2026-12-26T10:59+00:00",
+"resume": "En Corée du Sud, un temple bouddhiste pas comme les autres fait sensation. Sansa, un temple virtuel, a attiré plus de 1,5 million de visiteurs venus se recueillir et se relaxer dans ce temple accessible depuis son téléphone. Un jeune Coréen de 26 ans sans emploi, qui souhaitait simplement créer un endroit zen sur internet, est derrière le projet."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Troquez les films de Noël contre des jeux vidéo",
+"url": "https://www.rfi.fr/fr/podcasts/bienvenue-dans-le-game/20261226-troquez-les-films-de-no%C3%ABl-contre-des-jeux-vid%C3%A9o",
+"date": "2026-12-26T10:40+00:00",
+"resume": "Existe-t-il des jeux vidéo de Noël, au même titre qu'il existe des films qu'on ressort chaque année pendant les fêtes ? Soit des jeux comparables aux comédies romantiques et familiales parfois un peu ringardes, mais qu'on adore regarder en décembre."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "À la Une: en Ukraine et en Finlande, ne pas céder à la panique face à la menace russe",
+"url": "https://www.rfi.fr/fr/podcasts/revue-de-presse-internationale/20261226-%C3%A0-la-une-en-ukraine-et-en-finlande-ne-pas-c%C3%A9der-%C3%A0-la-panique",
+"date": "2026-12-26T09:45+00:00",
+"resume": ""
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Missile russe en Finlande: «La Russie joue avec le feu», estime le général Dominique Trinquand",
+"url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261226-missile-russe-en-finlande-la-russie-joue-avec-le-feu-estime-le-g%C3%A9n%C3%A9ral-dominique-trinquand",
+"date": "2026-12-26T09:15+00:00",
+"resume": "La trêve de Noël entre la Russie et l'Ukraine a pris fin vendredi soir. Pendant 48 heures, les armes se sont globalement tues : c'est la première des trois trêves négociées en cette fin d'année. Dans la nuit, Moscou a repris ses frappes sur Kiev. Le général Dominique Trinquand, ancien chef de la mission militaire française auprès de l'ONU, auteur de N'ayons pas peur. Revisiter le passé pour comprendre le présent (Robert Laffont) revient sur ces trêves, sur la violation de l'espace aérien finlandais et sur l'année 2026 sur le front ukrainien."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "À Cuba, la vie culturelle reprend en dépit de la grave crise qui touche le pays",
+"url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-%C3%A0-cuba-la-vie-culturelle-reprend-en-d%C3%A9pit-de-la-grave-crise-qui-touche-le-pays",
+"date": "2026-12-26T09:05+00:00",
+"resume": "Cinéma, ballets, pièces de théâtre, vernissages… Les événements culturels se multiplient dans les rues de la Havane. Une bouffée d’air frais, bien que les menaces américaines redoublent d’intensité. Malgré la crise profonde que traverse Cuba, l’offre culturelle ne s’est jamais complètement tarie. Mais elle a fortement ralenti ces derniers mois à cause des difficultés de transport, des coupures de courant interminables qui ont empêché la tenue de nombreux spectacles et manifestations. Elle retrouve aujourd’hui un certain dynamisme, et apparaît comme un antidote au marasme."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "2025-2026: Donald Trump, d'empereur à homme cerné",
+"url": "https://www.rfi.fr/fr/podcasts/le-regard-de-newton-ahmed-barry/20261226-2025-2026-donald-trump-d-empereur-%C3%A0-homme-cern%C3%A9",
+"date": "2026-12-26T08:49+00:00",
+"resume": "Il y a une année, le président Donald Trump semblait inarrêtable. Depuis le 3 novembre, après les midterms, rien ne va plus, pour celui qui s'était rêvé, « dictateur ». Celui qui voulait dessiner un nouvel arc géopolitique avec le Chinois Xi Jinping et le Russe Vladimir Poutine qui le font rêver. En cette fin 2026, l’empereur est un homme cerné."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "«I Play Rocky»: un biopic sans risques sur Sylvester Stallone et la naissance d'un mythe",
+"url": "https://www.rfi.fr/fr/culture/20261226-i-play-rocky-un-biopic-sans-risques-sur-sylvester-stallone-et-la-naissance-d-un-mythe",
+"date": "2026-12-26T07:59+00:00",
+"resume": "Avec son frère Bobby, Peter Farrelly a bousculé les salles dans les années 1990 et 2000, à coups de comédies iconoclastes comme Dumb and Dumber ou Mary à tout prix. Avec I Play Rocky, il s’attaque à une icône du cinéma, un mythe entré dans le Panthéon du cinéma mondial : « Rocky » et son acteur, Sylvester Stallone, à l’époque où personne ne voulait de lui à Hollywood."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Dans un contexte de violences racistes, Israël se prépare à de nouvelles manifestations anti-Eisenkot",
+"url": "https://www.rfi.fr/fr/moyen-orient/20261226-dans-un-contexte-de-violences-racistes-isra%C3%ABl-se-pr%C3%A9pare-%C3%A0-de-nouvelles-manifestations-anti-eisenkot",
+"date": "2026-12-26T07:11+00:00",
+"resume": "En Israël, la tension ne retombe pas à quelques heures d’une nouvelle manifestation de la droite et de l'extrême droite, prévue samedi 26 décembre contre le gouvernement de Gadi Eisenkot. Depuis deux semaines, les rassemblements se multiplient et dégénèrent régulièrement en violences contre les citoyens arabes et les journalistes. Alors que plus de 130 anciens ministres et députés viennent de mettre en garde contre un risque de guerre civile, Benyamin Netanyahu souffle le chaud et le froid."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Du Bronx à La Nouvelle-Orléans, la cuisine ouest-africaine gagne les tables des États-Unis",
+"url": "https://www.rfi.fr/fr/culture/20261226-restaurants-africains-eats-unis-essor-cuisine-ouest-africaine",
+"date": "2026-12-26T06:17+00:00",
+"resume": "Thiéboudiène, Yassa ou Mafé ont le vent en poupe de ce côté de l’Atlantique. De plus en plus présentes dans les habitudes alimentaires aux États-Unis, les cuisines d’Afrique de l’Ouest gagnent une place importante et leur exposition dans l’immense diversité gastronomique du pays avance à grands pas. Portés par une diaspora d'environ 2 millions de personnes, les plats typiques du Sénégal, du Mali mais aussi de Guinée et du Burkina Faso deviennent des mets demandés, et séduisent de très nombreux palais."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Guerre en Ukraine: Vladimir Poutine annonce la conscription de 25 000 Russes",
+"url": "https://www.rfi.fr/fr/europe/20261226-guerre-en-ukraine-vladimir-poutine-annonce-la-conscription-de-25-000-russes",
+"date": "2026-12-26T05:47+00:00",
+"resume": "Pour l'année 2027, 286 000 Russes sont appelés sous les drapeaux afin d'effectuer leur service militaire obligatoire. C'est l'objectif chiffré dans le décret signé vendredi 25 décembre par le président Vladimir Poutine, dans le contexte de la poursuite de la guerre en Ukraine."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "La Finlande suspecte une nouvelle violation de son espace aérien par un avion militaire russe",
+"url": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe",
+"date": "2026-12-26T04:01+00:00",
+"resume": "Quelques heures seulement après avoir déclaré que l' « engin volant » abattu mercredi 23 décembre dans le centre de la Finlande était « très probablement » un missile de croisière russe transportant des explosifs, le gouvernement finlandais a indiqué qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays. Une enquête a été ouverte."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "En Équateur, des glissements de terrain causés par des pluies diluviennes font plusieurs morts",
+"url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts",
+"date": "2026-12-26T03:26+00:00",
+"resume": "La nuit de Noël a été tragique dans la province côtière d’Esmeraldas, au nord de l’Équateur, touchée par des inondations en raison de pluies diluviennes. Le gouvernement a annoncé ce vendredi 25 décembre la mort de 17 personnes dans des glissements de terrain, dans un bilan provisoire. Les inondations ont touchés plusieurs villages, comme ceux de Sua et Same."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "La Chine promet représailles et «chaos» si les États-Unis restreignent davantage l'exportation de puces",
+"url": "https://www.rfi.fr/fr/asie-pacifique/20261226-la-chine-promet-repr%C3%A9sailles-et-chaos-si-les-%C3%A9tats-unis-restreignent-davantage-l-exportation-de-puces",
+"date": "2026-12-26T02:27+00:00",
+"resume": "La Chine et les États-Unis prolongent leur trêve commerciale, mais maintiennent leur bras de fer autour des puces électroniques. Vendredi 25 décembre, Pékin a promis des « mesures de rétorsion » si Washington restreignait davantage les exportations de semi-conducteurs vers la Chine. Le gouvernement chinois met en garde contre un « chaos » international."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "«Tout est détruit ici»: en RDC, les habitants de Kinshasa sous le choc après les inondations meurtrières",
+"url": "https://www.rfi.fr/fr/afrique/20261226-tout-est-d%C3%A9truit-ici-en-rdc-les-habitants-de-kinshasa-sous-le-choc-apr%C3%A8s-les-inondations-meurtri%C3%A8res",
+"date": "2026-12-26T01:09+00:00",
+"resume": "À Kinshasa, les inondations qui frappent la ville depuis mercredi 23 décembre ont pris des proportions dramatiques. Les pluies diluviennes qui se sont abattues sur la capitale congolaise ont fait au moins 115 morts et 12 disparus, selon le bilan provisoire communiqué par le gouvernement. Les recherches se poursuivent, alors que les autorités redoutent de nouvelles inondations. Sur place, les habitants sont sous le choc et pointent les autorités du doigt."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Japon: des haltes-garderies de nuit pour lutter contre la dénatalité",
+"url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261225-japon-des-haltes-garderies-de-nuit-pour-lutter-contre-la-d%C3%A9natalit%C3%A9",
+"date": "2026-12-25T23:02+00:00",
+"resume": "Au Japon, on multiplie les mesures pour tenter d'enrayer la dénatalité, le nombre de naissances diminuant année après année depuis 1975. La dernière initiative en date, qui rencontre un grand succès, ce sont les « yonaki cafés » (les « cafés des pleurs nocturnes » littéralement). Ce sont des haltes-garderies de nuit. Des sages-femmes ou des assistants maternels y veillent jusqu'au petit matin sur les bébés qu'on leur a confiés en début de soirée, ce qui permet à leurs parents épuisés par le manque de sommeil de passer enfin une nuit tranquille et reposante, puis de venir rechercher leur enfan…"
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Libye: réouverture de l'aéroport international de Tripoli après plus de 10 ans de fermeture",
+"url": "https://www.rfi.fr/fr/afrique/20261225-libye-r%C3%A9ouverture-de-l-a%C3%A9roport-international-de-tripoli-apr%C3%A8s-plus-de-10-ans-de-fermeture",
+"date": "2026-12-25T22:44+00:00",
+"resume": "C'est un symbole fort pour la Libye. L'aéroport international a rouvert, jeudi 24 décembre à Tripoli, après plus de dix ans de fermeture en raison du conflit. C'est ce qu'a annoncé le Premier ministre du gouvernement d'unité nationale, Abdelhamid Dbeibah. Il s'agit d'une réussite pour l'ouest libyen qui montre une certaine stabilité de la capitale."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
+"url": "https://www.rfi.fr/fr/europe/20261225-les-pays-bas-interdisent-la-vente-des-lunettes-connect%C3%A9es-de-meta",
+"date": "2026-12-25T22:04+00:00",
+"resume": "Est-ce la fin d'un bras de fer entre Meta, la maison mère de Facebook, WhatsApp et Instagram, et les Pays-Bas ? Jeudi 24 décembre, un tribunal d'Amsterdam a interdit à la vente les lunettes connectées, développées par l'entreprise, estimant qu'elles portent atteinte à la vie privée. Mais le géant américain a fait appel de cette décision qui pourrait faire boule de neige."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "«Retour pour un meilleur futur»: à quatre mois de la présidentielle, François Hollande relaye une vidéo énigmatique",
+"url": "https://www.rfi.fr/fr/france/20261225-retour-pour-un-meilleur-futur-%C3%A0-quatre-mois-de-la-pr%C3%A9sidentielle-fran%C3%A7ois-hollande-relaye-une-vid%C3%A9o-%C3%A9nigmatique",
+"date": "2026-12-25T21:06+00:00",
+"resume": "Ce 25 décembre 2026, François Hollande a partagé, sur le réseau social X, une vidéo réalisée grâce à l'intelligence artificielle directement inspirée du film Retour vers le futur. Dans ce clip publié dans la nuit du 24 au 25 décembre par un mystérieux compte baptisé « Un meilleur futur », l'ancien président se met en scène… face à lui-même, dix ans plus tôt. L'entourage de François Hollande assure à la chaîne BFMTV qu'il s'agit d'un « cadeau d'un ami de l'ancien président ». Mais certaines voient, dans cette vidéo énigmatique, les traits d'un clip de campagne pour la présidentielle 2027."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Cuba: les panneaux solaires chinois au cœur des tensions avec Washington",
+"url": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-cuba-les-panneaux-solaires-chinois-au-c%C5%93ur-des-tensions-avec-washington",
+"date": "2026-12-25T16:48+00:00",
+"resume": "Donald Trump s'est exprimé, le 24 décembre, sur une éventuelle opération militaire contre Cuba. Le président américain assure qu'il prendra une décision « au cours des prochaines semaines ». Il l'a fait savoir à la veille de Noël, lors d'une interview accordée à la chaîne NBC. Parmi les premiers pays à réagir : la Chine. Par la voix du porte-parole de son ministère des Affaires étrangères, Pékin a appelé Washington à « stopper ses menaces ». Cuba est devenu un terrain de rivalité entre les deux puissances. La semaine dernière, les États-Unis avaient étendu leurs sanctions contre Cuba en visan…"
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Israël: la stratégie de la tension de Netanyahu face au nouveau gouvernement d'Eisenkot",
+"url": "https://www.rfi.fr/fr/moyen-orient/20261225-isra%C3%ABl-la-strat%C3%A9gie-de-la-tension-de-netanyahu-face-au-nouveau-gouvernement-d-eisenkot",
+"date": "2026-12-25T15:02+00:00",
+"resume": "En Israël, les opposants au nouveau gouvernement se préparent à manifester de nouveau, samedi 26 décembre. Ces dernières semaines, les rassemblements de ces partisans de la droite ont été émaillés de violences, contre la minorité arabe palestinienne, mais aussi contre les forces de l'ordre. C'est dans ce contexte que le nouveau Premier ministre, Gadi Eisenkot, rencontre ce 25 décembre son prédécesseur, Benyamin Netanyahu. Le chef de l'exécutif doit exposer la situation sécuritaire après l'explosion des violences. Une situation que beaucoup imputent pourtant à la rhétorique incendiaire de Beny…"
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Guerre en Ukraine: fin de la trêve de Noël, Kiev visée par une «attaque de missiles balistiques»",
+"url": "https://www.rfi.fr/fr/europe/20261225-en-direct-guerre-en-ukraine-second-jour-de-la-tr%C3%AAve-de-no%C3%ABl-globalement-respect%C3%A9-par-kiev-et-moscou",
+"date": "2026-12-25T06:15+00:00",
+"resume": "Le cessez-le-feu de 48 heures entre l'Ukraine et la Russie a pris fin ce vendredi 25 décembre à 21h01 (TU), sur fond de violations signalées par les deux camps et de refus de Moscou de répondre aux appels à sa prolongation. Un peu plus d'une heure après la fin de la trêve, des explosions ont été entendues à Kiev après une alerte aux missiles russes. Le maire de la ville a confirmé une « attaque aux missiles balistiques » dans la nuit de vendredi à samedi."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Chaleur, sécheresse, incendies… Le phénomène El Niño provoque des records de température en Colombie",
+"url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/chaleur-secheresse-incendies-le-phenomene-el-nino-provoque-des-records-de-temperature-en-colombie_8345054.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-26T11:25+00:00",
+"resume": "Depuis début décembre, la Colombie fait face à des records historiques de chaleur. Alors que le phénomène El Niño risque de se prolonger jusqu'au premier trimestre 2027, les baisses de précipitations inquiètent les autorités locales."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux morts à Kiev et Zaporijjia",
+"url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-26T11:10+00:00",
+"resume": "A Kiev, une personne est morte à l'hôpital des suites de ses blessures dans cette attaque qui a fait 14 autres blessés dont quatre graves, selon le maire."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "La Finlande suspecte la Russie d'une nouvelle violation de son espace aérien",
+"url": "https://www.franceinfo.fr/monde/russie/la-finlande-suspecte-la-russie-d-une-nouvelle-violation-de-son-espace-aerien_8344979.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-26T11:03+00:00",
+"resume": "Le ministère de la Défense finlandais a annoncé vendredi qu'un avion militaire russe était soupçonné d'avoir violé l'espace aérien du pays, au large de Porvoo dans le golfe de Finlande."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Au Brésil, au moins 14 morts dans l'incendie d'une maison de retraite",
+"url": "https://www.franceinfo.fr/monde/bresil/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_8345045.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-26T09:36+00:00",
+"resume": "La commune de Porto Belo où se trouvait la maison de retraite, localité portuaire située dans le sud du Brésil, a immédiatement déclaré sept jours de deuil après ce qui a été qualifié de tragédie."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "États-Unis : de fortes intempéries paralysent le pays",
+"url": "https://www.franceinfo.fr/monde/usa/etats-unis-de-fortes-intemperies-paralysent-le-pays_8345027.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-26T08:46+00:00",
+"resume": "Aux États-Unis, les intempéries paralysent le pays pour Noël. Le pays est coupé en deux entre l'Est en proie aux fortes pluies et l'Ouest qui subit une violente tempête de neige."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Farm Bill : la nouvelle loi américaine qui menace les appellations d'origine européennes",
+"url": "https://www.franceinfo.fr/monde/usa/presidentielle/donald-trump/farm-bill-la-nouvelle-loi-americaine-qui-menace-les-appellations-d-origine-europeennes_8345021.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-26T08:19+00:00",
+"resume": "Dans sa nouvelle loi agricole, le président américain Donald Trump veut autoriser les producteurs américains à utiliser 53 appellations européennes. Une offensive commerciale qui inquiète une filière AOP pesant 3 milliards d’euros de chiffre d'affaires en France."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Finlande : l'engin volant abattu en plein cœur du pays serait un missile de croisière russe",
+"url": "https://www.franceinfo.fr/monde/russie/finlande-un-missile-de-croisiere-russe-kh-101-a-ete-abattu-en-plein-c-ur-du-pays_8345000.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-26T07:55+00:00",
+"resume": "Traqué durant 35 minutes, un missile russe KH-101 a violé l'espace aérien de la Finlande ce 23 décembre. Alors que le pays partage 1 300 km de frontières avec la Russie, l'OTAN renforce sa vigilance face à cet incident survenu deux ans après l'adhésion d'Helsinki à l'Alliance atlantique."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Nouvel An en Italie : à Naples, la salade de renfort avec le chef Stefano Marano",
+"url": "https://www.franceinfo.fr/replay-radio/cuisiniers-d-ailleurs/nouvel-an-en-italie-a-naples-la-salade-de-renfort-avec-le-chef-stefano-marano_8314323.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-26T07:50+00:00",
+"resume": "Pour le 31 décembre, un indispensable sur la table du chef italien Stefano Marano : une salade dans laquelle on ajoute des ingrédients jusqu'au 31. Et ce n'est pas la seule tradition."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram, selon l'armée",
+"url": "https://www.franceinfo.fr/monde/afrique/tchad/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-selon-l-armee_8345003.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-26T07:37+00:00",
+"resume": "D'après le bilan de l'armée tchadienne, plus de 200 combattants de Boko Haram, dont quatre hauts responsables du groupe jihadiste, ont été tués et 79 autres blessés."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Inondations : au moins 115 morts à Kinshasa",
+"url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/inondations-au-moins-115-morts-a-kinshasa_8344694.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-26T07:00+00:00",
+"resume": "La République démocratique du Congo frappée par des inondations meurtrières. Au moins 115 personnes ont été tuées dans la capitale, Kinshasa. Provoquée par des pluies diluviennes, une gigantesque coulée de boue a tout emporté sur son passage."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "\"Un drone met des heures à parcourir la même distance\" : pourquoi le tir d'un missile balistique FP-7 est important pour l'Ukraine face à la Russie",
+"url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/un-drone-met-des-heures-a-parcourir-la-meme-distance-pourquoi-le-tir-d-un-missile-balistique-fp-7-est-important-pour-l-ukraine-face-a-la-russie_8341664.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-26T06:01+00:00",
+"resume": "Volodymyr Zelensky a affirmé mardi que son armée avait réussi son premier tir opérationnel de ce missile conçu et fabriqué sur son territoire. Kiev entend ainsi renforcer son autonomie militaire et frapper des cibles russes éloignées du front."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Estonie : des cours de drone dans les lycées",
+"url": "https://www.franceinfo.fr/monde/estonie-des-cours-de-drone-dans-les-lycees_8343254.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-26T05:00+00:00",
+"resume": "En Estonie, à cause de la guerre entre la Russie et l'Ukraine, les lycéens suivent des cours pour apprendre à faire voler des drones. Une façon, aussi, de mettre en avant l'apprentissage des nouvelles technologies."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Pour son discours de Noël, Charles III rompt avec la tradition et met en garde contre les dangers de l'intelligence artificielle",
+"url": "https://www.franceinfo.fr/monde/royaume-uni/roi-charles-iii/pour-son-discours-de-noel-charles-iii-rompt-avec-la-tradition-et-met-en-garde-contre-les-dangers-de-l-intelligence-artificielle_8344670.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-25T20:38+00:00",
+"resume": "Le roi Charles III a choisi sa résidence privée de Highgrove pour enregistrer son traditionnel message de Noël, diffusé vendredi 25 décembre. Face aux progrès de la technologie, le souverain britannique a appelé à préserver \"cette lumière d'humanité qui réside en nous\"."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "\"J'ai tout perdu\" : les inondations font au moins 115 morts à Kinshasa, en République démocratique du Congo",
+"url": "https://www.franceinfo.fr/monde/afrique/republique-democratique-du-congo/j-ai-tout-perdu-les-inondations-font-au-moins-115-morts-a-kinshasa-en-republique-democratique-du-congo_8344658.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-25T20:18+00:00",
+"resume": "Des pluies diluviennes se sont abattues sur la capitale de la République démocratique du Congo depuis lundi 21 décembre, provoquant notamment l'effondrement de plusieurs bâtiments. Au moins 115 personnes ont perdu la vie. Les recherches se poursuivent en ce jour de Noël pour tenter de retrouver les disparus."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "En Israël, Gadi Eisenkot veut rétablir la pratique des réunions régulières avec le chef de l'opposition, Benyamin Nétanyahou",
+"url": "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-veut-retablir-la-pratique-des-reunions-regulieres-avec-le-chef-de-l-opposition-benyamin-netanyahou_8344619.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-25T19:09+00:00",
+"resume": "Ce changement de position au sommet de l'Etat intervient à la veille d'une nouvelle manifestation contre le gouvernement, appelée par l'ex-Premier ministre."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Ce que l'on sait de l'engin volant abattu en Finlande, décrit comme étant \"très probablement un missile de croisière russe\" transportant des explosifs",
+"url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ce-que-l-on-sait-de-l-engin-volant-abattu-en-finlande-decrit-comme-etant-tres-probablement-un-missile-de-croisiere-russe-transportant-des-explosifs_8344322.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-25T17:27+00:00",
+"resume": "La ministre des Affaires étrangères finlandaise a déclaré sur X avoir convoqué l'ambassadeur russe vendredi \"et a réitéré sa demande auprès des autorités russes de fournir des explications sur la grave et exceptionnelle violation de l'espace aérien\"."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Au moins 28 morts au Paraguay dans des inondations provoquées par le phénomène El Niño",
+"url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/au-moins-28-morts-au-paraguay-dans-des-inondations-provoquees-par-le-phenomene-el-nino_8344538.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-25T17:23+00:00",
+"resume": "Plus de 45 000 familles paraguayennes ont été touchées par ces très fortes pluies, qui ne vont pas cesser avant la fin de l'année."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "La Chine prédit un \"chaos\" provoqué par les restrictions américaines sur les puces et promet \"de fermes contre-mesures\"",
+"url": "https://www.franceinfo.fr/monde/chine/la-chine-predit-un-chaos-provoque-par-les-restrictions-americaines-sur-les-puces-et-promet-de-fermes-contre-mesures_8344451.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-25T16:15+00:00",
+"resume": "Le Congrès américain a adopté à une écrasante majorité une loi qui limite encore davantage l'accès de la Chine aux puces américaines, mais aussi à certaines technologies stratégiques venues d'autres pays."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Les lunettes connectées Meta dans le viseur des justices européennes",
+"url": "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-25T15:52+00:00",
+"resume": "La justice néerlandaise a décidé ce vendredi d'interdire la vente des lunettes connectées Meta aux Pays-Bas. Le tribunal a estimé qu'elles permettent trop facilement de filmer ou de photographier des personnes à leur insu."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "\"Noël sans stollen, ce n'est pas Noël\" : les secrets de fabrication de la célèbre brioche allemande",
+"url": "https://www.franceinfo.fr/monde/europe/allemagne/noel-sans-stollen-ce-n-est-pas-noel-les-secrets-de-fabrication-de-la-celebre-brioche-allemande_8344427.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2026-12-25T15:24+00:00",
+"resume": "Incontournable sur les marchés de Noël en Allemagne, le stollen est une brioche généreusement garnie de fruits secs et recouverte de sucre. À Dresde, où sont confectionnées les brioches les plus réputées du pays, la recette se transmet de génération en génération."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Russia resumes strikes across Ukraine after ceasefire ends",
+"url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-26T09:35+00:00",
+"resume": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+"url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-26T08:34+00:00",
+"resume": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Al Jazeera network banned from operating in Pakistan",
+"url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-26T07:05+00:00",
+"resume": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "At least 14 elderly killed in retirement home fire in southern Brazil",
+"url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-26T05:23+00:00",
+"resume": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Japan's defence minister admits failures over soldier's death",
+"url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-26T05:10+00:00",
+"resume": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Rescuers search for survivors after deadly Ecuador landslides",
+"url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-26T03:50+00:00",
+"resume": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Cockroaches, memes and cricket: What got India talking in 2026",
+"url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-26T02:46+00:00",
+"resume": "Here are some of the memes, personalities and moments that defined the Indian internet this year."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "US storms leave thousands without power and travel disrupted on Christmas Day",
+"url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-25T21:15+00:00",
+"resume": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Bruce Willis' wife calls for US dementia registry",
+"url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-25T21:01+00:00",
+"resume": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+"url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-25T19:26+00:00",
+"resume": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Harry Potter fans and critics give their verdicts on new TV show",
+"url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-25T17:42+00:00",
+"resume": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+"url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-25T16:09+00:00",
+"resume": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Why are tensions high between the US and Cuba right now?",
+"url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-25T14:55+00:00",
+"resume": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "China warns of global economic chaos over US chip law",
+"url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-25T14:01+00:00",
+"resume": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\"."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+"url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-25T00:22+00:00",
+"resume": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "The Nairobi roundabout home to 50 churches",
+"url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-25T00:09+00:00",
+"resume": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+"url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-25T00:02+00:00",
+"resume": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "DR Congo floods kill at least 115 in Kinshasa",
+"url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T23:14+00:00",
+"resume": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Where's Santa? Trump answers kids' calls to Norad tracker",
+"url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T22:55+00:00",
+"resume": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+"url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T20:54+00:00",
+"resume": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+"url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T19:53+00:00",
+"resume": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+"url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T17:33+00:00",
+"resume": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Sale of Meta smart glasses banned in Netherlands",
+"url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T16:40+00:00",
+"resume": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "At least 19 people killed in suicide bombing at Pakistan funeral",
+"url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T15:31+00:00",
+"resume": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+"url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T14:22+00:00",
+"resume": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+"url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+"date": "2026-12-26T10:31+00:00",
+"resume": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+"url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+"date": "2026-12-26T10:25+00:00",
+"resume": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "China says US must ‘stop threatening Cuba’",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+"date": "2026-12-26T10:24+00:00",
+"resume": "China’s foreign ministry has condemned threats by the United States towards Cuba."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "What’s happening along the Sudan-Ethiopia border?",
+"url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+"date": "2026-12-26T09:48+00:00",
+"resume": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+"url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+"date": "2026-12-26T09:35+00:00",
+"resume": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Chad says 56 soldiers killed in Boko Haram attack",
+"url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+"date": "2026-12-26T09:08+00:00",
+"resume": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+"date": "2026-12-26T08:46+00:00",
+"resume": "Empty display shelves were seen in stores in the Netherlands after a court banned the sale of Meta’s smart glasses."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+"url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+"date": "2026-12-26T07:55+00:00",
+"resume": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "At least 14 people killed in retirement home fire in southern Brazil",
+"url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+"date": "2026-12-26T07:30+00:00",
+"resume": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+"date": "2026-12-26T07:22+00:00",
+"resume": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "What the Middle East needs in 2027",
+"url": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
+"date": "2026-12-26T07:06+00:00",
+"resume": "The region needs states that protect their people, not governments that prioritise their own survival."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
+"url": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
+"date": "2026-12-26T07:04+00:00",
+"resume": "Wembanyama scores 41 of San Antonio's 93 points as the Jameses become first father and son to face off in NBA."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Humiliation is a pillar of Zionism",
+"url": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
+"date": "2026-12-26T07:00+00:00",
+"resume": "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
+"url": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
+"date": "2026-12-26T06:44+00:00",
+"resume": "Manchester United face the latest monumental match in their shock Premier League relegation battle as Forest visit."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "War and inflation define uncertain future prospects for Iranians",
+"url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+"date": "2026-12-26T06:26+00:00",
+"resume": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "17 people killed in landslides and floods in Ecuador",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+"date": "2026-12-26T06:13+00:00",
+"resume": "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Government versus Hezbollah: Can Lebanon’s political system change?",
+"url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+"date": "2026-12-26T06:09+00:00",
+"resume": "The Lebanese political system could once again be in a period of transition, analysts say."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+"url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
+"date": "2026-12-26T05:47+00:00",
+"resume": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "North Korea’s leader attends opening of ski resort with daughter in tow",
+"url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+"date": "2026-12-26T05:32+00:00",
+"resume": "Kim Jong Un's daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "US warship spotted near Cuba as military tensions escalate",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+"date": "2026-12-26T05:16+00:00",
+"resume": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+"date": "2026-12-26T05:01+00:00",
+"resume": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+"url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+"date": "2026-12-26T04:53+00:00",
+"resume": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+"url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+"date": "2026-12-26T04:19+00:00",
+"resume": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "MahamaCares: After US aid cuts, Ghana looks within",
+"url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+"date": "2026-12-26T03:54+00:00",
+"resume": "President Mahama is urging African countries to take greater responsibility for healthcare funding."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
+"date": "2026-12-26T03:39+00:00",
+"resume": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist org."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Far right in power: How Europe's parties compare to AfD",
+"url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-26T10:58+00:00",
+"resume": "The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?"
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "DR Congo: Ebola outbreak death toll tops 7,000",
+"url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-26T10:48+00:00",
+"resume": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+"url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-26T10:10+00:00",
+"resume": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Iran: Victims without justice one year after protests",
+"url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-26T07:40+00:00",
+"resume": "A year ago, Iranians rose up against the regime in mass protests which escalated into nationwide unrest and triggered a brutal government response."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Saudi pop music is thriving — but for the right reasons?",
+"url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-25T18:30+00:00",
+"resume": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?"
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Falling birth rates: Russia's controversial anti-abortion drive",
+"url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-25T18:28+00:00",
+"resume": "Russia's birthrate is the lowest it's been in two centuries. The state is investing millions of rubles into anti-abortion projects. Who's behind them?"
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+"url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-25T13:34+00:00",
+"resume": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Georgia's surrogacy industry is booming, but at what cost?",
+"url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-25T10:51+00:00",
+"resume": "Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Storms spark US holiday travel chaos",
+"url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-24T21:31+00:00",
+"resume": "Thousands of flights have been delayed or grounded at one of the busiest times of the year for air travel."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "India and Pakistan close 2026 with old rows, new accusations",
+"url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-24T12:56+00:00",
+"resume": "A month after a Pakistani minister visited New Delhi, India and Pakistan are again trading blame over Balochistan and Punjab, with old feuds threatening to reignite in 2027."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Why Japan's LGBTQ+ campaigners see resistance as progress",
+"url": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-24T12:55+00:00",
+"resume": "Despite a Japanese city's appeal against a ruling which recognized overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 nation where same-sex marriages are still illegal."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Why are Iran's top universities slipping in the rankings?",
+"url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-24T12:47+00:00",
+"resume": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future \"on hold,\" its universities are falling behind."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Pakistan's mineral ambitions hampered by division, violence",
+"url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-23T14:15+00:00",
+"resume": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Boko Haram attack kills dozens of Chadian soldiers",
+"url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+"date": "2026-12-26T11:32+00:00",
+"resume": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Russia hits Kyiv with missiles after Christmas truce ends",
+"url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+"date": "2026-12-26T09:09+00:00",
+"resume": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+"url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+"date": "2026-12-25T12:21+00:00",
+"resume": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+"url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+"date": "2026-12-25T10:56+00:00",
+"resume": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+"url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+"date": "2026-12-25T09:47+00:00",
+"resume": "The UN names its first female Secretary-General — but only for two months."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+"url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+"date": "2026-12-24T21:27+00:00",
+"resume": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\""
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+"url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+"date": "2026-12-24T14:40+00:00",
+"resume": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day. Two more 48-hour ceasefires are planned for New Year's and Orthodox Christmas."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+"url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+"date": "2026-12-24T11:30+00:00",
+"resume": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+"url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+"date": "2026-12-24T11:13+00:00",
+"resume": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+"url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+"date": "2026-12-24T10:00+00:00",
+"resume": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "5 of Ukraine's biggest military innovations of 2026",
+"url": "https://kyivindependent.com/5-of-ukraines-biggest-military-innovations-of-2026/",
+"date": "2026-12-26T10:40+00:00",
+"resume": "The past year has seen Ukraine once again redefine the frontiers of modern warfare, from institutionalizing technologies pioneered in earlier years of the war to developing weapons never used in combat before. This innovation has been driven by an escalating technological arms race with Russia, a constant cat-and-mouse game in"
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "General Staff: Russia has lost 1,705,641 troops in Ukraine since Feb. 24, 2022",
+"url": "https://kyivindependent.com/general-staff-russia-has-lost-1-705-641-troops-in-ukraine-since-feb-24-2022/",
+"date": "2026-12-26T08:40+00:00",
+"resume": "The number includes 1,015 casualties that Russian forces suffered over the past day."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
+"url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+"date": "2026-12-25T22:21+00:00",
+"resume": "The attacks come just one hour after a Christmas ceasefire negotiated by the U.S. expired at 11:01 p.m. on Dec. 25, 48 hours after it began."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "Russian drone attacks kill 1, injure at least 5 despite ceasefire, officials say",
+"url": "https://kyivindependent.com/russian-drone-attack-injures-at-least-3-in-kherson-oblast-despite-ceasefire-officials-say/",
+"date": "2026-12-25T16:06+00:00",
+"resume": "The attack comes amid continued Russian strikes during a temporary Christmas ceasefire negotiated by the U.S."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "Russia reopens, then closes Crimean Bridge to car traffic within hours",
+"url": "https://kyivindependent.com/russia-reopens-then-closes-crimean-bridge-to-car-traffic-within-hours/",
+"date": "2026-12-25T15:13+00:00",
+"resume": "The bridge serves as a key supply route for Russian forces in occupied Crimea and southern Ukraine."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "Object shot down in Finnish airspace 'highly likely' Russian Kh-101 cruise missile, Stubb says",
+"url": "https://kyivindependent.com/object-shot-down-in-finnish-airspace-highly-likely-russian-kh-101-cruise-missile-stubb-says/",
+"date": "2026-12-25T14:10+00:00",
+"resume": "While Finland currently has \"no reason to believe that this was a deliberate act\" directed against the country, Finland's President Alexander Stubb called the incident \"extremely serious and exceptional.\""
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "Trump says Ukraine 'desperately' needs Patriot missiles, Bloomberg reports, gives no details on delivery",
+"url": "https://kyivindependent.com/trump-says-ukraine-desperately-needs-patriot-missiles-bloomberg-reports-gives-no-details-on-delivery/",
+"date": "2026-12-25T12:52+00:00",
+"resume": "U.S. President Donald Trump did not specify how many interceptors Ukraine would receive or when they would arrive."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "A lot of Ukrainian books were translated in 2026. Here are 10 you should read",
+"url": "https://kyivindependent.com/many-ukrainian-books-were-translated-in-2026-here-are-10-you-should-read/",
+"date": "2026-12-25T11:36+00:00",
+"resume": "From poetry written on the front lines to novels exploring exile, family ties, and the ghosts of empires past, Ukrainian literature had an impressive 2026 when it comes to English translation. The books published in 2026 offer a window into a country shaped by centuries of resistance, upheaval, and cultural"
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "Russian attacks kill 2, injure 10 across Ukraine despite ceasefire, strike Kherson apartment building on Christmas Eve",
+"url": "https://kyivindependent.com/russian-attacks-kill-2-injure-10-across-ukraine-despite-ceasefire-strike-kherson-apartment-building-on-christmas-eve/",
+"date": "2026-12-25T11:15+00:00",
+"resume": "\"What truce... The whole world can't defeat (Russian President Vladimir Putin). He is evil, and he is a liar,\" a Kherson resident said."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "For a Ukrainian family that lost their home in December, the holiday spirit feels out of reach",
+"url": "https://kyivindependent.com/for-a-ukrainian-family-that-lost-their-home-in-december-the-holiday-spirit-feels-out-of-reach/",
+"date": "2026-12-25T10:18+00:00",
+"resume": "For Yuliia Maiboroda, a lawyer and content creator, Christmas was always a quiet family celebration. Together with her husband and their four-year-old son, they would decorate the Christmas tree, switch on the fairy lights, prepare their son's favorite food, and watch holiday films and cartoons together. But on"
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
+"url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/",
+"date": "2026-12-25T09:10+00:00",
+"resume": "\"Even under the declared ceasefire, the enemy continues its assaults and attempts to advance,\" Ukraine's General Staff said on Dec. 25."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "General Staff: Russia has lost 1,704,626 troops in Ukraine since Feb. 24, 2022",
+"url": "https://kyivindependent.com/general-staff-russia-has-lost-1-704-626-troops-in-ukraine-since-feb-24-2022/",
+"date": "2026-12-25T07:41+00:00",
+"resume": "The number includes 1,167 casualties that Russian forces suffered over the past day."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "'Who cares — it won't withstand a missile': Law enforcement uncovers alleged corruption in energy protection projects",
+"url": "https://kyivindependent.com/who-cares-it-wont-withstand-a-missile-ukraine-uncovers-alleged-corruption-in-energy-protection-projects/",
+"date": "2026-12-24T16:46+00:00",
+"resume": "The investigation comes as Russia continues to target Ukraine's energy infrastructure, leaving millions of people vulnerable to power outages during winter."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
+"url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
+"date": "2026-12-24T13:59+00:00",
+"resume": "\"People have been killed and wounded,\" President Volodymyr Zelensky said."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "Russian attacks kill 14, injure 93 across Ukraine over past day, leaving thousands without power on Christmas Eve",
+"url": "https://kyivindependent.com/russian-attacks-kill-14-injure-93-across-ukraine-over-past-day-leaving-thousands-without-power-on-christmas-eve/",
+"date": "2026-12-24T11:33+00:00",
+"resume": "The casualties came amid a broader Russian assault on Ukraine's energy infrastructure on Dec. 23, which left power supplies disrupted across several regions."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
+"url": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
+"date": "2026-12-26T09:30+00:00",
+"resume": "Trois responsables associatives alertent, dans une tribune au « Monde », sur le principe qui guide la fixation des teneurs maximales de contaminants dans les aliments, où la protection de la santé n’est pas le seul critère."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "« Mon assistant IA m’envoie un récap à 18 heures, un à 22 heures et un à 7 h 30 »",
+"url": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/mon-assistant-ia-m-envoie-un-recap-a-18-heures-un-a-22-heures-et-un-a-7-h-30_6825483_4500055.html",
+"date": "2026-12-26T09:00+00:00",
+"resume": "Dans sa chronique, Guillemette Faure met en lumière les transformations invisibles de notre époque. Cette semaine, les agents virtuels pour manager sa vie personnelle et professionnelle comme une entreprise du CAC 40."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
+"url": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+"date": "2026-12-26T09:00+00:00",
+"resume": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "ETF : les fonds internationaux éligibles au PEA tiennent leurs promesses",
+"url": "https://www.lemonde.fr/argent/article/2026/12/26/etf-les-fonds-internationaux-eligibles-au-pea-tiennent-leurs-promesses_6825473_1657007.html",
+"date": "2026-12-26T05:01+00:00",
+"resume": "Grâce aux ETF synthétiques, les épargnants peuvent investir dans les grandes valeurs américaines ou mondiales tout en profitant de la fiscalité du PEA. Leurs frais et performances sont proches de ceux des fonds classiques."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »",
+"url": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
+"date": "2026-12-26T05:00+00:00",
+"resume": "Avec des tarifs à la pompe qui se sont envolés depuis la guerre en Iran, la distance pour se rendre au travail vient rogner les fiches de paie et freine l’accès à l’emploi."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
+"url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+"date": "2026-12-25T18:11+00:00",
+"resume": "Les ministres des comptes publics et de l’économie espèrent ainsi mettre la question des finances publiques au centre des débats à l’approche du scrutin. Le sujet étant, selon Bercy, ignoré par la plupart des candidats."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Ladislas Vergne, maire de Chartres : « Seule une action publique forte peut faire contrepoids à la loi du marché »",
+"url": "https://www.lemonde.fr/idees/article/2026/12/25/ladislas-vergne-maire-de-chartres-seule-une-action-publique-forte-peut-faire-contrepoids-a-la-loi-du-marche_6825297_3232.html",
+"date": "2026-12-25T18:00+00:00",
+"resume": "L’érosion du niveau de vie des Français nourrit une fracture sociale et territoriale qui mine la cohésion nationale, estime l’édile d’Eure-et-Loir dans une tribune au « Monde ». Pour l’enrayer, il propose des pistes de refondation de l’action publique."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "La télévision contrainte de se transformer pour éviter de disparaître",
+"url": "https://www.lemonde.fr/economie/article/2026/12/25/la-television-contrainte-de-se-transformer-pour-eviter-de-disparaitre_6825276_3234.html",
+"date": "2026-12-25T15:00+00:00",
+"resume": "L’annonce du rachat de M6 par TF1, début décembre, est venue rappeler à quel point la vidéo à la demande et les médias sociaux poussent la télévision linéaire à revoir son modèle. Une évolution qui met au défi la régulation du secteur."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines",
+"url": "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html",
+"date": "2026-12-25T14:43+00:00",
+"resume": "Donald Trump a annoncé, jeudi, qu’il promulguerait cette loi, dont il redoute pourtant lui-même les conséquences. Le texte limite encore davantage l’accès de la Chine aux puces américaines, mais aussi à certaines technologies-clés venues d’autres pays."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Avec une économie dopée aux exportations, la Chine ne parvient pas à stimuler la consommation des ménages",
+"url": "https://www.lemonde.fr/economie/article/2026/12/25/avec-une-economie-dopee-aux-exportations-la-chine-ne-parvient-pas-stimuler-la-consommation-des-menages_6825271_3234.html",
+"date": "2026-12-25T14:00+00:00",
+"resume": "La hausse du chômage des jeunes en ville, la concurrence entre usines, qui casse les marges et les salaires dans les régions industrielles, ou encore un marché immobilier toujours en crise alimentent l’inquiétude des Chinois."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
+"url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
+"date": "2026-12-25T07:00+00:00",
+"resume": "L’année noire pour les automobilistes lors du passage à la pompe est un âge d’or pour le négoce du pétrole. Les pactoles historiques engrangés par les grandes maisons de trading le doivent autant à l’envolée des cours liée à la guerre au Moyen-Orient qu’à des opérations spéciales, comme au Venezuela."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
+"url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html",
+"date": "2026-12-24T20:12+00:00",
+"resume": "Le grand magasin parisien, qui a connu de nombreux revers ces derniers mois, avait été placé en redressement judiciaire début novembre. Il s’apprête à être placé en liquidation judiciaire."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Donald Trump ne mettra pas son veto à la loi restreignant les exportations de puces informatiques",
+"url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-s-abstient-de-mettre-son-veto-a-la-loi-restreignant-les-exportations-de-puces-informatiques_6825125_3210.html",
+"date": "2026-12-24T19:23+00:00",
+"resume": "Le président américain avait depuis longtemps exprimé des réserves sur la restriction des exportations de puces et laissé planer le doute quant à un possible veto à cette loi, adoptée lundi par le Congrès."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
+"url": "https://www.lemonde.fr/economie/article/2026/12/24/la-difficulte-de-surveiller-l-ia-suscite-une-nouvelle-vague-d-inquietudes-la-technologie-va-trop-vite_6825120_3234.html",
+"date": "2026-12-24T18:00+00:00",
+"resume": "Un rapport sur les modèles d’intelligence artificielle du laboratoire d’Anthropic ainsi que la démission d’un cadre de Google DeepMind ravivent les débats sur les risques liés à cette technologie qui auront marqué l’année 2026."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "La dette française désormais détenue à 60 % par des investisseurs étrangers",
+"url": "https://www.lemonde.fr/politique/article/2026/12/24/la-dette-francaise-desormais-detenue-a-60-par-des-investisseurs-etrangers_6825101_823448.html",
+"date": "2026-12-24T15:14+00:00",
+"resume": "Depuis cinq ans, la part de la dette publique aux mains de détenteurs dits « non résidents » ne cesse de grimper. Elle a retrouvé au troisième trimestre son niveau de 2016, et se rapproche de son sommet de 2010, selon les données diffusées mercredi par l’Agence France Trésor."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "En Suisse, Lugano, la capitale européenne du bitcoin secouée par la crise des cryptomonnaies",
+"url": "https://www.lemonde.fr/economie/article/2026/12/24/en-suisse-lugano-la-capitale-europeenne-du-bitcoin-secouee-par-la-crise-des-cryptomonnaies_6825095_3234.html",
+"date": "2026-12-24T14:00+00:00",
+"resume": "La ville helvétique n’a pas réussi à démocratiser les paiements en bitcoin. Mais elle a attiré de nombreuses entreprises liées à la blockchain et lancé une cryptomonnaie locale qui permet de soutenir les petits commerçants et suscite l’intérêt d’autres villes."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Le bad buzz des marchés de Noël : « Dans le prix de la tartiflette, il y a un bout de la féerie »",
+"url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bad-buzz-des-marches-de-noel-dans-le-prix-de-la-tartiflette-il-y-a-un-bout-de-la-feerie_6825092_3234.html",
+"date": "2026-12-24T13:46+00:00",
+"resume": "Des vidéos virales qui dénoncent le rapport qualité-prix de l’offre alimentaire des marchés de Noël à Paris cumulent des millions de vues sur les réseaux sociaux. L’organisateur de ceux de la Défense et des Champs-Elysées préfère insister sur la hausse de l’affluence."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Les avions les plus bruyants progressivement interdits à Paris - Charles-de-Gaulle d’ici à 2033",
+"url": "https://www.lemonde.fr/economie/article/2026/12/24/les-avions-les-plus-bruyants-progressivement-interdits-a-paris-charles-de-gaulle-d-ici-a-2033_6825090_3234.html",
+"date": "2026-12-24T13:15+00:00",
+"resume": "Cette interdiction sera partielle à partir de 2030 puis totale au 1ᵉʳ janvier 2033."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Sous le capot des voitures électriques, des logiciels américains, des moteurs et des batteries chinoises",
+"url": "https://www.lemonde.fr/economie/article/2026/12/24/sous-le-capot-des-voitures-electriques-des-logiciels-americains-des-moteurs-et-des-batteries-chinoises_6825087_3234.html",
+"date": "2026-12-24T13:00+00:00",
+"resume": "« La France sous dépendances » (8/8). En retard dans le développement des véhicules électriques, Renault et Stellantis multiplient les partenariats industriels et technologiques avec Google, Qualcomm ou CATL."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Attention aux escrocs dans la seconde main par Internet",
+"url": "https://www.franceinfo.fr/replay-radio/c-est-mon-budget/attention-aux-escrocs-dans-la-seconde-main-par-internet_8314302.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-26T07:42+00:00",
+"resume": "Vous êtes peut-être tenté de revendre vos cadeaux ou d’acheter sur la plateforme de seconde main Vinted ? Les arnaques se multiplient, il convient d'être vigilant."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Groupe WhatsApp en entreprise : une utilisation à double tranchant",
+"url": "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/groupe-whatsapp-en-entreprise-une-utilisation-a-double-tranchant_8314299.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-26T07:41+00:00",
+"resume": "WhatsApp est la messagerie instantanée la plus utilisée en France et son usage s'est naturellement répandu dans les collectifs de travail. Côté pile, c'est simple, rapide et efficace pour communiquer au sein d'un service ou entre collègues. Côté face, il y a certaines limites à ne pas dépasser."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "\"Je ne consomme pas du tout dans ce magasin\" : le boom des plateformes de revente de cartes-cadeaux après Noël",
+"url": "https://www.franceinfo.fr/decouverte/noel/je-ne-consomme-pas-du-tout-dans-ce-magasin-le-boom-des-plateformes-de-revente-de-cartes-cadeaux-apres-noel_8344520.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-26T07:19+00:00",
+"resume": "Certains sites proposent une plateforme d'achat et de revente de ces cartes afin de faire le bonheur de quelques-uns et parfois, quelques économies."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Alpine lance un rappel des modèles A390 à cause d'un risque incendie",
+"url": "https://www.franceinfo.fr/economie/automobile/alpine-lance-un-rappel-des-modeles-a390-a-cause-d-un-risque-incendie_8344988.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-26T06:52+00:00",
+"resume": "Les voitures électriques A390 de la marque Alpine sont à l'arrêt forcé. Un an après le début de sa commercialisation, le luxueux modèle fait l'objet d'une campagne de rappel en raison d'un risque incendie"
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Le loup d'Intermarché agace les éleveurs",
+"url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/le-loup-d-intermarche-agace-les-eleveurs_8344439.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-25T19:00+00:00",
+"resume": "Le loup de la publicité d'Intermarché fait grincer des dents certains éleveurs. Ces derniers estiment que le spot de publicité donne une image trop sympathique de l'animal qui décime des troupeaux. Deux syndicats agricoles ont adressé une lettre ouverte à la direction du groupe."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "\"C'est tellement éloigné de la vérité\" : le loup d'Intermarché agace les éleveurs",
+"url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/c-est-tellement-eloigne-de-la-verite-le-loup-d-intermarche-agace-les-eleveurs_8344388.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-25T16:18+00:00",
+"resume": "Le loup d'Intermarché, qui devient végétarien pour se faire aimer, est de retour cette année avec un louveteau. Les éleveurs, qui subissent les attaques de loups sur leurs troupeaux, ne sont pas vraiment attendris par la publicité."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "La Chine prédit un \"chaos\" provoqué par les restrictions américaines sur les puces et promet \"de fermes contre-mesures\"",
+"url": "https://www.franceinfo.fr/monde/chine/la-chine-predit-un-chaos-provoque-par-les-restrictions-americaines-sur-les-puces-et-promet-de-fermes-contre-mesures_8344451.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-25T16:15+00:00",
+"resume": "Le Congrès américain a adopté à une écrasante majorité une loi qui limite encore davantage l'accès de la Chine aux puces américaines, mais aussi à certaines technologies stratégiques venues d'autres pays."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Dans le Cantal, le village de Murat décroche un prestigieux label touristique de l'ONU",
+"url": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/cantal/dans-le-cantal-le-village-de-murat-decroche-un-prestigieux-label-touristique-de-l-onu_8344412.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-25T15:26+00:00",
+"resume": "Murat fait partie des trois villages français distingués cette année par ONU Tourisme. La commune du Cantal espère profiter de cette reconnaissance internationale pour attirer davantage de visiteurs étrangers."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "\"Ils sont en train d'essayer de voler notre gastronomie\" : la Fédération française des producteurs de lait accuse les Etats-Unis de vouloir \"rayer\" la France \"aux mille fromages\"",
+"url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/ils-sont-en-train-d-essayer-de-voler-notre-gastronomie-la-federation-francaise-des-producteurs-de-lait-accuse-les-etats-unis-de-vouloir-rayer-la-france-aux-mille-fromages_8344208.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-25T15:21+00:00",
+"resume": "Yohann Barbe, président de la Fédération française des producteurs de lait et également vice-président de la FNSEA, appelle la Commission européenne à surtaxer les produits américains pour riposter face aux Etats-Unis."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "\"Le père Noël ne connaît pas la crise\", assure Franck Mathais, porte-parole de JouéClub",
+"url": "https://www.franceinfo.fr/decouverte/noel/le-pere-noel-ne-connait-pas-la-crise-assure-franck-mathais-porte-parole-de-joueclub_8344274.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-25T12:07+00:00",
+"resume": "Franck Mathais, le porte-parole de JouéClub est l'invité de la Matinale de franceinfo ce vendredi 25 décembre. Il dresse le bilan des achats des Français en ce jour de Noël et est venu présenter les jouets qui ont rencontré le plus de succès."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Lyon instaure une taxe jusqu’à 60% pour remettre les logements vacants sur le marché",
+"url": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/lyon-instaure-une-taxe-jusqu-a-60-pour-remettre-les-logements-vacants-sur-le-marche_8343986.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-25T08:59+00:00",
+"resume": "Un gros changement se profile pour les propriétaires d'ici quelques jours en France avec l'entrée en vigueur de la nouvelle taxe unique sur les logements vacants au 1er janvier."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Disney, Astérix, le Puy du Fou... Les parcs d'attractions attirent toujours autant",
+"url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/disney-asterix-le-puy-du-fou-les-parcs-d-attractions-attirent-toujours-autant_8314416.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-25T07:26+00:00",
+"resume": "Certains auront peut-être trouvé au pied du sapin des billets d'entrée pour aller voir Mickey ou Astérix. L'attractivité des parcs d'attractions ne faiblit pas. Au contraire."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Revente de cadeaux de Noël : \"Plus d'un million de nouvelles annonces\" sur Leboncoin \"chaque année au moment des fêtes\", selon une étude",
+"url": "https://www.franceinfo.fr/decouverte/noel/revente-de-cadeaux-de-noel-sur-leboncoin-plus-d-un-million-de-nouvelles-annonces-chaque-annee-au-moment-des-fetes-selon-une-etude_8343977.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-25T06:08+00:00",
+"resume": "Plus d'un Français sur dix a déjà revendu ou mis en vente un cadeau de Noël, selon une étude Ifop pour Leboncoin. La plateforme s'attend à un afflux de nouvelles annonces pendant les fêtes, notamment pour les jouets et les produits électroniques."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Achat en ligne ou en magasin, produits spécifiques… Pouvez-vous toujours faire rembourser un cadeau ?",
+"url": "https://www.franceinfo.fr/decouverte/noel/achat-en-ligne-ou-en-magasin-produits-specifiques-pouvez-vous-toujours-faire-rembourser-un-cadeau_8343395.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-25T05:25+00:00",
+"resume": "Entre les jouets défectueux ou les vêtements pas à la bonne taille, le Père Noël ne fait pas toujours des heureux. Il existe plusieurs cas de figure où le remboursement d'un cadeau peut s'avérer utile, à l'image de leurs modalités en fonction du lieu de vente."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Haute-Garonne : une bataille judiciaire longue de dix ans pour des copropriétaires",
+"url": "https://www.franceinfo.fr/economie/immobilier/haute-garonne-une-bataille-judiciaire-longue-de-dix-ans-pour-des-coproprietaires_8343440.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-24T20:55+00:00",
+"resume": "Les habitants d'une résidence de Cugnaux (Haute-Garonne) vivent depuis plusieurs années avec un parking souterrain régulièrement inondé. Au terme d'une longue bataille, la justice leur accorde plus d'un million d'euros pour effectuer des travaux."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir",
+"url": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-24T19:19+00:00",
+"resume": "Le BHV du centre commercial Parly 2, dans les Yvelines, est lui aussi concerné par cette annonce."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "\"Mon vol a été retardé, puis annulé, puis reprogrammé\" : aux États-Unis, une puissante tempête de neige paralyse les transports la veille de Noël",
+"url": "https://www.franceinfo.fr/monde/usa/mon-vol-a-ete-retarde-puis-annule-puis-reprogramme-aux-etats-unis-une-puissante-tempete-de-neige-paralyse-les-transports-la-veille-de-noel_8343068.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-24T17:22+00:00",
+"resume": "Aux États-Unis, Noël sera mouvementé cette année : une puissante tempête traverse le centre du pays. Un mauvais temps qui perturbe les transports, en cette période particulièrement chargée dans les aéroports."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Réveillon de Noël : les supermarchés pris d'assaut pour les courses de dernière minute",
+"url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/reveillon-de-noel-les-supermarches-pris-d-assaut-pour-les-courses-de-derniere-minute_8342990.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-24T16:47+00:00",
+"resume": "Pour votre repas de Noël du 24 décembre, il vous manque encore le pain, les huîtres ou la bûche ? Aujourd'hui, beaucoup de supermarchés ferment plus tôt. Ce midi, c'était donc la course dans les rayons. Reportage à Chambourcy, dans les Yvelines."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "\"L'espoir, c'est que ces vitroplants arrivent à survivre\" : en Guadeloupe, il se bat pour sauver la banane française",
+"url": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/l-espoir-c-est-que-ces-vitroplants-arrivent-a-survivre-en-guadeloupe-il-se-bat-pour-sauver-la-banane-francaise_8343059.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-24T15:16+00:00",
+"resume": "En Guadeloupe, entre le réchauffement climatique et les maladies, les producteurs de bananes s'adaptent. L'un d'eux mise sur des plants plus résistants, créés en laboratoire."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Indre-et-Loire : à Esvres-sur-Indre, ce bistrot sert le café à un euro depuis 17 ans",
+"url": "https://www.franceinfo.fr/economie/commerce/indre-et-loire-a-esvres-sur-indre-ce-bistrot-sert-le-cafe-a-un-euro-depuis-17-ans_8343038.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-24T14:56+00:00",
+"resume": "Malgré l'inflation et la hausse du cours du café, le gérant d'un établissement d'Indre-et-Loire refuse d'augmenter le prix de l'expresso. Un pari qui lui permet de fidéliser sa clientèle et de vendre davantage de cafés."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+"url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-26T09:50+00:00",
+"resume": "From keeping labels intact to avoiding online scammers, experts share their tips."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Are influencers changing the way we see car boot sales?",
+"url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-26T07:11+00:00",
+"resume": "Three car boot experts explain why younger shoppers may be turning to second-hand finds."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+"url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-25T08:19+00:00",
+"resume": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Christmas shows 'our fears can be met with hope beyond measure'",
+"url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-25T07:52+00:00",
+"resume": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Demand for cash jumps in Canada after cyber-attack warning",
+"url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T19:16+00:00",
+"resume": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Council seeks to reassure people over bank details request",
+"url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T15:44+00:00",
+"resume": "Colchester City Council has been contacting about 15,000 households about banking details."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+"url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T15:28+00:00",
+"resume": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "US and China agree to extend trade truce by six months",
+"url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T14:25+00:00",
+"resume": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Giant airship company goes into administration",
+"url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T13:34+00:00",
+"resume": "The company says it has been unable to secure the necessary funding to take it into production."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Chris Mason: How a chart about disposable income helps explain politics now",
+"url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T10:01+00:00",
+"resume": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+"url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-24T03:20+00:00",
+"resume": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Pet owners given more information on vet costs as reforms kick in",
+"url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-23T15:14+00:00",
+"resume": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans"
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Anthropic's internal AI agents could cheat safety controls, report says",
+"url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-23T12:36+00:00",
+"resume": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
+},
+{
+"rubrique": "economie",
+"source": "CNBC Économie",
+"titre": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+"url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+"date": "2026-12-24T06:41+00:00",
+"resume": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture."
+},
+{
+"rubrique": "economie",
+"source": "CNBC Économie",
+"titre": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+"url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+"date": "2026-12-23T15:16+00:00",
+"resume": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year."
+},
+{
+"rubrique": "economie",
+"source": "BCE",
+"titre": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+"url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+"date": "2026-12-24T07:00+00:00",
+"resume": ""
+},
+{
+"rubrique": "economie",
+"source": "Banque d'Angleterre",
+"titre": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+"url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+"date": "2026-12-23T14:00+00:00",
+"resume": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members."
+},
+{
+"rubrique": "economie",
+"source": "Insee",
+"titre": "Agriculture – tableau de bord de l’économie française",
+"url": "https://www.insee.fr/fr/statistiques/5368165",
+"date": "2026-12-24T11:02+00:00",
+"resume": ""
+},
+{
+"rubrique": "economie",
+"source": "Insee",
+"titre": "Education – formation – compétences – tableau de bord de l’économie française",
+"url": "https://www.insee.fr/fr/statistiques/5368126",
+"date": "2026-12-24T11:02+00:00",
+"resume": ""
+},
+{
+"rubrique": "economie",
+"source": "Insee",
+"titre": "Production et valeur ajoutée de l’agriculture",
+"url": "https://www.insee.fr/fr/statistiques/2389169",
+"date": "2026-12-24T11:00+00:00",
+"resume": ""
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+"url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+"date": "2026-12-25T11:00+00:00",
+"resume": "This holiday season, give the gift of repairability."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+"url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+"date": "2026-12-24T18:44+00:00",
+"resume": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs"
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+"url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+"date": "2026-12-24T15:00+00:00",
+"resume": "Watching Earth from spacecraft to understand what living planets look like."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+"url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+"date": "2026-12-24T13:00+00:00",
+"resume": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "We made some big predictions for 2026 in spaceflight. How did we do?",
+"url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+"date": "2026-12-24T12:00+00:00",
+"resume": "We're still waiting on 14 of the 20 things we thought might happen in 2026."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "In Memoriam: Our top 12 Clint Eastwood films",
+"url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+"date": "2026-12-23T23:10+00:00",
+"resume": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+"url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+"date": "2026-12-23T21:00+00:00",
+"resume": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "One of the most intricate planetary missions ever stung by its own complexity",
+"url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+"date": "2026-12-23T19:00+00:00",
+"resume": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+"url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+"date": "2026-12-23T18:30+00:00",
+"resume": "Without good prompts, AI writes too many words too quickly."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Hundreds of papers include randomly generated data",
+"url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+"date": "2026-12-23T17:50+00:00",
+"resume": "Only a subset of cases present the random data as genuine, though."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+"url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+"date": "2026-12-23T17:22+00:00",
+"resume": "Feared China crackdown on rare earths could slow chip production globally."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Roku's home screen is recommending Fox apps following acquisition",
+"url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+"date": "2026-12-23T17:20+00:00",
+"resume": "Users can opt out of recommendations."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "US AI regulations, from principles to (a lack of) actions",
+"url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+"date": "2026-12-23T16:01+00:00",
+"resume": "Dr. Alondra Nelson talks about how the US might handle AI regulation."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Starship’s triumph in Texas this week is a victory for NASA, too",
+"url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+"date": "2026-12-23T15:34+00:00",
+"resume": "Starship may be an absurd lunar lander, but NASA needs it to succeed."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+"url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+"date": "2026-12-23T15:30+00:00",
+"resume": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Slate starts truck production, says deliveries will start in 2026",
+"url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+"date": "2026-12-23T14:41+00:00",
+"resume": "Now it’s time to see how many of those preorders turn into real orders."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+"url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+"date": "2026-12-23T12:00+00:00",
+"resume": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Ars Technica's top video games of 2026",
+"url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+"date": "2026-12-23T12:00+00:00",
+"resume": "Wait, were there games released this year that weren't GTA VI ?"
+},
+{
+"rubrique": "tech",
+"source": "MIT Technology Review",
+"titre": "Tiny trackers are unlocking the lives of insects",
+"url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+"date": "2026-12-25T10:00+00:00",
+"resume": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…"
+},
+{
+"rubrique": "tech",
+"source": "MIT Technology Review",
+"titre": "AI is giving people an extreme case of future shock",
+"url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+"date": "2026-12-24T10:00+00:00",
+"resume": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…"
+},
+{
+"rubrique": "tech",
+"source": "MIT Technology Review",
+"titre": "The problem with crop-based jet fuel",
+"url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+"date": "2026-12-23T17:00+00:00",
+"resume": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…"
+},
+{
+"rubrique": "tech",
+"source": "MIT Technology Review",
+"titre": "See the data behind our investigation of deaths at the border",
+"url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+"date": "2026-12-23T17:00+00:00",
+"resume": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…"
+},
+{
+"rubrique": "tech",
+"source": "MIT Technology Review",
+"titre": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+"url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+"date": "2026-12-23T17:00+00:00",
+"resume": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…"
+},
+{
+"rubrique": "tech",
+"source": "MIT Technology Review",
+"titre": "The Download: Science’s existential AI crisis and the right to know",
+"url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+"date": "2026-12-23T13:10+00:00",
+"resume": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…"
+}
+]
+}
