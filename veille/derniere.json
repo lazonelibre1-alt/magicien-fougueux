@@ -1,0 +1,2221 @@
+{
+"genere": "2027-01-02T16:51+00:00",
+"heures": 72,
+"sources_ok": 30,
+"sources_total": 31,
+"etats": {
+"Nature (articles parus, Crossref)": "ok (4 lus, 3 récents)",
+"Nature (flux)": "ok (75 lus, 0 récents)",
+"Science (AAAS), actualités": "ok (10 lus, 0 récents)",
+"EurekAlert": "ok (1 lus, 1 récents)",
+"BrightSurf (communiqués du jour, dont Nature)": "ok (12 lus, 12 récents)",
+"ESA": "ok (15 lus, 0 récents)",
+"NASA": "ok (10 lus, 10 récents)",
+"OMS": "ok (83 lus, 0 récents)",
+"Le Monde, sciences": "ok (20 lus, 9 récents)",
+"Phys.org": "ok (30 lus, 18 récents)",
+"ONU Info": "ok (30 lus, 8 récents)",
+"Le Monde, international": "ok (20 lus, 20 récents)",
+"RFI": "ok (23 lus, 23 récents)",
+"franceinfo, monde": "ok (20 lus, 20 récents)",
+"BBC World": "ok (42 lus, 39 récents)",
+"Al Jazeera": "ok (25 lus, 25 récents)",
+"DW": "ok (12 lus, 11 récents)",
+"NPR World": "ok (10 lus, 10 récents)",
+"Just Security": "ok (10 lus, 0 récents)",
+"The Kyiv Independent": "ok (15 lus, 15 récents)",
+"Le Monde, économie": "ok (20 lus, 20 récents)",
+"franceinfo, économie": "ok (20 lus, 20 récents)",
+"BBC Business": "ok (51 lus, 18 récents)",
+"CNBC Économie": "ok (30 lus, 1 récents)",
+"Réserve fédérale": "ok (20 lus, 1 récents)",
+"BCE": "ok (15 lus, 0 récents)",
+"Banque d'Angleterre": "ok (50 lus, 0 récents)",
+"ONS (Royaume-Uni)": "ok (10 lus, 0 récents)",
+"Insee": "ok (356 lus, 0 récents)",
+"Ars Technica": "ok (20 lus, 10 récents)",
+"MIT Technology Review": "erreur 4: not well-formed (invalid token): line 262, column 245",
+"Résumés Nature (pages d'articles)": "ok (3 lus ce passage, 0 disponibles)"
+},
+"items": [
+{
+"rubrique": "sciences",
+"source": "Nature (articles parus, Crossref)",
+"titre": "[actualité] Science in 2027: what to expect this year",
+"url": "https://doi.org/10.1038/d41586-026-04155-z",
+"date": "2027-01-01T00:00+00:00",
+"resume": "",
+"resume_long": ""
+},
+{
+"rubrique": "sciences",
+"source": "Nature (articles parus, Crossref)",
+"titre": "[actualité] On another planet: the discovery of Neptune",
+"url": "https://doi.org/10.1038/d41586-026-04188-4",
+"date": "2026-12-31T00:00+00:00",
+"resume": "",
+"resume_long": ""
+},
+{
+"rubrique": "sciences",
+"source": "Nature (articles parus, Crossref)",
+"titre": "[actualité] What is ‘now’? The science of a moment",
+"url": "https://doi.org/10.1038/d41586-026-04176-8",
+"date": "2026-12-30T00:00+00:00",
+"resume": "",
+"resume_long": ""
+},
+{
+"rubrique": "sciences",
+"source": "EurekAlert",
+"titre": "2-Jan-2027 Scientists study how radiation damages transparent materials at the atomic level Tokyo Metropolitan University Peer-Reviewed Publication Tokyo, Japan – Researchers from Tokyo Metropolitan University have discovered a new way in which atomic-level defects are created in materials under intense radiation exposure. Using state-of-the-art ultrapure quartz, they looked at the birth of oxygen vacancies as gamma rays hit their sample. They uncovered a mechanism where hydrogen from impurities helped make oxygen vacancies and single molecules of water. Figuring out how defects appear in materials like quartz is crucial to understanding how the uniformity and transparency of optical materials might be kept or lost. Journal Physical Review B",
+"url": "https://www.eurekalert.org/news-releases/1157390",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "Scientists study how radiation damages transparent materials at the atomic level",
+"url": "https://www.brightsurf.com/news/1EOM6P2L/scientists-study-how-radiation-damages-transparent-materials-at-the-atomic-level.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "New imaging technology spots genes that shape soybean roots",
+"url": "https://www.brightsurf.com/news/1474WY91/new-imaging-technology-spots-genes-that-shape-soybean-roots.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "Calcifications in body tissues driven by universal pathology",
+"url": "https://www.brightsurf.com/news/8X5R9ME1/calcifications-in-body-tissues-driven-by-universal-pathology.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "EMBARGOED: Common bacteria can mess with the timing of biological clocks, new study finds",
+"url": "https://www.brightsurf.com/news/L7VE47Z8/embargoed-common-bacteria-can-mess-with-the-timing-of-biological-clocks-new-study-finds.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "Two are better than one - tiny flaws in diamond together with an atomic vapor cell read magnetic fields more precisely",
+"url": "https://www.brightsurf.com/news/L592KY38/two-are-better-than-one-tiny-flaws-in-diamond-together-with-an-atomic-vapor-cell-read-magnetic-fields-more-precisely.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "Study reveals inflammatory changes in human pancreatic alpha cells during aging",
+"url": "https://www.brightsurf.com/news/L3R6MX68/study-reveals-inflammatory-changes-in-human-pancreatic-alpha-cells-during-aging.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "Timing is everything in new cancer vaccine design",
+"url": "https://www.brightsurf.com/news/8Y4GQKYL/timing-is-everything-in-new-cancer-vaccine-design.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "Stay quiet, play it safe, and withdraw: Heightened scrutiny and judgement affect the mental health and behavior of women in STEM",
+"url": "https://www.brightsurf.com/news/LVDONMEL/stay-quiet-play-it-safe-and-withdraw-heightened-scrutiny-and-judgement-affect-the-mental-health-and-behavior-of-women-in-stem.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "Modernization did not directly cause the “loneliness epidemic,” finds study involving forager-farmer communities",
+"url": "https://www.brightsurf.com/news/LKNYV4WL/modernization-did-not-directly-cause-the-loneliness-epidemic-finds-study-involving-forager-farmer-communities.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "Microbe exposure resets the circadian clock in cells across kingdoms",
+"url": "https://www.brightsurf.com/news/1WRD0K9L/microbe-exposure-resets-the-circadian-clock-in-cells-across-kingdoms.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "Antarctica’s fast ice collapse in 2021/2022 caused a phytoplankton bloom, substantially boosting sulfur emissions",
+"url": "https://www.brightsurf.com/news/LMJY35EL/antarcticas-fast-ice-collapse-in-20212022-caused-a-phytoplankton-bloom-substantially-boosting-sulfur-emissions.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "BrightSurf (communiqués du jour, dont Nature)",
+"titre": "Both Democrats and Republicans want the new Congress to prioritize lowering health insurance costs, new poll finds",
+"url": "https://www.brightsurf.com/news/12DQ2JX1/both-democrats-and-republicans-want-the-new-congress-to-prioritize-lowering-health-insurance-costs-new-poll-finds.html",
+"date": null,
+"resume": ""
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "APOD: 2027 January 2 – Galaxies in Space",
+"url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+"date": "2027-01-02T05:05+00:00",
+"resume": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in […]"
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+"url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+"date": "2027-01-01T05:05+00:00",
+"resume": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated An […]"
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "2027 and Still Counting",
+"url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+"date": "2027-01-01T05:00+00:00",
+"resume": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own."
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+"url": "https://www.nasa.gov/news-release/nasa/",
+"date": "2027-01-01T03:02+00:00",
+"resume": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts […]"
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "What’s Up: January 2027 Skywatching Tips from NASA",
+"url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+"date": "2026-12-31T17:00+00:00",
+"resume": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]"
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "Artemis III SLS Short Stack Rolls Out",
+"url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+"date": "2026-12-31T15:38+00:00",
+"resume": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]"
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "APOD: 2026 December 31 – A Year of Launches",
+"url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+"date": "2026-12-31T05:05+00:00",
+"resume": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. A Year […]"
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "Counting Down to 2027: One",
+"url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+"date": "2026-12-31T05:00+00:00",
+"resume": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”"
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "2026 NASA Engineering & Safety Center Honor Awards",
+"url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+"date": "2026-12-30T20:20+00:00",
+"resume": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, […]"
+},
+{
+"rubrique": "sciences",
+"source": "NASA",
+"titre": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+"url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+"date": "2026-12-30T19:21+00:00",
+"resume": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]"
+},
+{
+"rubrique": "sciences",
+"source": "Le Monde, sciences",
+"titre": "La perle, le nautile et la preuve par l’ADN : la conclusion d’une énigme vieille de trois siècles",
+"url": "https://www.lemonde.fr/sciences/article/2027/01/02/la-perle-le-nautile-et-la-preuve-par-l-adn-la-conclusion-d-une-enigme-vieille-de-trois-siecles_6827494_1650684.html",
+"date": "2027-01-02T16:00+00:00",
+"resume": "Une équipe internationale a extrait d’infimes traces génétiques d’une gemme de 19 carats confiée à un laboratoire suisse, confirmant qu’un céphalopode peut bien produire une perle naturelle libre."
+},
+{
+"rubrique": "sciences",
+"source": "Le Monde, sciences",
+"titre": "« Avec l’IA, c’est la première fois que la machine élabore elle-même, de façon largement autonome, sa stratégie de recherche »",
+"url": "https://www.lemonde.fr/idees/article/2027/01/02/avec-l-ia-c-est-la-premiere-fois-que-la-machine-elabore-elle-meme-de-facon-largement-autonome-sa-strategie-de-recherche_6827472_3232.html",
+"date": "2027-01-02T10:30+00:00",
+"resume": "Les progrès de l’intelligence artificielle concernent toutes les sciences et interrogent même l’avenir de la connaissance scientifique, estime Thierry Poibeau, directeur de recherche au CNRS, spécialiste du traitement automatique des langues, dans une tribune au « Monde »."
+},
+{
+"rubrique": "sciences",
+"source": "Le Monde, sciences",
+"titre": "Les 15 photos de science les plus marquantes de l’année 2026",
+"url": "https://www.lemonde.fr/sciences/article/2027/01/01/les-15-photos-de-science-les-plus-marquantes-de-l-annee-2026_6827331_1650684.html",
+"date": "2027-01-01T17:00+00:00",
+"resume": "La rédaction Science & Médecine du « Monde » a retenu pour vous les clichés marquants qui ont jalonné une année riche dans de nombreux domaines scientifiques."
+},
+{
+"rubrique": "sciences",
+"source": "Le Monde, sciences",
+"titre": "Réduire le tabac en même temps que l’alcool, un duo gagnant",
+"url": "https://www.lemonde.fr/sciences/article/2027/01/01/reduire-le-tabac-en-meme-temps-que-l-alcool-un-duo-gagnant_6827292_1650684.html",
+"date": "2027-01-01T09:00+00:00",
+"resume": "Le Défi de janvier et le Dry January sont une invitation à faire une pause dans sa consommation d’alcool. Et, pour un plus grand bénéfice encore, l’occasion de réduire le tabac, le mélange des deux produits démultipliant leur nocivité."
+},
+{
+"rubrique": "sciences",
+"source": "Le Monde, sciences",
+"titre": "Deux nouvelles maladies rares seront recherchées lors des dépistages à la naissance en France à partir de septembre 2027",
+"url": "https://www.lemonde.fr/sante/article/2026/12/31/deux-nouvelles-maladies-rares-seront-recherchees-lors-des-depistages-a-la-naissance-en-france-a-partir-de-septembre-2027_6826999_1651302.html",
+"date": "2026-12-31T15:09+00:00",
+"resume": "Le déficit en biotinidase et la galactosémie, deux maladies métaboliques rares, s’ajoutent aux seize autres recherchées par prélèvement sanguin à la naissance en France."
+},
+{
+"rubrique": "sciences",
+"source": "Le Monde, sciences",
+"titre": "Le gui, ce pique-assiette avec lequel on fête le Jour de l’an",
+"url": "https://www.lemonde.fr/sciences/article/2026/12/31/le-gui-ce-pique-assiette-avec-lequel-on-fete-le-jour-de-l-an_6826958_1650684.html",
+"date": "2026-12-31T09:00+00:00",
+"resume": "« La vie cachée des plantes ». Les boules vertes ornées de perles blanches de ce porte-bonheur pompent la sève des arbres qu’elles parasitent, mais produisent leurs propres sucres, qu’elles ne partagent pas. Un mode de vie aussi fascinant qu’amoral."
+},
+{
+"rubrique": "sciences",
+"source": "Le Monde, sciences",
+"titre": "Les 10 billets du blog « Réalités Biomédicales » les plus lus de 2026",
+"url": "https://www.lemonde.fr/realites-biomedicales/article/2026/12/31/les-10-billets-du-blog-realites-biomedicales-les-plus-lus-de-2026_6826950_6579630.html",
+"date": "2026-12-31T06:30+00:00",
+"resume": "Dans ce « top 10 » : un parasite de serpent découvert lors d’une opération, une dent retrouvée dans une paupière, un patient parlant une langue étrangère au réveil d’une anesthésie générale, du Coca-Cola pour dissoudre un fécalome géant. Décidément, la médecine n’en finit pas de nous surprendre !"
+},
+{
+"rubrique": "sciences",
+"source": "Le Monde, sciences",
+"titre": "« La belle aventure » du bathyscaphe, ce sous-marin qui fut le premier explorateur des abysses, bientôt restauré à Toulon",
+"url": "https://www.lemonde.fr/sciences/article/2026/12/31/la-belle-aventure-du-bathyscaphe-ce-sous-marin-qui-fut-le-premier-explorateur-des-abysses-bientot-restaure-a-toulon_6826945_1650684.html",
+"date": "2026-12-31T05:30+00:00",
+"resume": "Le « FNRS-III », fleuron des missions sous-marines françaises du milieu du XXᵉ siècle, qui rouille aujourd’hui dans la cité du Var, va faire peau neuve d’ici au printemps 2027. Retour sur l’histoire de cette invention qui a permis aux hommes, dont le naturaliste Théodore Monod ou le commandant Cousteau, de découvrir, pour la première fois, la vie à plus de 4 000 mètres de profondeur."
+},
+{
+"rubrique": "sciences",
+"source": "Le Monde, sciences",
+"titre": "La France à l’heure du déclassement : les scientifiques à la recherche d’un nouveau souffle",
+"url": "https://www.lemonde.fr/sciences/article/2026/12/31/la-france-a-l-heure-du-declassement-les-scientifiques-a-la-recherche-d-un-nouveau-souffle_6826879_1650684.html",
+"date": "2026-12-31T05:09+00:00",
+"resume": "« La peur du déclassement français » (6/10). En nombre d’articles publiés, la France a chuté de la sixième à la treizième place entre 2005 et 2024. Pour améliorer la situation, les spécialistes hésitent entre un approfondissement des réformes ou une augmentation des budgets."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Atom-scale maps reveal how electrons pair up in a superconductor",
+"url": "https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html",
+"date": "2027-01-02T15:40+00:00",
+"resume": "An ordinary power cable loses some of the electricity it carries as heat. Superconductors carry current without that loss because their electrons move in pairs, but they work only when kept very cold. Some can work at higher temperatures, and physicists still debate how the electrons in them pair up."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Common bacteria can mess with the timing of biological clocks, new study finds",
+"url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+"date": "2027-01-01T19:00+00:00",
+"resume": "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks. The study, to be published on Jan. 1 in Science Advances, reports that soluble bacterial components directly alter circadian rhythms, shifting the internal timing of mammalian cells by hours."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "New imaging technology spots genes that shape soybean roots",
+"url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
+"date": "2027-01-01T19:00+00:00",
+"resume": "The global population is growing, and we need the food to support it. At the same time, extreme weather is becoming more frequent, increasing the likelihood of floods and droughts even in the world's agricultural regions. What if the solution to these problems has been growing beneath our feet all along?"
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition",
+"url": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html",
+"date": "2027-01-01T17:20+00:00",
+"resume": "In 2008, fossil collector Klaus Weiß was surveying the dredged sediments of the Churchill Dock in Antwerp, Belgium, when he came across an unusual bone: the large neck vertebra of an emperor penguin (Aptenodytes forsteri)."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+"url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
+"date": "2027-01-01T15:00+00:00",
+"resume": "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to. About 7,400 years ago, they were already solving that problem by baking the rock partway through the job."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+"url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
+"date": "2027-01-01T13:20+00:00",
+"resume": "For more than a century, chemists who use electricity to drive chemical reactions have relied primarily on direct current (DC), in which electricity flows in one direction and each electrode maintains a fixed role. More recently, alternating current (AC), which periodically reverses direction, has attracted attention for its potential to control chemical reactions more precisely."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Turning plants into efficient biofactories",
+"url": "https://phys.org/news/2026-12-efficient-biofactories.html",
+"date": "2026-12-31T18:00+00:00",
+"resume": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-value proteins and pharmaceuticals."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "California storms force Rose Parade delay as worst yet to come",
+"url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
+"date": "2026-12-31T17:40+00:00",
+"resume": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
+"url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
+"date": "2026-12-31T17:20+00:00",
+"resume": "Impact protection is important for things like packaging for fragile goods, sports equipment, workwear and many industrial applications. And although these materials have improved over the years, hard-enough impacts still cause damage."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "A cry of anger can sound like fear from one culture to another",
+"url": "https://phys.org/news/2026-12-cry-anger-culture.html",
+"date": "2026-12-31T16:40+00:00",
+"resume": "In a study of fear and anger vocalizations, when Hadza volunteers in Tanzania imagined charging into battle and gave an angry cry, French listeners often got the scene backward. They had to decide whether the cry came from the attacker or the person afraid of being attacked. They chose fear 62% of the time. When French volunteers played the attacker, the same listeners made that mistake just 25% of the time."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+"url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+"date": "2026-12-31T16:00+00:00",
+"resume": "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than 100,000 times sweeter than common table sugar."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Experiment finds first evidence of solar neutrino absorption on argon",
+"url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+"date": "2026-12-31T14:40+00:00",
+"resume": "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos, detecting their interactions with other matter can be challenging and requires highly sensitive instruments."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "How deep can it go? New model follows 'bottomless' grooves in freezing materials",
+"url": "https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html",
+"date": "2026-12-31T13:20+00:00",
+"resume": "When a molten alloy freezes, the boundary between solid and liquid does not always stay flat. It can break up into rows of tiny \"fingers\" with narrow, liquid-filled grooves between them. In experiments on transparent alloys, these grooves become so deep that even a microscope cannot show where they end. How such \"bottomless\" grooves form is an old puzzle."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+"url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+"date": "2026-12-31T12:20+00:00",
+"resume": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrated toward its center, nearly half of its ongoing star formation occurs in an extended outer ring. The paper was posted to the arXiv preprint server on Dec. 18."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Study identifies invasive plants that can intensify wildfires in Chile",
+"url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+"date": "2026-12-31T01:20+00:00",
+"resume": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin",
+"url": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html",
+"date": "2026-12-30T20:00+00:00",
+"resume": "Thousands of years ago, an extinct goat relative called a caprin roamed the rugged mountains of South Africa. Its teeth had long suggested it ate grasses, but a closer look at microscopic pits and scratches reveals it often ate leaves and shrubs instead."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "A simple model could explain why some plant roots grow in waves",
+"url": "https://phys.org/news/2026-12-simple-roots.html",
+"date": "2026-12-30T18:20+00:00",
+"resume": "As plants develop, their roots do not always grow straight downward. Instead, some roots follow wavy paths, changing directions often as they grow. The reasons why these wavy roots emerge in some plants but not others are not yet fully clear."
+},
+{
+"rubrique": "sciences",
+"source": "Phys.org",
+"titre": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+"url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+"date": "2026-12-30T17:00+00:00",
+"resume": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "RDC : l’ONU salue une trêve humanitaire d’un mois, cruciale face à Ebola",
+"url": "https://news.un.org/feed/view/fr/story/2027/01/1160099",
+"date": "2027-01-01T12:00+00:00",
+"resume": "Les Nations Unies se félicitent de l’accord conclu entre le gouvernement de la République démocratique du Congo (RDC) et le Front pour la refondation de la nation (FRN) sur une trêve humanitaire d’un mois dans l’est du pays, en proie aux violences et à une épidémie meurtrière d’Ebola. L’ONU appelle les parties à respecter pleinement leurs engagements et à faire de cette pause une étape vers une cessation durable des hostilités."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "« Deepfakes » : quand prouver la vérité devient plus difficile que de créer un mensonge",
+"url": "https://news.un.org/feed/view/fr/story/2027/01/1160081",
+"date": "2027-01-01T12:00+00:00",
+"resume": "Une écolière dont une photo à caractère sexuel a été fabriquée sans son consentement. Des parents confrontés à une vidéo montrant leur fille enlevée, alors que l’enlèvement n’a jamais eu lieu. Un ministre des Affaires étrangères auquel on prête des propos qu’il n’a jamais tenus. Bienvenue dans l’ère des « deepfakes » (hypertrucages), où ce que l’on voit et entend ne constitue plus nécessairement une preuve de vérité."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Soudan : l’escalade des combats fait craindre une contagion régionale",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160098",
+"date": "2026-12-31T12:00+00:00",
+"resume": "L’intensification des combats dans l’est du Soudan, notamment dans l’État du Gedaref et le long de la frontière avec l’Éthiopie, fait craindre une extension régionale du conflit. Alors que des milliers de personnes ont déjà fui les violences, le chef des droits de l’homme de l’ONU, Volker Türk, appelle les belligérants et les acteurs internationaux à agir d’urgence pour éviter une nouvelle catastrophe humanitaire."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Agriculture à Gaza : premiers signes d’une reprise sur des terres ravagées",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160093",
+"date": "2026-12-31T12:00+00:00",
+"resume": "Dans la bande de Gaza, des agriculteurs recommencent à cultiver malgré l'ampleur des destructions causées par le conflit. Une évaluation des Nations Unies recense 221 hectares mis ou remis en culture. Un sursaut fragile, alors que seuls 3,2 % des terres agricoles sont disponibles pour la culture et que l'accès aux parcelles demeure entravé."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Ukraine : l’ONU appelle à respecter la trêve du Nouvel An",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160097",
+"date": "2026-12-31T12:00+00:00",
+"resume": "À l’occasion de la trêve du Nouvel An entrée en vigueur dans la nuit de mercredi à jeudi, le chef des droits de l’homme de l’ONU, Volker Türk, a appelé la Russie et l’Ukraine à respecter pleinement le cessez-le-feu afin d’offrir un répit indispensable aux populations civiles, durement éprouvées par près de cinq années de guerre."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Gaza et Cisjordanie : les violences et les morts se poursuivent malgré le cessez-le-feu",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160096",
+"date": "2026-12-31T12:00+00:00",
+"resume": "Depuis octobre 2023, 75.000 Palestiniens ont été tués dans la bande de Gaza, dont plus de 1.800 depuis l’entrée en vigueur du cessez-le-feu en octobre 2025. En Cisjordanie, les attaques de colons, souvent menées avec le soutien ou la participation des forces israéliennes, continuent de faire des victimes et de provoquer des déplacements. Dans son dernier bilan, le Haut-Commissariat des Nations Unies aux droits de l’homme (HCDH) dénonce la persistance des meurtres, des expulsions forcées et des violations des droits fondamentaux dans les territoires palestiniens occupés."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "L’ONU adopte un budget 2027 de 3,39 milliards de dollars, en baisse",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160095",
+"date": "2026-12-31T12:00+00:00",
+"resume": "Dans un contexte de contraintes financières persistantes et de réformes visant à rationaliser le fonctionnement de l’Organisation, l’Assemblée générale des Nations Unies a adopté jeudi soir un budget de 3,39 milliards de dollars pour 2027, en nette baisse par rapport à l’exercice précédent. Ce compromis a été obtenu au terme de plusieurs semaines de discussions, marquées par de longues nuits de négociations au sein de la Cinquième Commission, chargée des questions administratives et budgétaires."
+},
+{
+"rubrique": "international",
+"source": "ONU Info",
+"titre": "Réfugiés et migrants : moins d'arrivées, mais davantage de morts sur plusieurs routes en mer",
+"url": "https://news.un.org/feed/view/fr/story/2026/12/1160094",
+"date": "2026-12-31T12:00+00:00",
+"resume": "Chaque semaine cette année, près de 90 réfugiés et migrants ont perdu la vie ou ont disparu sur les routes maritimes. Au moins 4.400 personnes au total. Malgré le recul des arrivées par la mer, le bilan humain s'alourdit sur plusieurs routes, alerte le Haut-Commissariat des Nations Unies pour les réfugiés (HCR), qui appelle à agir pour sauver des vies."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Iran : les principaux sites touchés par les bombardements israélo-américains et les pays visés par la riposte iranienne, en infographie",
+"url": "https://www.lemonde.fr/international/article/2027/01/02/iran-les-principaux-sites-touches-par-les-bombardements-israelo-americains-et-les-pays-vises-par-la-riposte-iranienne-en-infographie_6827496_3210.html",
+"date": "2027-01-02T16:35+00:00",
+"resume": "Près d’un an après l’opération « Fureur épique », les Etats-Unis et Israël ont de nouveau bombardé l’Iran, samedi 2 janvier, provoquant des ripostes du régime iranien dans la région."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "En Hongrie, les producteurs de paprika à la peine",
+"url": "https://www.lemonde.fr/economie/article/2027/01/02/en-hongrie-les-producteurs-de-paprika-a-la-peine_6827495_3234.html",
+"date": "2027-01-02T16:00+00:00",
+"resume": "Victimes des changements climatiques, de l’augmentation drastique du coût des intrants et des importations, les producteurs hongrois de ce condiment délaissent une culture traditionnelle devenue peu rentable."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Aux Etats-Unis, l’influente communauté cubaine de Floride, de Marco Rubio à la famille Fanjul",
+"url": "https://www.lemonde.fr/international/article/2027/01/02/aux-etats-unis-l-influente-communaute-cubaine-de-floride-de-marco-rubio-a-la-famille-fanjul_6827491_3210.html",
+"date": "2027-01-02T15:29+00:00",
+"resume": "L’importance de la diaspora cubaine en Floride a fait de cette communauté une force politique écoutée. Plusieurs familles et personnalités ont émergé, côté démocrate, mais surtout côté républicain. Beaucoup soutiennent les frappes américaines du 28 décembre 2026 sur le port de La Havane, et espèrent un changement de régime sur l’île."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "EN DIRECT, guerre en Ukraine : le deuxième cessez-le-feu a pris fin, suivez nos dernières informations",
+"url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-guerre-en-ukraine-le-deuxieme-cessez-le-feu-a-pris-fin-suivez-nos-dernieres-informations_6825724_3210.html",
+"date": "2027-01-02T14:55+00:00",
+"resume": "La Russie avait enfreint ce deuxième cessez-le-feu près de 10 000 fois, selon Kiev. Il doit être suivi d’une troisième trêve, du 6 au 8 janvier, pour le Noël orthodoxe."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Les frappes américano-isaéliennes causent de nouvelles perturbations majeures du trafic aérien au Moyen-Orient",
+"url": "https://www.lemonde.fr/economie/article/2027/01/02/les-frappes-americano-isaeliennes-causent-de-nouvelles-perturbations-majeures-du-trafic-aerien-au-moyen-orient_6827487_3234.html",
+"date": "2027-01-02T14:19+00:00",
+"resume": "Des milliers de vols ont été annulés ou retardés dans la région samedi 2 janvier. Un nouveau coup dur pour les grands hubs aériens de Dubaï, Doha et Abou Dhabi, qui se relevaient à peine des premières attaques contre l’Iran, dix mois plus tôt."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "EN DIRECT, Iran : Donald Trump compte poursuivre les bombardements jusqu’à la « destruction de la machine de guerre iranienne » et s’en prend aux démocrates américains",
+"url": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-teheran-recense-pres-de-100-morts-apres-les-bombardements-americains-et-israeliens-incertitude-autour-du-sort-du-guide-supreme-iranien-mojtaba-khamenei_6827344_3210.html",
+"date": "2027-01-02T13:22+00:00",
+"resume": "Au moins 161 personnes ont été tuées et plusieurs centaines blessées dans les frappes américano-israéliennes lancées contre l’Iran, a annoncé samedi un responsable médical iranien. Emmanuel Macron a annoncé l’envoi d’une « frégate de défense aérienne » vers Chypre. Suivez les derniers événements"
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Les premières images de l’attaque des Etats-Unis et d’Israël en Iran",
+"url": "https://www.lemonde.fr/international/video/2027/01/02/les-premieres-images-de-l-attaque-des-etats-unis-et-d-israel-en-iran_6827481_3210.html",
+"date": "2027-01-02T12:58+00:00",
+"resume": "Dans la nuit du 1ᵉʳ au 2 janvier, les deux Etats ont mené une nouvelle attaque en Iran, près d’un an après le début de la guerre."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Bombardements en Iran : qu’est-ce que la GBU-43, dite MOAB, « mère de toutes les bombes », que les Etats-Unis disent avoir utilisée sur l’île iranienne de Farsi ?",
+"url": "https://www.lemonde.fr/international/article/2027/01/02/bombardements-en-iran-qu-est-ce-que-la-gbu-43-la-mere-de-toutes-les-bombes-que-les-etats-unis-disent-avoir-utilisee-contre-une-ile-iranienne_6827477_3210.html",
+"date": "2027-01-02T12:06+00:00",
+"resume": "Cet engin de près de 10 tonnes, que les Etats-Unis disent avoir largué samedi sur une île iranienne, est la plus puissante bombe non nucléaire de l’arsenal américain. Jusqu’ici, elle n’avait été utilisée qu’une seule fois, en 2017."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Les fabricants chinois de smartphones voient leurs positions s’éroder en Europe",
+"url": "https://www.lemonde.fr/economie/article/2027/01/02/les-fabricants-chinois-de-smartphones-voient-leurs-positions-s-eroder-en-europe_6827469_3234.html",
+"date": "2027-01-02T09:00+00:00",
+"resume": "Plombés par la flambée des prix des puces mémoires, dont la demande va crescendo avec l’essor des centres de données pour l’intelligence artificielle, les Xiaomi et autres Oppo perdent des parts de marché sur le Vieux Continent."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Retour sur 2026, l’année où la social-démocratie a été balayée du pouvoir en Europe",
+"url": "https://www.lemonde.fr/international/article/2027/01/02/retour-sur-2026-l-annee-ou-la-social-democratie-a-ete-balayee-du-pouvoir-en-europe_6827468_3210.html",
+"date": "2027-01-02T09:00+00:00",
+"resume": "A la fin de l’année 2026, les sociaux-démocrates n’étaient ainsi plus que trois autour de la table du Conseil des 27 chefs d’Etat et de gouvernement de l’UE. Un quart des gouvernements du Vieux Continent sont gérés par un attelage droite-extrême droite."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Comment l’Europe fortifie ses frontières face à la Russie",
+"url": "https://www.lemonde.fr/videos/video/2027/01/02/comment-l-europe-fortifie-ses-frontieres-face-a-la-russie_6827467_1669088.html",
+"date": "2027-01-02T09:00+00:00",
+"resume": "En 16 ans, l’Union européenne a multiplié les murs, clôtures et barbelés à ses frontières orientales."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Israël : face à l’Iran, la première guerre de Gadi Eisenkot",
+"url": "https://www.lemonde.fr/international/article/2027/01/02/israel-face-a-l-iran-la-premiere-guerre-de-gadi-eisenkot_6827465_3210.html",
+"date": "2027-01-02T07:38+00:00",
+"resume": "Israël est de nouveau plongé dans un « état d’urgence », après la nouvelle offensive menée contre Téhéran dans la nuit du 1ᵉʳ au 2 janvier. Cette fois-ci davantage portée par Washington, cette opération est le premier grand défi du nouveau premier ministre. Elle pourrait renforcer son autorité et lui offrir un répit face à la contestation de l’extrême droite dans la rue."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Joseph Stiglitz, Prix Nobel d’économie 2001 : « Les turbulences trumpiennes vont se poursuivre »",
+"url": "https://www.lemonde.fr/idees/article/2027/01/02/joseph-stiglitz-prix-nobel-d-economie-2001-les-turbulences-trumpiennes-vont-se-poursuivre_6827463_3232.html",
+"date": "2027-01-02T06:53+00:00",
+"resume": "Dans une tribune au « Monde » rédigée avant l’annonce de la nouvelle offensive américano-israélienne en Iran, l’économiste dit craindre que le rejet de Donald Trump aux élections de mi-mandat n’entraîne, en 2027, une paralysie politique aux Etats-Unis, ce qui pèserait sur l’économie mondiale. Selon lui, quatre crises menacent : blocage budgétaire, éclatement de la bulle de l’intelligence artificielle, escalade de la guerre en Iran ou ailleurs, et tensions avec la Chine."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Les Etats-Unis et Israël lancent une nouvelle série de bombardements contre l’Iran",
+"url": "https://www.lemonde.fr/international/article/2027/01/02/les-etats-unis-et-israel-lancent-une-nouvelle-serie-de-bombardements-contre-l-iran_6827459_3210.html",
+"date": "2027-01-02T05:54+00:00",
+"resume": "Donald Trump a revendiqué dans un communiqué, vendredi, « une attaque combinant des missiles, des frappes aériennes et des drones, d’une ampleur rarement vue dans l’histoire militaire moderne ». Téhéran a répliqué avec des tirs visant l’Etat hébreu, ainsi que les Emirats arabes unis, le Koweït, Bahreïn et l’Arabie saoudite, qui abritent des bases américaines."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Dans le sud du Liban, les restes explosifs de la guerre font peser un danger mortel : « Si je passe un appel, est-ce que je ne risque pas de déclencher la bombe ? »",
+"url": "https://www.lemonde.fr/international/article/2027/01/02/dans-le-sud-du-liban-les-restes-explosifs-de-la-guerre-font-peser-un-danger-mortel-si-je-passe-un-appel-est-ce-que-je-ne-risque-pas-de-declencher-la-bombe_6827458_3210.html",
+"date": "2027-01-02T05:30+00:00",
+"resume": "Depuis le cessez-le-feu entré en vigueur le 20 juin 2026, 16 accidents liés à des munitions explosives ont été enregistrés, faisant 8 morts et 29 blessés. L’armée libanaise et des ONG sont mobilisées pour déminer et sensibiliser les populations."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "L’idéal universaliste de l’ONU ébranlé par les guerres du XXIᵉ siècle",
+"url": "https://www.lemonde.fr/international/article/2027/01/02/l-ideal-universaliste-de-l-onu-ebranle-par-les-guerres-du-xxi-siecle_6827457_3210.html",
+"date": "2027-01-02T05:30+00:00",
+"resume": "« ONU, le multilatéralisme en crise » (2/5). Les Nations unies traversent la crise la plus grave de leur histoire, ce dont les guerres à Gaza et en Ukraine sont les symboles les plus criants. Malgré ce constat douloureux, les défenseurs du droit international ne veulent pas abdiquer, convaincus que les opinions publiques restent plus attachées que les dirigeants aux principes du multilatéralisme."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Pourquoi les cours des cryptomonnaies ont plongé en 2026",
+"url": "https://www.lemonde.fr/economie/article/2027/01/02/pourquoi-les-cours-des-cryptomonnaies-ont-plonge-en-2026_6827455_3234.html",
+"date": "2027-01-02T05:30+00:00",
+"resume": "Inquiétudes autour du chiffrement cryptographique, échec de la dérégulation américaine, concurrence de l’intelligence artificielle et scandales de piratage ont fait chuter la valeur des jetons numériques. Alors même qu’ils n’avaient cessé de battre des records en 2025."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Le Ghana, un « pays tiers » très arrangeant pour la politique d’expulsion massive de l’administration Trump",
+"url": "https://www.lemonde.fr/international/article/2027/01/02/le-ghana-un-pays-tiers-tres-arrangeant-pour-la-politique-d-expulsion-massive-de-l-administration-trump_6827448_3210.html",
+"date": "2027-01-02T05:00+00:00",
+"resume": "« Afrique, les expulsés de Trump » (3/4). Depuis la mi-2026, une fois par mois en moyenne, un vol atterrit à l’aéroport international d’Accra, avec à son bord des ressortissants étrangers envoyés par Washington. Malgré la mobilisation de la société civile ghanéenne, ils sont 135, depuis septembre 2025, à avoir été débarqués dans le pays, qui les réexpulse presque immédiatement."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "Le Royaume-Uni annonce le retrait de son personnel diplomatique en Iran",
+"url": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
+"date": "2027-01-01T20:33+00:00",
+"resume": "Plusieurs médias américains ont rapporté mercredi que le président américain, Donald Trump, envisagerait de lancer une nouvelle série de frappes sur l’Iran."
+},
+{
+"rubrique": "international",
+"source": "Le Monde, international",
+"titre": "L’élection controversée d’Israël au conseil d’administration de l’Unicef",
+"url": "https://www.lemonde.fr/international/article/2027/01/01/l-election-controversee-d-israel-au-conseil-d-administration-de-l-unicef_6827338_3210.html",
+"date": "2027-01-01T19:07+00:00",
+"resume": "L’Etat hébreu siège, à partir du 1ᵉʳ janvier et pour une durée d’un an, au conseil d’administration de l’agence onusienne. Une participation qui suscite la polémique pour un pays dont la guerre a coûté la vie à plus de 22 050 enfants à Gaza depuis le massacre du 7-Octobre."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Bombardements au Moyen-Orient: «Difficile de comprendre ce qui justifie la reprise des frappes sur l'Iran»",
+"url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20270102-bombardements-au-moyen-orient-difficile-de-comprendre-ce-qui-justifie-la-reprise-des-frappes-sur-l-iran",
+"date": "2027-01-02T16:05+00:00",
+"resume": "Après des mois d'accalmie, les États-Unis et Israël ont lancé, samedi 2 janvier, une série de bombardements contre l'Iran. Aussitôt, Téhéran a riposté, ciblant plusieurs pays de la région. Guillaume Ancel, ancien officier et chroniqueur de guerre, auteur de Petites leçons sur la guerre. Comment défendre la paix sans avoir peur de se battre (éditions Autrement), est l'invité de RFI. Il est interviewé par Fanny Baye."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Du Xinjiang à la Syrie, le destin des combattants ouïghours raconté dans un livre d'Emily Feng et Abduweli Ayup",
+"url": "https://www.rfi.fr/fr/podcasts/livre-international/20270102-du-xinjiang-%C3%A0-la-syrie-le-destin-des-combattants-ou%C3%AFghours-racont%C3%A9-dans-un-livre-d-emily-feng-et-abduweli-ayup",
+"date": "2027-01-02T15:19+00:00",
+"resume": "Entre la Chine, le Turkestan et la Syrie, le livre And our hearts burned form (Et nos cœurs brûlaient pour notre terre natale), publié aux éditions Columbia Global Reports, nous plonge dans l'incroyable histoire des combattants ouïghours en Syrie. Des hommes et des femmes de cette minorité ethnique, persécutés par Pékin dans la région chinoise du Xinjiang, sont partis pour se former à la lutte armée avant de se battre contre le régime de Bachar al-Assad. Une enquête signée Emily Feng, journaliste pour NPR, la radio publique des États-Unis, correspondante à Taïwan et à Pékin. Un livre coécrit …"
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Frappes en Iran: les États-Unis utilisent «la mère de toutes bombes», la GBU-43/B",
+"url": "https://www.rfi.fr/fr/moyen-orient/20270102-frappes-en-iran-les-%C3%A9tats-unis-utilisent-la-m%C3%A8re-de-toutes-bombes-la-gbu-43-b",
+"date": "2027-01-02T14:55+00:00",
+"resume": "Les États-Unis et Israël ont repris leurs frappes sur l'Iran, samedi 2 janvier. Une nouvelle offensive dont Washington avait laisser planer la menace. Plusieurs sites, militaires et nucléaires, ont été visés dans plusieurs villes d'Iran, mobilisant d'importants moyens. L'aviation américaine a utilisé sa bombe GBU-43/B. Surnommée « mère de toutes les bombes », cet engin conventionnel américain « Massive ordnance air blast » (MOAB) a été largué samedi 2 janvier contre une île iranienne."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Face à l'Iran, Gadi Eisenkot change de ton, mais pas de stratégie",
+"url": "https://www.rfi.fr/fr/moyen-orient/20270102-face-%C3%A0-l-iran-gadi-eisenkot-change-de-ton-mais-pas-de-strat%C3%A9gie",
+"date": "2027-01-02T13:25+00:00",
+"resume": "Le Premier ministre israélien Gadi Eisenkot vient à peine de prendre ses fonctions qu’il se retrouve déjà au cœur d’une crise majeure. Alors qu’il avait promis une rupture politique après l’ère Netanyahu, cette nouvelle offensive conjointe avec Washington contre l’Iran pose la question de la continuité de la politique étrangère d’Israël."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "États-Unis: la Californie frappée par une tempête et des inondations",
+"url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-%C3%A9tats-unis-la-californie-frapp%C3%A9e-par-une-temp%C3%AAte-et-des-inondations",
+"date": "2027-01-02T11:37+00:00",
+"resume": "La nouvelle année a débuté sous des pluies torrentielles en Californie. Une puissante tempête, accompagnée de tornades, a provoqué des inondations et des glissements de terrain, notamment dans le sud de cet État de la côte ouest américaine. Une nouvelle tempête est attendue dimanche."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Cuba: après la frappe américaine, les opposants craignent un durcissement de la répression",
+"url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-cuba-apr%C3%A8s-la-frappe-am%C3%A9ricaine-les-opposants-craignent-un-durcissement-de-la-r%C3%A9pression",
+"date": "2027-01-02T10:26+00:00",
+"resume": "Au moins sept opposants ont été arrêtés à Cuba depuis la frappe américaine du 28 décembre, selon des organisations de défense des droits humains. Sous pression de Washington, le pouvoir cubain cherche également à contenir toute contestation intérieure."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Mort du footballeur Steve Stacey, premier professionnel d'origine noire américaine au Royaume-Uni",
+"url": "https://www.rfi.fr/fr/sports/20270102-mort-du-footballeur-steve-stacey-premier-professionnel-d-origine-noire-am%C3%A9ricaine-au-royaume-uni",
+"date": "2027-01-02T10:15+00:00",
+"resume": "La presse britannique a appris, en fin de semaine, le décès de l'ancien footballeur professionnel anglais Steve Stacey, le 24 décembre dernier en Australie où il s'était établi de longue date. Fils d'un G.I., ce « Brown Baby » de la Seconde Guerre mondiale avait été le premier joueur d'origine noire américaine à pouvoir intégrer les ligues professionnelles outre-Manche."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "CAN, dette sénégalaise, Constitution en RDC: cinq grandes questions qui pourraient marquer l'année 2027 en Afrique",
+"url": "https://www.rfi.fr/fr/afrique/20270102-can-dette-s%C3%A9n%C3%A9galaise-constitution-en-rdc-cinq-grandes-questions-qui-pourraient-marquer-l-ann%C3%A9e-2027-en-afrique",
+"date": "2027-01-02T09:30+00:00",
+"resume": "Coorganisation de la CAN 2027, élections au Soudan du Sud, situation au Sahara occidental, dette du Sénégal ou encore Constitution en RDC : RFI a interrogé plusieurs experts sur cinq dossiers brûlants qui pourraient rythmer l'année sur le continent."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Face à la multiplication des cyberattaques, comment mieux se protéger?",
+"url": "https://www.rfi.fr/fr/monde/20270102-comment-faire-face-%C3%A0-la-g%C3%A9n%C3%A9ralisation-des-cyberattaques-%C3%A0-travers-le-monde",
+"date": "2027-01-02T09:06+00:00",
+"resume": "La cybercriminalité fait chaque jour ou presque la une de l'actualité. Plus aucune entreprise ou service public ne semble pouvoir y échapper. Les hackers sont de plus en plus performants, bénéficiant aujourd'hui de la vitesse d'exécution de l'intelligence artificielle. Un défi pour les États et les entreprises qui doivent dépenser toujours plus pour se protéger. Le spécialiste de la cybercriminalité Nicolas Arpagian, directeur de la stratégie de Jizô AI et auteur de La cybersécurité aux éditions Puf, explique comment y parvenir."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Guerre en Ukraine: les frappes russes reprennent après la fragile trêve du Nouvel An",
+"url": "https://www.rfi.fr/fr/europe/20270102-en-ukraine-la-fragile-tr%C3%AAve-du-nouvel-an-a-pris-fin",
+"date": "2027-01-02T08:39+00:00",
+"resume": "Quelques heures après la fin de la trêve du Nouvel An entre Moscou et Kiev, les frappes russes ont repris samedi 2 janvier, faisant deux morts selon les autorités ukrainiennes. Les deux camps s'accusent de multiples violations du cessez-le-feu, au cours duquel 16 civils ont été tués et 44 autres blessés, selon Kiev."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Lunettes connectées: face aux dérives, certains pays cherchent à freiner leur usage",
+"url": "https://www.rfi.fr/fr/g%C3%A9n%C3%A9ral/20270102-lunettes-connect%C3%A9es-face-aux-d%C3%A9rives-certains-pays-cherchent-%C3%A0-freiner-leur-usage",
+"date": "2027-01-02T07:34+00:00",
+"resume": "Alors que les lunettes connectées se démocratisent de plus en plus à travers le monde, leur capacité de captation et d'enregistrement discret suscite des inquiétudes. Du Pays-Bas au Pakistan, ils sont nombreux à réfléchir à la mise en place de restrictions, voire d'interdictions de leur usage et de leur commercialisation."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Colombie: au moins 31 membres d'un groupe armé tués dans un bombardement de l'armée",
+"url": "https://www.rfi.fr/fr/am%C3%A9riques/20270102-colombie-au-moins-31-membres-d-un-groupe-arm%C3%A9-tu%C3%A9s-dans-un-bombardement-de-l-arm%C3%A9e",
+"date": "2027-01-02T07:27+00:00",
+"resume": "Le président colombien d'extrême droite, Abelardo de la Espriella, a annoncé vendredi 1er janvier la mort d'au moins 31 membres d'un groupe armé lors d'un bombardement de l'armée dans le nord du pays. Malgré l'offensive militaire engagée depuis son arrivée au pouvoir en août dernier, la Colombie connaît une forte recrudescence des violences."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "L'UE appelle à renouer avec l'AES: «Il s'agit avant tout de ne pas abandonner le Sahel aux autres puissances»",
+"url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-afrique/20270102-l-ue-appelle-%C3%A0-renouer-avec-l-aes-il-s-agit-avant-tout-de-ne-pas-abandonner-le-sahel-aux-autres-puissances",
+"date": "2027-01-02T06:31+00:00",
+"resume": "Avec la nouvelle année qui s'ouvre, RFI vous propose une petite tournée prospective des moments et sujets forts qui animeront l'actualité africaine en 2027. Coopération et sécurité au Sahel, crise multidimensionnelle en RDC, affaiblissement des institutions régionales dans un monde en pleine recomposition. Le Grand Invité Afrique de ce début d'année est Gilles Yabi, directeur exécutif du centre de réflexion citoyen Wathi."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Dakar 2027: comment la géopolitique redessine encore la carte du rallye",
+"url": "https://www.rfi.fr/fr/sports/20270102-dakar-2027-comment-la-g%C3%A9opolitique-redessine-encore-la-carte-du-rallye",
+"date": "2027-01-02T06:29+00:00",
+"resume": "L'édition 2027 du rallye-raid auto et moto Dakar ne se déroulera pas comme prévu en Arabie saoudite. La géopolitique régionale a eu raison du maintien de l'événement, et ce n'est pas la première fois dans l'histoire de cette course mythique."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "RDC: dans les Kivu, une nouvelle forme de solidarité s'organise autour du skate et de la trottinette",
+"url": "https://www.rfi.fr/fr/afrique/20270102-rdc-dans-les-kivu-une-nouvelle-forme-de-solidarit%C3%A9-s-organise-autour-du-skate-et-de-la-trottinette",
+"date": "2027-01-02T06:11+00:00",
+"resume": "Une quarantaine de skaters et de trottinettistes installés entre Goma et Bukavu s’apprêtent à fêter leur première année d’existence en tant que « crew ». Surnommés les Kivu Riders, eux qui n’ont connu que la guerre dans leur région ont trouvé dans ce club une nouvelle famille et une nouvelle forme de solidarité."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Guinée: le mouvement présidentiel largement majoritaire du premier Sénat de l'histoire du pays",
+"url": "https://www.rfi.fr/fr/afrique/20270102-guin%C3%A9e-le-mouvement-pr%C3%A9sidentiel-largement-majoritaire-du-premier-s%C3%A9nat-de-l-histoire-du-pays",
+"date": "2027-01-02T05:32+00:00",
+"resume": "La Cour suprême guinéenne a confirmé, jeudi 31 décembre, les résultats des premières élections sénatoriales de l'histoire du pays. À l'issue du scrutin indirect du 20 décembre, le mouvement du président Mamadi Doumbouya remporte plus des trois quarts des sièges attribués."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Burkina Faso: une vingtaine de civils tués par l'armée dans le nord du pays",
+"url": "https://www.rfi.fr/fr/afrique/20270102-burkina-faso-une-vingtaine-de-civils-tu%C3%A9s-par-l-arm%C3%A9e-dans-le-nord-du-pays",
+"date": "2027-01-02T03:52+00:00",
+"resume": "Au Burkina Faso, une vingtaine de civils - dont plusieurs enfants - ont été tués par l'armée burkinabè lundi 28 décembre à Tataye, dans le nord du pays, près de la frontière malienne, selon des informations vérifiées par la rédaction en mandenkan et fulfulde de RFI."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Venezuela, un an après la chute de Maduro: «On vit comme des pauvres dans un pays de riches»",
+"url": "https://www.rfi.fr/fr/podcasts/reportage-international/20270101-venezuela-un-an-apr%C3%A8s-la-chute-de-maduro-on-vit-comme-des-pauvres-dans-un-pays-de-riches",
+"date": "2027-01-01T23:02+00:00",
+"resume": "Cela fait presqu'un an que Nicolas Maduro ne gouverne plus le Venezuela. Dans la nuit du 2 au 3 janvier 2026, il était capturé par des troupes d'élite américaines. Une opération spectaculaire et l'espoir pour des millions de Vénézuéliens d'une vie moins dure. Un an après, le pays reste dirigé par l'ancienne vice-présidente de Nicolas Maduro, Delcy Rodriguez, et le quotidien des Vénézuéliens ne s'est pas vraiment arrangé."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "DIRECT - Frappes au Moyen-Orient: la France envoie une frégate pour protéger Chypre et appelle ses ressortissants à quitter l’Irak",
+"url": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan",
+"date": "2027-01-01T23:01+00:00",
+"resume": "Des explosions ont été entendues dans plusieurs villes iraniennes, dont Téhéran, Machhad ou Ispahan dans la nuit du vendredi 1er au samedi 2 janvier. Les États-Unis et Israël ont ensuite confirmé mener des frappes conjointes contre la République islamique, laquelle a répliqué en tirant des missiles en direction de l'État hébreu et de plusieurs pays du Golfe. En Iran, au moins 161 morts sont mortes depuis le début des frappes et des dizaines d'autres victimes sont à déplorer, notamment en Arabie saoudite, au Koweït et en Irak."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Est de la RDC: la trêve déjà fragilisée, le FRN dénonce des attaques",
+"url": "https://www.rfi.fr/fr/afrique/20270101-est-de-la-rdc-la-tr%C3%AAve-d%C3%A9j%C3%A0-fragilis%C3%A9e-le-frn-d%C3%A9noncent-des-attaques",
+"date": "2027-01-01T22:19+00:00",
+"resume": "Dans l'est de la RDC, les rebelles du Front pour la refondation de la nation (FRN) ont dénoncé, vendredi 1er janvier, des attaques subies quelques heures seulement après l'entrée en vigueur de la « pause humanitaire » d'un mois renouvelable, signée avec le gouvernement congolais. La plupart des observateurs se font peu d'illusions sur l'effectivité de cette nouvelle trêve."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Les ventes de voiture neuves en hausse en France en 2026, portées par l'électrique",
+"url": "https://www.rfi.fr/fr/france/20270101-les-ventes-de-voiture-neuves-en-hausse-en-france-en-2026-port%C3%A9es-par-l-%C3%A9lectrique",
+"date": "2027-01-01T20:37+00:00",
+"resume": "En France, l'année 2026 aura été celle du rebond pour le secteur automobile. Après plusieurs années de recul, les ventes de voitures neuves sont reparties à la hausse : +6,55% en un an, soit 1 739 059 voitures particulières immatriculées contre 1 632 140 en 2025. Derrière ce chiffre, il y a l'essor de l'électrique, favorisé notamment par l'explosion des prix du carburant. De nombreux Français ont fait le choix de passer plus rapidement à l'électrique."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Les sept élections qui pourraient changer le visage de l'Europe en 2027",
+"url": "https://www.rfi.fr/fr/europe/20270101-les-sept-%C3%A9lections-qui-pourraient-changer-le-visage-de-l-europe-en-2027",
+"date": "2027-01-01T19:51+00:00",
+"resume": "L'année 2027 sera riche en rendez-vous électoraux en Europe, avec pas moins de sept pays de l'Union européenne appelés aux urnes. Ce super-cycle électoral pourrait profondément bousculer les équilibres politiques au sein de l'Union et la faire basculer vers l'extrême droite."
+},
+{
+"rubrique": "international",
+"source": "RFI",
+"titre": "Tempête Éric en France: la vigilance rouge levée dans le Sud-Ouest, 13 départements en orange",
+"url": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
+"date": "2027-01-01T18:28+00:00",
+"resume": "La tempête Éric, qui balaie la France depuis vendredi 1er janvier, a fait cinq blessés, dont deux graves. Quelque 350 000 foyers étaient encore privés d'électricité samedi matin, contre 550 000 la veille au soir. La vigilance rouge pluie-inondation a été levée samedi matin dans les Landes et en Gironde, mais treize départements restent en vigilance orange."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "DIRECT. Guerre au Moyen-Orient : Emmanuel Macron annonce l'envoi d'une \"frégate de défense aérienne\" pour \"la protection de Chypre et de l'Europe\" face au risque de frappes iraniennes",
+"url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/direct-guerre-au-moyen-orient-les-etats-unis-ont-cible-le-guide-supreme-iranien-mojtaba-khamenei-a-declare-donald-trump_8353331.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T16:40+00:00",
+"resume": "Les bombardements menés conjointement par les Etats-Unis et Israël samedi matin ont fait au moins 161 morts et 765 blessés en Iran. En Irak, des frappes ont également fait 42 morts et 165 blessés."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Des \"centaines\" de sites bombardés, le guide suprême visé… Ce que l'on sait des frappes massives lancées par les Etats-Unis et Israël contre l'Iran",
+"url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/des-centaines-de-sites-bombardes-le-guide-supreme-vise-ce-que-l-on-sait-des-frappes-massives-lancees-par-les-etats-unis-et-israel-contre-l-iran_8353334.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T16:37+00:00",
+"resume": "Les bombardements ont fait des dizaines de morts et de blessés. Donald Trump accuse le régime iranien d'avoir préparé \"une vaste campagne meurtrière de complots et d'assassinats\". Téhéran a répliqué en lançant des missiles et des drones contre plusieurs pays voisins."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "\"Plus de 1 000 cibles\" : le chef d'état-major américain détaille le déroulement des bombardements en Iran",
+"url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/plus-de-1-000-cibles-le-chef-d-etat-major-americain-detaille-le-deroulement-des-bombardements-en-iran_8353652.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T16:34+00:00",
+"resume": "L'armée américaine a mobilisé des moyens importants dans ses nouvelles attaques contre l'Iran, qui ont fait plusieurs dizaines de morts. Téhéran a répliqué en attaquant plusieurs pays du Moyen-Orient."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "“[L’Iran] a failli m’atteindre une fois\" : Donald Trump dit avoir été la cible d'attaques",
+"url": "https://www.franceinfo.fr/monde/iran/l-iran-a-failli-m-atteindre-une-fois-donald-trump-dit-avoir-ete-la-cible-d-attaques_8353697.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T16:22+00:00",
+"resume": "“[L’Iran] a failli m’atteindre une fois.” Lors d’une prise de parole samedi 2 janvier, après les nouvelles frappes israélo-américaines contre l’Iran, Donald Trump a affirmé avoir été la cible d’attaques iraniennes."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "En Ukraine, les frappes russes ont repris dans plusieurs régions, dont la capitale, après une fragile trêve du Nouvel an",
+"url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-les-frappes-russes-ont-repris-dans-plusieurs-regions-dont-la-capitale-apres-une-fragile-treve-du-nouvel-an_8353616.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T15:27+00:00",
+"resume": "Deux personnes sont mortes samedi matin dans la région de Kharkiv et à Zaporijjia, ont notamment rapporté les autorités ukrainiennes."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Sucré, salé, parfumé... En Italie, le panettone se déguste à toutes les sauces",
+"url": "https://www.franceinfo.fr/monde/italie/en-italie-le-panettone-se-deguste-a-toutes-les-sauces_8353607.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T14:57+00:00",
+"resume": "En Italie, le panettone est devenu bien plus qu’un gâteau de Noël. Décliné en versions sucrées originales ou salées, comme à la carbonara, il séduit les gourmands, malgré des prix parfois élevés. Derrière ce succès, une fabrication artisanale qui peut nécessiter plusieurs jours de préparation."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Après les frappes américaines, la riposte iranienne embrase la région",
+"url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/apres-les-frappes-americaines-la-riposte-iranienne-embrase-la-region_8353562.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T14:37+00:00",
+"resume": "En réponses aux frappes sur son sol, l'Iran a répliqué dans la nuit du 1er au 2 janvier en envoyant des dizaines de missiles sur Israël, faisant des blessés et des dégâts matériels. La riposte du régime s’est également étendue à plusieurs pays de la région, dont Bahreïn, les Émirats arabes unis et l’Irak, où des installations américaines ont été ciblées."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "\"La mère de toutes les bombes\" : la GBU-43, l'arme des États-Unis contre le régime iranien",
+"url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/la-mere-de-toutes-les-bombes-la-gbu-43-l-arme-des-etats-unis-contre-le-regime-iranien_8353550.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T14:33+00:00",
+"resume": "Surnommée \"la mère de toutes les bombes\", la GBU-43, la plus puissante bombe non nucléaire américaine, a été utilisée contre une île iranienne du golfe Persique. Une frappe spectaculaire dont l'étendue des dégâts reste inconnue."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "L'Iran visé par des frappes massives américaines et israéliennes, plusieurs hauts responsables tués",
+"url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/l-iran-vise-par-des-frappes-massives-americaines-et-israeliennes-plusieurs-hauts-responsables-tues_8353541.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T14:29+00:00",
+"resume": "Dans la nuit du vendredi 1er au samedi 2 janvier, les États-Unis et Israël ont lancé une vaste offensive contre l’Iran, frappant des dizaines de sites militaires et nucléaires. Les autorités iraniennes font état de dizaines de morts. Le sort du guide suprême, Mojtaba Khamenei, reste au cœur des incertitudes."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Les nouvelles frappes sur l'Iran étaient \"tout à fait\" attendues et témoignent de la \"frustration de Donald Trump\", souligne le politologue Hasni Abidi",
+"url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/les-nouvelles-frappes-sur-l-iran-etaient-tout-a-fait-attendues-et-temoignent-de-la-frustration-de-donald-trump-souligne-le-politologue-hasni-abidi_8353604.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T14:18+00:00",
+"resume": "Le spécialiste du Moyen-Orient estime que l'ampleur de cette opération témoigne d'une volonté de créer \"un vide sécuritaire et décisionnel\" pour provoquer un effondrement du régime."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "La riposte iranienne embrase la région",
+"url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/la-riposte-iranienne-embrase-la-region_8353589.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T13:50+00:00",
+"resume": "En réponse aux frappes israélo-américaines, qui ont fait au moins 97 m0rts et 389 blessés en Iran selon le ministère de la Santé iranien, Téhéran a riposté contre Israël et ciblé des installations américaines dans plusieurs pays de la région. #franceinfo"
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Le guide suprême iranien, Mojtaba Khamenei, visé par les nouvelles frappes américaines et israéliennes, son sort demeure inconnu",
+"url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/le-guide-supreme-iranien-mojtaba-khamenei-vise-par-les-frappes-americaines-et-israeliennes-son-sort-demeure-inconnu_8353343.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T13:49+00:00",
+"resume": "Son père, l'ancien guide Ali Khamenei, avait été tué dans les premières heures de la guerre en Iran déclenchée par les Etats-Unis et Israël fin février."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "L'Iran riposte aux attaques des Etats-Unis et d'Israël en visant ses voisins du Golfe et l'Etat hébreu",
+"url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/l-iran-riposte-aux-attaques-des-etats-unis-et-d-israel-en-visant-ses-voisins-du-golfe-et-l-etat-hebreu_8353508.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T13:35+00:00",
+"resume": "Les Gardiens de la Révolution, puissante force armée du régime iranien, ont affirmé samedi avoir visé le Koweït, le Qatar, l'Arabie saoudite, les Emirats arabes unis, Bahreïn, Oman et Israël."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Emmanuel Macron demande à l'Iran de \"ne pas étendre davantage la guerre\" et annonce un conseil de défense et de sécurité nationale \"consacré à la situation\" dimanche",
+"url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/emmanuel-macron-demande-a-l-iran-de-ne-pas-etendre-davantage-la-guerre-et-annonce-un-conseil-de-defense-et-de-securite-nationale-consacre-a-la-situation-demain_8353532.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T13:27+00:00",
+"resume": "Le président de la République a déclaré samedi que \"les opérations militaires que les Etats-Unis et Israël mènent actuellement\" contre le régime iranien \"ajoutent à l'instabilité au Moyen-Orient\" et \"doivent cesser au plus vite\"."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Qu'est-ce que la \"mère de toutes les bombes\", utilisée par les Etats-Unis contre l'Iran ?",
+"url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/qu-est-ce-que-la-mere-de-toutes-les-bombes-utilisee-par-les-etats-unis-contre-l-iran_8353433.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T11:48+00:00",
+"resume": "La GBU-43, la plus puissante bombe non nucléaire de l'arsenal américain, crée une explosion comparable à 11 tonnes de TNT pour dégager des zones en surface. Elle n'avait été utilisée qu'une fois, en 2017, avant les nouvelles frappes israélo-américaines du 2 janvier."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "L'Iran dément tout projet d'assassinat et d'attaque sur le sol américain, comme l'affirme Donald Trump pour justifier les nouvelles frappes israélo-américaines",
+"url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/accuse-par-donald-trump-de-projeter-des-assassinats-et-des-attaques-sur-le-sol-americain-avec-des-armes-chimiques-sur-le-sol-americain-l-iran-dement_8353454.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T11:33+00:00",
+"resume": "Dans un communiqué, les Gardiens de la Révolution ont qualifié samedi ces accusations de \"nouveaux mensonges\" des Etats-Unis."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Frappes sur l’Iran : les États-Unis utilisent la “mère de toutes les bombes”",
+"url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/frappes-sur-l-iran-les-etats-unis-utilisent-la-mere-de-toutes-les-bombes_8353484.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T11:27+00:00",
+"resume": "Les États-Unis affirment avoir utilisé la bombe surnommée “la mère de toutes les bombes” lors des nouvelles frappes israélo-américaines contre l’Iran, samedi 2 janvier. Cette arme conventionnelle n’avait jusque-là été utilisée qu’une seule fois au combat, en 2017. #franceinfo"
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient après les frappes américano-israéliennes en Iran",
+"url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T11:05+00:00",
+"resume": "Les frappes israéliennes et américaines ont par ailleurs entraîné la fermeture d'espaces aériens au Moyen-Orient et des dizaines d'annulations et de déroutements de vols."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "\"C'est de pire en pire\" : après de nouvelles frappes américaines et israéliennes en Iran, les villes d'Israël sous la menace des missiles iraniens",
+"url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/c-est-de-pire-en-pire-apres-de-nouvelles-frappes-americaines-et-israeliennes-en-iran-les-villes-d-israel-sous-la-menace-des-missiles-iraniens_7999868.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T11:02+00:00",
+"resume": "C'est la plus importante campagne de frappes depuis février 2026. Donald Trump prévient qu'elle durera \"longtemps\" et que les négociations ne sont plus à l'ordre du jour. Téhéran a commencé à riposter en visant Israël et les pays du Golfe."
+},
+{
+"rubrique": "international",
+"source": "franceinfo, monde",
+"titre": "Frappes en Iran : \"L'essentiel pour Donald Trump est de montrer que la puissance américaine est toujours aussi déterminante et aussi centrale dans le monde\", estime Bertrand Badie",
+"url": "https://www.franceinfo.fr/monde/iran/frappes-americaines-en-iran/frappes-en-iran-l-essentiel-pour-donald-trump-est-de-montrer-que-la-puissance-americaine-est-toujours-aussi-determinante-et-aussi-centrale-dans-le-monde-estime-bertrand-badie_8353340.html#xtor=RSS-3-%5Bmonde%5D",
+"date": "2027-01-02T09:15+00:00",
+"resume": "Après de nouvelles frappes américaines et israéliennes contre l'Iran, le professeur Bertrand Badie analyse les motivations de Donald Trump, le rôle d'Israël dans l'opération et la stratégie de riposte iranienne."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "What we know about US and Israel's latest strikes on Iran",
+"url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-02T16:21+00:00",
+"resume": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+"url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-02T15:20+00:00",
+"resume": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+"url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-02T13:33+00:00",
+"resume": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?"
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "How fresh attacks on Iran by US and Israel have unfolded",
+"url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-02T11:15+00:00",
+"resume": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Smokejumping and other unusual career paths to new US Congress",
+"url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-02T08:45+00:00",
+"resume": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+"url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-02T06:01+00:00",
+"resume": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+"url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-02T03:28+00:00",
+"resume": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+"url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-02T02:33+00:00",
+"resume": "The performance has stirred controversy because Myanmar's government has been largely shunned for years."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "'Elbows up': How Carney's Canada is pushing back against Trump",
+"url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-02T01:47+00:00",
+"resume": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "How Pepsi lost its fizz in the soda wars",
+"url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-02T01:07+00:00",
+"resume": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+"url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T22:20+00:00",
+"resume": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
+"url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T21:48+00:00",
+"resume": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Truck explosion in New York City injures eight people",
+"url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T20:38+00:00",
+"resume": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Celebratory gunfire during Texas New Year celebrations leaves one dead and eight hurt",
+"url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T19:52+00:00",
+"resume": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Cuba says drones targeted in US strikes were for defensive use",
+"url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T18:18+00:00",
+"resume": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+"url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T17:37+00:00",
+"resume": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Inside Havana shipyard targeted by US strikes",
+"url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T17:12+00:00",
+"resume": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+"url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T15:21+00:00",
+"resume": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "As war drags on, what are Russians' hopes and fears for 2027?",
+"url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T14:39+00:00",
+"resume": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+"url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T12:16+00:00",
+"resume": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+"url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T01:08+00:00",
+"resume": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Fireworks, drones and bell tolling at new year celebrations across the world",
+"url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-31T22:01+00:00",
+"resume": "Revellers in Asia, the Middle East, Africa and Europe have welcomed in 2027."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "'The toughest year for Cubans' - BBC reports from Havana",
+"url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-31T21:09+00:00",
+"resume": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+"url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-31T20:15+00:00",
+"resume": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
+},
+{
+"rubrique": "international",
+"source": "BBC World",
+"titre": "'This is no way to live': Cubans call for change after US strikes",
+"url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-31T17:51+00:00",
+"resume": "Cubans in Havana tell the BBC about what change they wish to see in their country."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes",
+"url": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss",
+"date": "2027-01-02T16:28+00:00",
+"resume": "Civilians and security personnel were among the casualties of attacks in 10 provinces, Iraqi army said."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Why has Trump reignited the war on Iran now?",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-has-trump-reignited-the-war-on-iran-now?traffic_source=rss",
+"date": "2027-01-02T16:06+00:00",
+"resume": "Researcher Ali Akbar Dareini breaks down the four reasons behind the timing of the renewed US-Israeli strikes on Iran."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Rubio says US resumed strikes after Iran rejected diplomacy",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/rubio-says-us-resumed-strikes-after-iran-rejected-diplomacy?traffic_source=rss",
+"date": "2027-01-02T15:53+00:00",
+"resume": "US Secretary of State Marco Rubio says the US launched strikes after Iran rejected repeated diplomatic efforts."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Deadly strikes hit Iraq amid renewed US-Israeli attacks on Iran",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/deadly-strikes-hit-iraq-amid-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+"date": "2027-01-02T15:40+00:00",
+"resume": "Strikes hit PMF positions and civilian areas across 10 Iraqi provinces, killing at least 42 people and wounding 165."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
+"date": "2027-01-02T15:32+00:00",
+"resume": "Trump has announced an expanded US offensive against Iran, involving an unprecedented concentration of military assets"
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Manchester City vs Tottenham: Premier League – teams, prediction, lineups",
+"url": "https://www.aljazeera.com/sports/2027/1/2/manchester-city-tottenham-hotspur-premier-league-predictions-teams?traffic_source=rss",
+"date": "2027-01-02T15:31+00:00",
+"resume": "Premier League title challengers Man City face midtable Tottenham in Sunday's fixture. Here's what to know."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Brighton beat Manchester United 4-2 to move second in Premier League",
+"url": "https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss",
+"date": "2027-01-02T15:29+00:00",
+"resume": "Brighton overcome an improved United, but defensive woes haunt relegation-threatened giants once again."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+"url": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
+"date": "2027-01-02T15:14+00:00",
+"resume": "Qatar’s foreign ministry says attack on school for students with learning difficulties 'violation of international law'."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Falling Iranian missile debris kills several across the Middle East",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss",
+"date": "2027-01-02T15:08+00:00",
+"resume": "Missile wreckage has been found from Syria to the occupied West Bank as Iran retaliates against US-Israeli strikes."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "The curious case of India’s lost property detective",
+"url": "https://www.aljazeera.com/features/longform/2027/1/2/the-curious-case-of-indias-lost-property-detective?traffic_source=rss",
+"date": "2027-01-02T14:49+00:00",
+"resume": "For Rakesh Sharma, retirement has done little to curb an obsession that has seen him return 2,000 forgotten belongings."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Eisenkot says joint US-Israel campaign against Iran was long planned",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-clip-eisenkot-us-israel-joint-campaign-iran-planned?traffic_source=rss",
+"date": "2027-01-02T14:48+00:00",
+"resume": "Israeli Prime Minister Gadi Eisenkot says the joint US-Israeli military campaign against Iran was planned."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Israeli strike on vehicle in Gaza City kills two Palestinian",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
+"date": "2027-01-02T14:48+00:00",
+"resume": "An Israeli strike targeted a vehicle at the al-Sina'a intersection in western Gaza City. Palestinian media reported."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Trump says military strikes on Iran will continue until ‘total victory’",
+"url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+"date": "2027-01-02T14:43+00:00",
+"resume": "Trump said the renewed strikes \"dwarfed\" the strikes on Iran that began the conflict in February."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Iraq’s US embassy targeted in Iranian drone attacks",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+"date": "2027-01-02T14:35+00:00",
+"resume": "Smoke and flames rose from the US embassy in Baghdad after it was targeted in five Iranian drone attacks."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+"date": "2027-01-02T14:29+00:00",
+"resume": "Israelis partied in a car park as sirens sounded. Earlier in the day, Israel killed at least 20 people in Gaza."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+"date": "2027-01-02T14:25+00:00",
+"resume": "A reported US-Israeli strike hit a religious site in the Iraqi city of Karbala killing 11"
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+"url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+"date": "2027-01-02T14:25+00:00",
+"resume": "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Iran targets US embassies in Saudi Arabia, Bahrain, Qatar and Iraq",
+"url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+"date": "2027-01-02T14:03+00:00",
+"resume": "No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+"url": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+"date": "2027-01-02T14:01+00:00",
+"resume": "Eisenkot pledges to cripple Iran's nuclear and military capabilities as Israel renews its campaign against Tehran"
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+"date": "2027-01-02T13:24+00:00",
+"resume": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "How Trump calculated it was time to launch strikes against Iran again",
+"url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+"date": "2027-01-02T13:10+00:00",
+"resume": "Trump enters 'lame duck' era of his presidency - bringing an anticlimactic end to his last two years in the White House."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+"url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+"date": "2027-01-02T12:39+00:00",
+"resume": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+"url": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
+"date": "2027-01-02T12:36+00:00",
+"resume": "Diplomacy has been deadlocked for months, with no breakthrough for a peace deal in sight."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "Photos: Aftermath of US-Israeli strikes on Iran",
+"url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+"date": "2027-01-02T12:08+00:00",
+"resume": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks."
+},
+{
+"rubrique": "international",
+"source": "Al Jazeera",
+"titre": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+"url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+"date": "2027-01-02T11:54+00:00",
+"resume": "A National emergency alert blared from phones inside the Al Jazeera newsroom in Doha."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Iranians brace for wider war as US, Israel strike",
+"url": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-world-4025-rdf",
+"date": "2027-01-02T14:03+00:00",
+"resume": "Iranians tell DW of a sleepless night and fears of further destruction but also hopes that renewed fighting could finally bring an end to months of uncertainty."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "From asylum rules to citizenship: How Europe has changed for migrants",
+"url": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-world-4025-rdf",
+"date": "2027-01-02T08:52+00:00",
+"resume": "Across Europe, the rules on who is granted asylum, who is sent back and who can become a citizen are shifting. DW examines where migrants are still welcome, and on what terms."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Murder of 9-year-old Roma girl shocks Hungary",
+"url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-world-4025-rdf",
+"date": "2027-01-01T20:03+00:00",
+"resume": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of antiziganism."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Europe's crucial elections: What to expect in 2027",
+"url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf",
+"date": "2027-01-01T16:14+00:00",
+"resume": "Several European countries are holding elections in 2027. Far-right parties could be the big winners. What will this mean for the EU?"
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Can Japan break China's grip on rare earths?",
+"url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf",
+"date": "2027-01-01T12:00+00:00",
+"resume": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "US raises tariffs on Canadian vehicles, auto parts",
+"url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf",
+"date": "2027-01-01T08:37+00:00",
+"resume": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+"url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-world-4025-rdf",
+"date": "2027-01-01T06:00+00:00",
+"resume": "This year has been tough for Turkey's LGBTQ+ people. Activists fear the situation will deteriorate in 2027, but they are braced for resistance."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Pakistan: Dozens killed as Baloch rebels target army post",
+"url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-31T21:01+00:00",
+"resume": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate ‌clashes ⁠in Balochistan and another province on the border with Afghanistan."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "India's space start-ups struggle to lift off commercially",
+"url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-31T18:22+00:00",
+"resume": "A growing start-up sector and rising investment have yet to make India a major force in the global space market."
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "After US airstrikes, an uneasy calm in Havana",
+"url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-31T15:46+00:00",
+"resume": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?"
+},
+{
+"rubrique": "international",
+"source": "DW",
+"titre": "Ban on Czech beer? Government looks to restrict alcohol sales",
+"url": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081?maca=en-rss-en-world-4025-rdf",
+"date": "2026-12-31T09:48+00:00",
+"resume": "Drinking alcohol is part of everyday life in the Czech Republic. But given the thousands of annual alcohol-related deaths, the government wants to restrict nighttime alcohol sales. Not everyone in government agrees."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Photos: See the aftermath of U.S.-Israel strikes",
+"url": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+"date": "2027-01-02T15:07+00:00",
+"resume": "The Israeli military says it targeted Iranian Supreme Leader Mojtaba Khamenei in a strike in his home city of Mashhad."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Trump holds news conference on renewed attacks on Iran",
+"url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+"date": "2027-01-02T13:06+00:00",
+"resume": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+"url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+"date": "2027-01-02T03:38+00:00",
+"resume": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "The U.S. and Israel have launched new strikes against Iran",
+"url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+"date": "2027-01-01T23:48+00:00",
+"resume": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Avalanches kill dozens in the Indian Himalayas",
+"url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+"date": "2027-01-01T23:13+00:00",
+"resume": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+"url": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
+"date": "2027-01-01T22:42+00:00",
+"resume": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+"url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+"date": "2027-01-01T12:23+00:00",
+"resume": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "Pope urges peace and salvation for world dominated by 'worship of power'",
+"url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+"date": "2027-01-01T11:50+00:00",
+"resume": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress."
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "The year ahead: What the world can expect in 2027",
+"url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+"date": "2027-01-01T05:00+00:00",
+"resume": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?"
+},
+{
+"rubrique": "international",
+"source": "NPR World",
+"titre": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+"url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+"date": "2026-12-31T17:24+00:00",
+"resume": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "Ukraine, Russia may conduct 500-for-500 POW exchange on Jan. 7, Kyiv's negotiator says",
+"url": "https://kyivindependent.com/ukraine-russia-may-conduct-500-for-500-pow-exchange-on-jan-7-kyivs-negotiator-says/",
+"date": "2027-01-02T15:31+00:00",
+"resume": "If carried out, the U.S.-brokered exchange would be the fifth in the span of a month, bringing the total number of Ukrainian captives brought home during that period to 2,202."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "Zelensky calls with Trump to discuss next ceasefire with Russia, air defenses",
+"url": "https://kyivindependent.com/zelensky-calls-with-trump-to-discuss-next-ceasefire-with-russia-air-defenses/",
+"date": "2027-01-02T14:34+00:00",
+"resume": "\"It would be good to keep taking these kinds of diplomatic steps, so that people could experience some more peace and quiet,\" President Volodymyr Zelensky said."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "From Kyiv to Zaporizhzhia, Russia's energy war is forcing Ukrainians from their homes",
+"url": "https://kyivindependent.com/from-kyiv-to-zaporizhzhia-russias-energy-war-is-forcing-ukrainians-from-their-homes/",
+"date": "2027-01-02T14:08+00:00",
+"resume": "It was Christmas, and Maria Tomkovych's parents were sitting in traffic, trying to get out of Zaporizhzhia, a southeastern Ukrainian city facing intensifying Russian attacks. In the days leading up to Christmas, local authorities said Russia had struck the surrounding region every two minutes on average. Tomkovych'"
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "US-Iran war escalation will 'complicate global situation further,' Zelensky warns",
+"url": "https://kyivindependent.com/us-iran-war-escalation-will-complicate-global-situation-further-zelensky-warns/",
+"date": "2027-01-02T13:47+00:00",
+"resume": "\"We are working to safeguard Ukraine's national interests, the interests of Ukrainian citizens, and those of our partners,\" President Volodymyr Zelensky said."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "'No longer relevant' — The tanks' evolving role in the Russia-Ukraine war",
+"url": "https://kyivindependent.com/as-drones-take-over-the-battlefield-the-future-of-tanks-is-more-uncertain/",
+"date": "2027-01-02T12:55+00:00",
+"resume": "Editor's note: Soldiers and commanders interviewed for this story are identified only by their first name or call sign, in accordance with military protocols. Once hailed as the \"iron fist of the Armed Forces,\" Western and Soviet-era tanks have become a rare sight on the battlefield"
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "Russian strikes cause mass energy outages as truce ends, Kryvyi Rih 'completely without power'",
+"url": "https://kyivindependent.com/mass-outages-hit-ukraine-after-russian-strikes-kryvyi-rih-completely-without-power/",
+"date": "2027-01-02T12:24+00:00",
+"resume": "Russian attacks caused widespread power outages in seven Ukrainian regions, including the Sumy, Poltava, Kharkiv, Kirovohrad, Dnipropetrovsk, Donetsk, and Zaporizhzhia oblasts, state grid operator Ukrenergo reported."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "Russia kills 3, injures over 20 in Ukraine over past day despite New Year's ceasefire",
+"url": "https://kyivindependent.com/russia-kills-3-injures-over-20-in-ukraine-over-past-day-despite-new-years-ceasefire/",
+"date": "2027-01-02T08:38+00:00",
+"resume": "According to Ukraine's General Staff, Russia did not launch any major missile attacks but violated the New Year's truce 9,775 times by launching drones, attacking settlements and military positions, and continuing military operations on the ground."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "General Staff: Russia has lost 1,716,529 troops in Ukraine since Feb. 24, 2022",
+"url": "https://kyivindependent.com/general-staff-russia-has-lost-1-716-529-troops-in-ukraine-since-feb-24-2022/",
+"date": "2027-01-02T07:10+00:00",
+"resume": "The number includes 693 casualties that Russian forces suffered over the past day."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "New Year passes without mass Russian attack, despite Moscow's 9,775 ceasefire violations, military says",
+"url": "https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/",
+"date": "2027-01-02T05:08+00:00",
+"resume": "Russia's ceasefire violations led to the deaths of 16 civilians, while 44 others were injured, Ukraine's General Staff reported after the end of the second holiday truce."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "US, Israel strike Iran as Tehran retaliates, reigniting Middle East war",
+"url": "https://kyivindependent.com/trump-announces-new-us-strikes-on-iran-threatens-to-destroy-energy-infrastructure/",
+"date": "2027-01-01T23:20+00:00",
+"resume": "The U.S.-Israeli strikes targeted Iran's senior leadership, nuclear facilities, and other infrastructure, with Tehran reporting civilian casualties and responding with strikes across the region."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "Hybrid warfare from Russia 'may intensify significantly' in 2027, Donald Tusk says",
+"url": "https://kyivindependent.com/hybrid-warfare-from-russia-may-intensify-significantly-in-2027-donald-tusk-says/",
+"date": "2027-01-01T20:10+00:00",
+"resume": "\"Without a doubt, 2027 will be an exceptionally demanding year,\" Tusk said. \"Global chaos will persist. Pressure from Russia may intensify significantly.\""
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "What Ukrainian-Norwegian Desna air defense system could mean for Russian strikes",
+"url": "https://kyivindependent.com/what-ukrainian-norwegian-desna-air-defense-system-could-mean-for-russian-strikes/",
+"date": "2027-01-01T14:55+00:00",
+"resume": "Ukraine and Norway presented their jointly developed \"Desna\" air defense system in late November, showcasing a new addition to Ukraine's efforts in countering Russia's growing use of jet-powered drones. Russian forces launch an average of several hundred long-range drones at Ukraine each night, nearly"
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "New Year's Day apartment block fire kills 3 in Kyiv, including 2 children",
+"url": "https://kyivindependent.com/new-years-day-apartment-block-fire-kills-3-in-kyiv-including-2-children/",
+"date": "2027-01-01T14:45+00:00",
+"resume": "A further four people were injured, and rescue workers saved a further 72 people, of which 22 were children said Ukraine's State Emergency Service in Kyiv."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "SBU arrests barista allegedly recruited by Russia to poison Ukrainian soldiers' coffee",
+"url": "https://kyivindependent.com/sbu-arrests-barista-allegedly-recruited-by-russia-to-poison-ukrainian-soldiers-coffee/",
+"date": "2027-01-01T13:47+00:00",
+"resume": "\"The young woman was to slip chemical poison into the drinks of soldiers who placed orders with her. In effect, any customer wearing a military uniform could have become her target,\" the SBU said in a social media post."
+},
+{
+"rubrique": "international",
+"source": "The Kyiv Independent",
+"titre": "European leaders call for end to Russia's 'nightmare' war in New Year's speeches, pledge continued support for Ukraine",
+"url": "https://kyivindependent.com/european-leaders-call-for-end-to-russias-nightmare-war-in-new-years-speeches-pledge-continued-support-for-ukraine/",
+"date": "2027-01-01T11:45+00:00",
+"resume": "\"Despite the peace efforts, unfortunately, I do not see a quick end to the war,\" Finnish President Alexander Stubb said in his New Year's address. Even so, \"Finland's support for Ukraine continues steadfastly. It is morally right and in our own interest.\""
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Dans la Sarthe, le chantier d’un supercalculateur d’IA contesté par des militants environnementaux",
+"url": "https://www.lemonde.fr/economie/article/2027/01/02/dans-la-sarthe-le-chantier-d-un-supercalculateur-d-ia-conteste-par-des-militants-environnementaux_6827483_3234.html",
+"date": "2027-01-02T13:00+00:00",
+"resume": "La construction de ce centre de calcul haute densité de la société française Eclairion, lancée en juillet, se poursuit à Bessé-sur-Braye, au sud-est du Mans. Engagé dans une action en justice, un collectif alerte sur les dangers liés notamment à la consommation d’eau."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Nouriel Roubini, économiste : « Que penserait Marx de l’IA ? Deux de ses célèbres idées nous offrent des indices »",
+"url": "https://www.lemonde.fr/idees/article/2027/01/02/nouriel-roubini-economiste-que-penserait-marx-de-l-ia-deux-de-ses-celebres-idees-nous-offrent-des-indices_6827454_3232.html",
+"date": "2027-01-02T05:25+00:00",
+"resume": "Dans une tribune au « Monde », l’Américain connu pour avoir prédit la grande crise de 2008, explique que, pour échapper à la menace d’un effondrement dû à un chômage technologique massif, une distribution à tous les citoyens d’une part de la richesse créée par l’intelligence artificielle pourrait être envisagée."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Thomas Piketty : « Une égalisation fiscale des revenus entre les femmes et les hommes reviendrait simplement à mettre la réalité pratique en accord avec le droit »",
+"url": "https://www.lemonde.fr/la-chronique-de-thomas-piketty/article/2027/01/02/thomas-piketty-une-egalisation-des-revenus-entre-les-femmes-et-les-hommes-reviendrait-simplement-a-mettre-la-realite-pratique-en-accord-avec-le-droit_6827453_6649149.html",
+"date": "2027-01-02T05:20+00:00",
+"resume": "Dans le but de rapprocher les revenus de deux conjoints après impôt, l’économiste propose, dans sa chronique au « Monde », de mettre en place un système de quotient conjugal égalitaire afin que chaque partenaire perçoive le même salaire net mensuel."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Le transfert sans frais, un atout-clé du PER à exploiter",
+"url": "https://www.lemonde.fr/argent/article/2027/01/02/le-transfert-sans-frais-un-atout-cle-du-per-a-exploiter_6827450_1657007.html",
+"date": "2027-01-02T05:00+00:00",
+"resume": "Passé cinq ans d’immobilisation, chaque plan d’épargne-retraite peut être échangé contre une formule plus compétitive sans rien payer. Une démarche éclairée s’impose toutefois pour profiter pleinement de cet atout concurrentiel."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Le trafic du RER B reprend samedi au sud de Paris après deux semaines d’interruption à la suite d’un incendie",
+"url": "https://www.lemonde.fr/economie/article/2027/01/01/le-trafic-du-rer-b-reprend-samedi-au-sud-de-paris-apres-deux-semaines-d-interruption-a-la-suite-d-un-incendie_6827334_3234.html",
+"date": "2027-01-01T18:03+00:00",
+"resume": "« Après quatorze jours sans train entre Antony et Le Guichet, je vous annonce que la ligne B rouvre samedi matin », avec « un service normal », a déclaré à des journalistes Yann Gérard, directeur du RER B."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Au Zimbabwe, le pari risqué de la transformation locale de lithium",
+"url": "https://www.lemonde.fr/afrique/article/2027/01/01/au-zimbabwe-le-pari-risque-de-la-transformation-locale-de-lithium_6827319_3212.html",
+"date": "2027-01-01T15:58+00:00",
+"resume": "L’embargo zimbabwéen sur les exportations de concentré de lithium entre en vigueur le 1ᵉʳ janvier. Alors qu’il est destiné à inciter les industriels à produire du sulfate de lithium, davantage valorisé, ces derniers, pour la plupart, n’en ont pas encore les moyens. Pour éviter l’impasse, l’Etat zimbabwéen devrait accorder des dérogations et taxer davantage les exportations."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "La France à l’heure du déclassement : le procès en impuissance de l’Etat, un « Gulliver enchaîné » sommé d’agir toujours plus",
+"url": "https://www.lemonde.fr/politique/article/2027/01/01/la-france-a-l-heure-du-declassement-le-proces-en-impuissance-de-l-etat-un-gulliver-enchaine-somme-d-agir-toujours-plus_6827315_823448.html",
+"date": "2027-01-01T15:00+00:00",
+"resume": "« La peur du déclassement français » (8/10). L’impuissance de l’action publique s’est imposée dans le débat public jusqu’à devenir l’un des thèmes centraux de la campagne présidentielle de 2027. Mais si le constat fait consensus, encore faut-il interroger la réalité de cette défaillance supposée de l’Etat."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Travailleurs des plateformes : faux départ pour le prélèvement à la source des cotisations sociales qui devait entrer en vigueur au 1ᵉʳ janvier",
+"url": "https://www.lemonde.fr/economie/article/2027/01/01/travailleurs-des-plateformes-faux-depart-pour-le-prelevement-a-la-source-des-cotisations-sociales-qui-devait-entrer-en-vigueur-au-1-janvier_6827309_3234.html",
+"date": "2027-01-01T14:00+00:00",
+"resume": "Le précompte des cotisations Urssaf, désormais obligatoire pour les milliers de microentrepreneurs travaillant pour des plateformes, vise à lutter contre la fraude et à sécuriser leurs droits sociaux. Uber, Malt, Etsy ou Airbnb ont annoncé qu’elles n’appliqueraient pas la mesure avant juillet."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+"url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+"date": "2027-01-01T12:30+00:00",
+"resume": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+"url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
+"date": "2027-01-01T11:45+00:00",
+"resume": "Les voitures électriques représentent désormais près d’un modèle vendu sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en Europe en 2027, face aux quotas d’importation sur leurs voitures hybrides."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France, où des RER et des Transiliens ne circuleront pas",
+"url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-des-trains-a-l-arret-dans-plusieurs-regions-dont-l-ile-de-france-ou-des-rer-et-des-transiliens-ne-circuleront-pas_6826983_3245.html",
+"date": "2027-01-01T10:03+00:00",
+"resume": "En Normandie et en Bretagne, la circulation des trains est totalement suspendue vendredi matin."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+"url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
+"date": "2027-01-01T07:18+00:00",
+"resume": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Yanis Varoufakis, économiste : « Imposer les magnats de la tech ne suffit pas, il faut confisquer leurs actions »",
+"url": "https://www.lemonde.fr/idees/article/2027/01/01/yanis-varoufakis-economiste-imposer-les-magnats-de-la-tech-ne-suffit-pas-il-faut-confisquer-leurs-actions_6827277_3232.html",
+"date": "2027-01-01T06:00+00:00",
+"resume": "Plutôt que de taxer les robots ou la fortune, l’ancien ministre des finances grec propose, dans une tribune au « Monde », de récupérer directement des titres de ces entreprises au sein d’un fonds public afin de redistribuer un dividende universel aux citoyens."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Pour lutter contre la fraude fiscale, Bercy ouvre sa « cellule de dégrisement » pour les contribuables repentis",
+"url": "https://www.lemonde.fr/politique/article/2027/01/01/pour-lutter-contre-la-fraude-fiscale-bercy-ouvre-sa-cellule-de-degrisement-pour-les-contribuables-repentis_6827178_823448.html",
+"date": "2027-01-01T04:00+00:00",
+"resume": "A partir du 1ᵉʳ janvier, un dispositif exceptionnel va permettre aux contribuables en situation irrégulière de déclarer leurs actifs cachés, notamment en cryptomonnaie. Le gouvernement espère récupérer 1 milliard d’euros en un an."
+},
+{
+"rubrique": "economie",
+"source": "Le Monde, économie",
+"titre": "Le calendrier des jours fériés en 2027 (et pour les années suivantes)",
+"url": "https://www.lemonde.fr/les-decodeurs/article/2027/01/01/le-calendrier-des-jours-feries-en-2027-et-pour-les-annees-suivantes_6827177_4355770.html",
+"date": "2027-01-01T04:00+00:00",
+"resume": "Grâce à notre générateur, vous pouvez connaître tous les jours non travaillés et organiser vos ponts pour toute l’année (et ce jusqu’en 2100)."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Immobilier de luxe : la France fait toujours rêver",
+"url": "https://www.franceinfo.fr/replay-radio/info-immobilier/immobilier-de-luxe-la-france-fait-toujours-rever_8340248.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2027-01-02T15:00+00:00",
+"resume": "À Paris, sur la Côte d’Azur ou dans les Alpes, l’immobilier de luxe fait toujours rêver et se vend à plusieurs millions d’euros."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Air France suspend ses vols en partance et à destination de plusieurs pays du Moyen-Orient après les frappes américano-israéliennes en Iran",
+"url": "https://www.franceinfo.fr/monde/iran/guerre-entre-les-etats-unis-israel-et-l-iran/air-france-suspend-ses-vols-en-partance-et-a-destination-de-plusieurs-pays-du-moyen-orient_8353394.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2027-01-02T11:05+00:00",
+"resume": "Les frappes israéliennes et américaines ont par ailleurs entraîné la fermeture d'espaces aériens au Moyen-Orient et des dizaines d'annulations et de déroutements de vols."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "VIDEO. Catastrophe de Liévin : cinquante ans plus tard, \"Affaires sensibles\" a retrouvé l'homme à l'origine de l'attaque contre le patron des Charbonnages de France.",
+"url": "https://www.franceinfo.fr/replay-magazine/france-2/affaires-sensibles/video-catastrophe-de-lievin-cinquante-ans-plus-tard-affaires-sensibles-a-retrouve-l-homme-a-l-origine-de-l-attaque-contre-le-patron-des-charbonnages-de-france_8335710.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2027-01-02T09:38+00:00",
+"resume": "Après la mort de 42 mineurs en décembre 1974, les accusations se multiplient contre les Houillères, l’entreprise publique qui gère les mines : la rentabilité aurait-elle été privilégiée au détriment de la sécurité ? Pour les militants maoïstes, les responsables doivent payer. En janvier 1976, un commando attaque le domicile du patron des Charbonnages de France."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Visualisez les nouveaux tarifs des TGV qui entrent en vigueur en 2027",
+"url": "https://www.franceinfo.fr/economie/transports/sncf/visualisez-les-nouveaux-tarifs-des-tgv-qui-entrent-en-vigueur-en-2027_8349848.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2027-01-02T05:49+00:00",
+"resume": "La SNCF a annoncé une augmentation de 1,5% en moyenne des prix de ses trains Inoui. Ces tarifs entrent en vigueur dès le 2 janvier."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "\"Je m'auto-assure, c'est à ma charge\" : de plus en plus de Français sans mutuelle",
+"url": "https://www.franceinfo.fr/sante/je-m-auto-assure-c-est-a-ma-charge-de-plus-en-plus-de-francais-sans-mutuelle_8352872.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2027-01-01T21:35+00:00",
+"resume": "Au total, 1,5 milliard d'euros de prises en charge sont transférés de la Sécurité sociale aux complémentaires santé, qui vont par conséquent augmenter leurs tarifs de 7% en moyenne. Face à l'explosion des prix ces dernières années, de plus en plus de Français revoient leur couverture à la baisse, ou se passent totalement de mutuelle."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Pourquoi un vin \"sans alcool\" peut quand même contenir de l’alcool ?",
+"url": "https://www.franceinfo.fr/economie/pourquoi-un-vin-sans-alcool-peut-quand-meme-contenir-de-l-alcool_8351252.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2027-01-01T19:00+00:00",
+"resume": "Une bouteille de vin peut-elle afficher \"sans alcool\" et en contenir un peu quand même ? La réponse est oui : ce qu’il faut bien regarder, c’est le pourcentage d’alcool en volume sur l’étiquette."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "La circulation des trains perturbée dans quasiment toutes les régions et des foyers privés d'électricité, en raison de la tempête Eric",
+"url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/la-circulation-des-trains-perturbee-dans-quasiment-toutes-les-regions-en-raison-de-la-tempete-eric_8311656.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2027-01-01T18:33+00:00",
+"resume": "La tempête Eric, qui a touché les côtes françaises vendredi matin, a provoqué le placement de départements en vigilance orange. Parmi eux, la Gironde et les Landes passeront ce soir en vigilance rouge \"pluie-inondation\"."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Le marché automobile français a rebondi en 2026, porté par l'envolée des ventes de voitures électrique",
+"url": "https://www.franceinfo.fr/economie/le-marche-automobile-francais-a-rebondi-en-2026-porte-par-l-envolee-des-ventes-de-voitures-electrique_8352542.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2027-01-01T16:11+00:00",
+"resume": "Les modèles électriques ont représenté 35% des ventes globales du marché de l'automobile en France. Leur succès est en partie dû à la flambée des prix de l'essence suite à la guerre au Moyen Orient."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "ENQUÊTE. Aviation et climat : dans les coulisses d'une industrie qui ne veut pas renoncer à sa croissance",
+"url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-aviation-et-climat-dans-les-coulisses-d-une-industrie-qui-ne-veut-pas-renoncer-a-sa-croissance_8335398.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2027-01-01T10:48+00:00",
+"resume": "Extensions d'aéroports, explosion du trafic, cabines de luxe… Alors que l'aviation s'est engagée à se décarboner, la cellule investigation de Radio France a enquêté sur les choix industriels et commerciaux qui compliquent cet objectif. Une trajectoire qui inquiète jusque dans les rangs du secteur."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Vogalène, Tiorfan, Spasfon… Les médicaments dont l'efficacité est jugée \"modérée\" ou \"faibles\" seront moins bien remboursés en 2027",
+"url": "https://www.franceinfo.fr/sante/medicament/vogalene-tiorfan-spasfon-les-medicaments-dont-l-efficacite-est-jugee-moderee-ou-faibles-seront-moins-bien-rembourses-en-2027_8351591.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2027-01-01T08:15+00:00",
+"resume": "Pour faire des économies, l'Assurance-maladie remboursera moins bien un certain nombre de médicaments et de soins. La plupart des mutuelles devraient compenser mais cela pourrait leur coûter plus d'un milliard d'euros."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Les cours du pétrole repartent à la hausse face aux craintes de nouvelles frappes américaines sur l’Iran",
+"url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/les-cours-du-petrole-repartent-a-la-hausse-face-aux-craintes-de-nouvelles-frappes-americaines-sur-l-iran_8324919.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2027-01-01T07:51+00:00",
+"resume": "L'année 2027 démarre sur une nouvelle hausse des cours du brut sur le marché international."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Grâce à un nouveau calcul du DPE, environ 300 000 logements ne sont plus considérés comme des passoires énergétiques à partir du 1er janvier",
+"url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/grace-a-un-nouveau-calcul-du-dpe-environ-300-000-logements-ne-sont-plus-consideres-comme-des-passoires-energetiques-a-partir-du-1er-janvier_8351684.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2027-01-01T06:46+00:00",
+"resume": "Les habitations chauffées à l'électricité seront avantagées par ces nouvelles modalités."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Au Japon, les machines à pince des salles d’arcade permettent désormais de gagner de la nourriture",
+"url": "https://www.franceinfo.fr/replay-radio/bientot-chez-vous/au-japon-les-machines-a-pince-des-salles-d-arcade-permettent-desormais-de-gagner-de-la-nourriture_8324916.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2027-01-01T06:25+00:00",
+"resume": "Face à la baisse du pouvoir d’achat, les Japonais sont de plus en plus nombreux à fréquenter les salles d’arcade pour tenter de gagner des produits alimentaires pour quelques centimes d’euro."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Chez Airbus, il ne fait pas bon parler de réchauffement climatique",
+"url": "https://www.franceinfo.fr/enquetes-franceinfo/chez-airbus-il-ne-fait-pas-bon-parler-de-rechauffement-climatique_8351597.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2027-01-01T05:00+00:00",
+"resume": "À l'été 2025, Airbus propose à ses salariés de partager leurs photos de vacances à bord d'un Airbus. L'opération s'appelle \"nos avions, nos vacances\". Mais sur l'intranet de l'entreprise, des dizaines de commentaires critiquent cette campagne. Certains salariés expliquent qu'ils ne prennent plus l'avion pour des raisons écologiques. Ce qui vaut à plusieurs d’entre eux d’être convoqués par leur hiérarchie. Enquête."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Que valent les vêtements chauffants ?",
+"url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/que-valent-les-vetements-chauffants_8351846.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-31T21:00+00:00",
+"resume": "Après un début d’hiver très doux, le froid est de retour. Pour se réchauffer, il y a ceux qui superposent les couches de vêtements et ceux qui optent pour le textile intelligent. Que vaut vraiment cette technologie ?"
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Matignon demande à l'administration fiscale de la \"bienveillance\", pour les contribuables concernés par la taxation rétroactive des indemnités de licenciement",
+"url": "https://www.franceinfo.fr/economie/budget/le-premier-ministre-demande-a-l-administration-fiscale-de-la-bienveillance-pour-les-contribuables-concernes-par-la-taxation-retroactive-des-indemnites-de-licenciement_8351564.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-31T15:42+00:00",
+"resume": "Cette taxation, qui s'appliquera en 2027, concerne environ 40 000 personnes sur plus de 800 000 qui perçoivent une indemnité de rupture."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Emploi : les CDI partagés représentent-ils une alternative aux contrats courts ?",
+"url": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/emploi-les-cdi-partages-representent-ils-une-alternative-aux-contrats-courts_8351450.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-31T15:36+00:00",
+"resume": "Et si vous pouviez travailler pour plusieurs entreprises avec un seul CDI ? Figurez-vous que c'est possible avec le CDI partagé, un contrat qui séduit de plus en plus de jeunes qui cherchent à allier flexibilité et sécurité."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Carburants : face aux dangers du GPL, les pompistes prêtent main-forte aux usagers dans certaines stations",
+"url": "https://www.franceinfo.fr/economie/automobile/carburants-face-aux-dangers-du-gpl-les-pompistes-pretent-main-forte-aux-usagers-dans-certaines-stations_8351432.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-31T15:30+00:00",
+"resume": "Si vous roulez au GPL et que vous comptez prendre la route ce jeudi 31 décembre, trouver une pompe risque d'être compliqué. Depuis début décembre, TotalEnergies a suspendu la vente de GPL dans 250 stations, après des brûlures par le froid."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Budget 2027 : la création d'un délai de carence pour que les étrangers touchent des aides est \"un appel du pied à l'extrême droite\", juge la Fédération des acteurs de la solidarité",
+"url": "https://www.franceinfo.fr/societe/immigration/budget-2027-la-creation-d-un-delai-de-carence-pour-que-les-etrangers-touchent-des-aides-est-un-appel-du-pied-a-l-extreme-droite-juge-la-federation-des-acteurs-de-la-solidarite_8351360.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-31T13:01+00:00",
+"resume": "Cette mesure \"alimente une petite musique qui est discriminatoire\", déplore Pascal Brice, président de la Fédération des acteurs de la solidarité, jeudi sur France Inter."
+},
+{
+"rubrique": "economie",
+"source": "franceinfo, économie",
+"titre": "Hausse de 3,9% en janvier, plus de 60% en un an… Pourquoi les prix du gaz augmentent encore malgré la baisse des cours mondiaux ?",
+"url": "https://www.franceinfo.fr/environnement/energie/energies-fossiles/hausse-de-3-9-en-janvier-plus-de-60-en-un-an-pourquoi-les-prix-du-gaz-augmentent-encore-malgre-la-baisse-des-cours-mondiaux_8351276.html#xtor=RSS-3-%5Beconomie%5D",
+"date": "2026-12-31T12:45+00:00",
+"resume": "Le prix du gaz n'en finit pas d'augmenter pour des millions de Français, avec encore une hausse au 1er janvier. Cependant, grâce à un hiver plus doux et une production mondiale qui devrait augmenter, le prix pourrait enfin redescendre dans les mois qui suivent."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Surge in heating oil prices after strikes on Iran",
+"url": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-02T14:39+00:00",
+"resume": "Some suppliers have been quoting around £330 for 300 litres, which had an average price of £275 on New Year's Eve."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Middle East conflict could tip world closer to recession, economist warns",
+"url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-02T10:51+00:00",
+"resume": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Energy bills rise for millions as price cap jumps by 26%",
+"url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T10:43+00:00",
+"resume": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Energy bills are soaring - here are four things you can do",
+"url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T09:15+00:00",
+"resume": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "It's now easier to end a subscription - here's how to do it",
+"url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T08:59+00:00",
+"resume": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Why it's getting easier to end your subscriptions",
+"url": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T06:41+00:00",
+"resume": "Why it's getting easier to end your subscriptions"
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Could you be entitled to a £100 energy payment?",
+"url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T06:18+00:00",
+"resume": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Trump raises US auto tariffs on Canada in trade war escalation",
+"url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+"date": "2027-01-01T04:10+00:00",
+"resume": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Why has the US banned Chinese cars?",
+"url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-31T15:16+00:00",
+"resume": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?"
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+"url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-31T12:06+00:00",
+"resume": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Household energy bills forecast to fall in spring - but by just 1%",
+"url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-31T09:21+00:00",
+"resume": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Bet365 boss gets £276m payout but profits fall",
+"url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-31T08:11+00:00",
+"resume": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Trump signs legislation to ban Chinese cars from US market",
+"url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-31T07:20+00:00",
+"resume": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+"url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-31T01:52+00:00",
+"resume": "The retailer shut down its website earlier this month after hackers gained access to its systems."
+},
+{
+"rubrique": "economie",
+"source": "BBC Business",
+"titre": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+"url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+"date": "2026-12-31T00:07+00:00",
+"resume": "Questions are being raised about Britain's energy security and the system's increasing cost."
+},
+{
+"rubrique": "economie",
+"source": "CNBC Économie",
+"titre": "China's factory activity contracts for a third straight month",
+"url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+"date": "2026-12-31T02:42+00:00",
+"resume": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction."
+},
+{
+"rubrique": "economie",
+"source": "Réserve fédérale",
+"titre": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+"url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+"date": "2026-12-30T19:00+00:00",
+"resume": "Minutes of the Federal Open Market Committee, December 8-9, 2026"
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Exotic quantum vortexes can be modeled with soap bubbles",
+"url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+"date": "2027-01-01T19:01+00:00",
+"resume": "Math describing a soap solution flowing past an obstacle matches quantum behavior."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Bacterial debris can reset cells' internal clocks",
+"url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+"date": "2027-01-01T17:01+00:00",
+"resume": "Different cells respond differently, and we don't know what mediates the effect."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Meet the NSA's top secret hidden figures: the Queens of Code",
+"url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+"date": "2027-01-01T16:21+00:00",
+"resume": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s"
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Disney rings in the new year with full trailer for Ahsoka S2",
+"url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+"date": "2027-01-01T14:11+00:00",
+"resume": "\"I had a vision. I saw gods, wars, and the dark side.\""
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Strange prehistoric squid was the chunkiest of its kind",
+"url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+"date": "2027-01-01T13:00+00:00",
+"resume": "A \"relict branch\" of the squid family tree bulked up in a new environment."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Physical AI’s big year came with warning signs of a possible slowdown",
+"url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+"date": "2027-01-01T12:00+00:00",
+"resume": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+"url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+"date": "2026-12-31T13:00+00:00",
+"resume": "Misidentified as fungus, humans apparently prepared them and stored them in the soil."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "The best cars Ars Technica drove in 2026",
+"url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+"date": "2026-12-31T12:00+00:00",
+"resume": "Here are the vehicles that pushed our buttons this year—in a good way."
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+"url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+"date": "2026-12-30T21:07+00:00",
+"resume": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\""
+},
+{
+"rubrique": "tech",
+"source": "Ars Technica",
+"titre": "The Trump Administration doesn't have a science policy; it has four",
+"url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+"date": "2026-12-30T20:12+00:00",
+"resume": "The administration's approach to science is even more confused than it needs to be."
+}
+]
+}
